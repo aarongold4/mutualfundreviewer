@@ -34,7 +34,7 @@
     "inception": 1997,
     "best_for": "Total US market exposure at Fidelity with full portability",
     "editorial": [
-      "FSKAX is Fidelity's answer to VTSAX, and the answer undercuts the question: the entire US stock market at 0.015% instead of 0.04%, with no minimum instead of $3,000. The index differs by name — Dow Jones US Total Market versus CRSP — but the portfolios overlap so completely that performance differences are statistical noise.",
+      "FSKAX is Fidelity's answer to VTSAX, and the answer undercuts the question: the entire US stock market at 0.015% instead of 0.04%, with no minimum instead of $3,000. The index differs by name — Dow Jones US Total Market versus Morningstar (formerly CRSP) — but the portfolios overlap so completely that performance differences are statistical noise.",
       "The more interesting in-house choice is FSKAX versus FZROX, Fidelity's zero-fee total market fund. FZROX is free; FSKAX costs 1.5 basis points and, unlike FZROX, can be transferred to another brokerage in kind if you ever leave Fidelity. For taxable accounts, that portability is worth far more than the fee difference; for IRAs, where moving means selling anyway, FZROX's zero wins on pure math. Either way you're arguing over single dollars per year."
     ],
     "alternatives": [
@@ -247,7 +247,7 @@
     "best_for": "Russell 2000 exposure at index-war pricing",
     "editorial": [
       "FSSNX tracks the Russell 2000, the small-cap benchmark every financial channel quotes, for 0.025% — a fee so low it's worth remembering that active small-cap managers justify 1%+ fees precisely by claiming this segment is inefficient. Some genuinely beat it; predicting which ones, in advance, net of fees, remains the unsolved problem.",
-      "A wrinkle worth knowing: the Russell 2000 reconstitutes mechanically each June, and its small caps run smaller and junkier than the CRSP small-cap index behind VSMAX. Historically that's made Russell-tracking funds slightly lower-returning than CRSP-tracking ones — an argument for VSMAX if you're choosing in a vacuum, and an argument for not caring much if FSSNX is what your plan offers. The tilt decision matters; the index brand is a footnote."
+      "A wrinkle worth knowing: the Russell 2000 reconstitutes mechanically each June, and its small caps run smaller and junkier than the Morningstar (formerly CRSP) small-cap index behind VSMAX. Historically that's made Russell-tracking funds slightly lower-returning than CRSP-tracking ones — an argument for VSMAX if you're choosing in a vacuum, and an argument for not caring much if FSSNX is what your plan offers. The tilt decision matters; the index brand is a footnote."
     ],
     "alternatives": [
       "VSMAX",
