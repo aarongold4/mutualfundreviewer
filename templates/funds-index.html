@@ -7,6 +7,16 @@
   <h1 style="margin-top:.2em">All {{ fund_count }} Fund Reviews</h1>
   <p class="lead narrow">Every fund we&rsquo;ve reviewed, grouped by family. Each review covers what the fund holds, what it costs, who it fits, and the alternatives worth weighing.</p>
 </section>
+<section class="section-pad" style="padding-top:4px;padding-bottom:4px">
+  <div class="cat-head"><h2 style="margin:0">Browse by category</h2></div>
+  <div class="fundlist">
+    {% for h in hubs.category %}<a href="/funds/category/{{ h.slug }}/">{{ h.name }} <span class="tiny">&middot; {{ h.count }} funds</span></a>{% endfor %}
+  </div>
+  <div class="cat-head" style="margin-top:14px"><h2 style="margin:0">Browse by family</h2></div>
+  <div class="fundlist">
+    {% for h in hubs.family %}<a href="/funds/family/{{ h.slug }}/">{{ h.name }} <span class="tiny">&middot; {{ h.count }} funds</span></a>{% endfor %}
+  </div>
+</section>
 {% for fam in families %}
 <section class="section-pad" style="padding-top:4px;padding-bottom:4px">
   <div class="cat-head"><h2 style="margin:0">{{ fam.name }}</h2><span class="tiny">{{ fam.funds|length }} funds</span></div>

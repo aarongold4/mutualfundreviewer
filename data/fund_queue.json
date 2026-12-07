@@ -1,0 +1,1500 @@
+{
+ "_about": "Candidate funds to ADD. A ticker here is only a lead \u2014 nothing in this file is published or trusted. The daily Fund Expansion task verifies each against the issuer's own filing and only then adds it to data/funds/. status: pending | added | skipped (note says why).",
+ "per_run_cap": 25,
+ "queue": [
+  {
+   "ticker": "VTWNX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VTTVX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VSVNX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VLCAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VFTAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VEUSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VPADX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VDIGX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VPMAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWNAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWNFX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VEIRX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VGHAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VGENX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWUAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VEXPX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VSEQX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VMVAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VMGMX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VTCLX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VTMSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VTMFX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VSCGX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VASGX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VSMGX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VASIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWIAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWENX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VBIRX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VBILX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VBLAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VFSUX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VFIDX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWEAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VAIPX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VSBSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VSIGX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VLGSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VTAPX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWIUX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWLUX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VMLUX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VTEAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VCADX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VMFXX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VUSXX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VIHAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VTRIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWILX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VGRLX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VINEX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VFSAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VGWAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VMNVX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWESX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VUSFX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VGIAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VSTCX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VASVX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VTIFX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VPCCX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VEMBX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VCOBX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDGRX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FOCPX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FLPSX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSELX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSPHX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSCSX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FBIOX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSRPX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSENX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSAGX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSUTX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSRBX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDFAX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSPTX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSDAX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSCPX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSDPX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSLBX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FIDSX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSRFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSHOX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSMEX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDLSX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSGGX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FUAMX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FNSOX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FNBGX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FIPDX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSRNX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FLCOX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FECGX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FISVX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FMDGX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FIMVX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FNCMX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FITLX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FNIDX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FQIFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FIHFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FIOFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDEWX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FIKFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDGFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FEQIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDVLX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FMCSX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSLCX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FCPGX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDSCX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FIVFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDIVX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FIGRX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FOSFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FEMKX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FTBFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FBNDX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FGOVX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSHBX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FHIGX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FTABX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FAGIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FADMX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FNMIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FCONX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FASMX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FMILX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDCAX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FFIDX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FLVCX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FGRTX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDSVX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FTQGX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FTRNX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FEXPX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWMCX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SFLNX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SFSNX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SFNNX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWDSX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWANX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWHFX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWRSX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWYEX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWYFX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWYHX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWYJX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWYOX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWOBX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWVXX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SNSXX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SWASX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRMTX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRSCX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRGTX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRMCX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "RPMGX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRSVX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "OTCFX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRITX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRIDX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRESX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRMSX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PREIX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "POMIX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRCIX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRULX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRHYX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "RPSIX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRFRX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRTAX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRDMX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRCOX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRVLX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRNEX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRREX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRRBX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRRHX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRRCX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRRJX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRRKX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRRNX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRRLX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRRIX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "AMCPX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "ANWPX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "NEWFX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "ANEFX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "SMCWX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "CAIBX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "AMRMX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "ABNDX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "AMUSX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "AHITX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "AFTEX",
+   "family_hint": "American Funds",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "DODWX",
+   "family_hint": "Dodge & Cox",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "DODLX",
+   "family_hint": "Dodge & Cox",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TWCGX",
+   "family_hint": "American Century",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TWBIX",
+   "family_hint": "American Century",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TWEIX",
+   "family_hint": "American Century",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TWHIX",
+   "family_hint": "American Century",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "ACMVX",
+   "family_hint": "American Century",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "POGRX",
+   "family_hint": "Primecap Odyssey",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "POAGX",
+   "family_hint": "Primecap Odyssey",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "POSKX",
+   "family_hint": "Primecap Odyssey",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "MPGFX",
+   "family_hint": "Mairs & Power",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "MAPOX",
+   "family_hint": "Mairs & Power",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "OAKIX",
+   "family_hint": "Oakmark",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "OAKLX",
+   "family_hint": "Oakmark",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "OAKBX",
+   "family_hint": "Oakmark",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "OAKGX",
+   "family_hint": "Oakmark",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "ARTKX",
+   "family_hint": "Artisan",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "ARTMX",
+   "family_hint": "Artisan",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "MAPIX",
+   "family_hint": "Matthews",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "MACSX",
+   "family_hint": "Matthews",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PARMX",
+   "family_hint": "Parnassus",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRPFX",
+   "family_hint": "Permanent Portfolio",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "POLRX",
+   "family_hint": "Polen",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "BAGIX",
+   "family_hint": "Baird",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "BCOSX",
+   "family_hint": "Baird",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "BSBIX",
+   "family_hint": "Baird",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "DBLTX",
+   "family_hint": "DoubleLine",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "LSBRX",
+   "family_hint": "Loomis Sayles",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "AKREX",
+   "family_hint": "Akre",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TISPX",
+   "family_hint": "TIAA-CREF",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TIEIX",
+   "family_hint": "TIAA-CREF",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TBIIX",
+   "family_hint": "TIAA-CREF",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TCIEX",
+   "family_hint": "TIAA-CREF",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "NOSIX",
+   "family_hint": "Northern",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "JAENX",
+   "family_hint": "Janus Henderson",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "JABAX",
+   "family_hint": "Janus Henderson",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "JAGTX",
+   "family_hint": "Janus Henderson",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PRRIX",
+   "family_hint": "PIMCO",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "MWTIX",
+   "family_hint": "Metropolitan West",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "HAINX",
+   "family_hint": "Harbor",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "RYPNX",
+   "family_hint": "Royce",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "NYVTX",
+   "family_hint": "Davis",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "LLPFX",
+   "family_hint": "Longleaf Partners",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TBGVX",
+   "family_hint": "Tweedy, Browne",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "AMAGX",
+   "family_hint": "Amana",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "AMANX",
+   "family_hint": "Amana",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "AVEMX",
+   "family_hint": "Ave Maria",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "NICSX",
+   "family_hint": "Nicholas",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "PEOPX",
+   "family_hint": "BNY Mellon",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "USSPX",
+   "family_hint": "USAA",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "BCSIX",
+   "family_hint": "Brown Capital",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "WAAEX",
+   "family_hint": "Wasatch",
+   "status": "pending",
+   "note": ""
+  }
+ ]
+}

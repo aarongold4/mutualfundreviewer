@@ -32,8 +32,8 @@ This is Aaron's firm standing rule for all his finance sites, and nothing is out
   real prospectus changes.
 
 ## Data layer (`data/`)
-- `funds/*.json` — six issuer files (american, fidelity, schwab, trowe, vanguard, other), **100 funds total**,
-  each a list of fund objects. Fields: `ticker, name, family, category, type (index|active), strategy,
+- `funds/*.json` — issuer files (american, fidelity, schwab, trowe, vanguard, other), each a list of fund objects.
+  The site started with 100 funds and is growing via the Fund Expansion pipeline (below). Fields: `ticker, name, family, category, type (index|active), strategy,
   expense_ratio (% net), minimum ($), inception, best_for, editorial[], alternatives[]`.
 - `site.json` — `last_verified` (YYYY-MM-DD) drives the public "Fund data last verified" stamp via build.py
   (`LAST_VERIFIED = SITE.get("last_verified", TODAY)`). Also nav/footer.
@@ -42,6 +42,37 @@ This is Aaron's firm standing rule for all his finance sites, and nothing is out
 - `build.py` runs `validate_data()` first: ER must be in [0,3]%, minimum a non-negative int ≤ 1e8, required
   fields present, compare sides reference real tickers. It **refuses to build** on a violation — good; fix the
   data, don't weaken the gate.
+
+## Fund Expansion pipeline (adding new funds)
+Aaron wants many more fund pages. `data/fund_queue.json` holds candidate tickers — **leads only, never trusted**.
+The daily Fund Expansion task adds up to `per_run_cap` (25) per run, in queue order:
+1. For each pending ticker, find the fund's **own current filing** (497K summary prospectus or statutory
+   prospectus on SEC EDGAR, or the issuer's official fund page / fact sheet). Confirm the ticker belongs to the
+   named share class. Record from the filing: exact legal fund + share-class name, **net Total Annual Fund
+   Operating Expenses** (convention lock above), minimum initial investment for that share class, inception
+   year of that share class, index tracked (if any) and principal investment strategy.
+2. If any of ER, minimum or name can't be confirmed from an issuer document, or the fund is closed to new
+   investors/liquidating/merging, do **not** add it: set status "skipped" with the reason. A wrong ticker in the
+   queue is normal — skip it.
+3. Write the fund object (all REQUIRED_FIELDS) into the issuer's file in `data/funds/` (new families go in
+   `other.json`; `family` = the brand people search, e.g. "Oakmark", "Primecap Odyssey"). Use the existing
+   category names where they fit (Total US Market, S&P 500 / Large Blend, Large Growth, Large Value, Mid Cap,
+   Small Cap, International, Emerging Markets, World Stock, Bond, Balanced / Allocation, Target-Date, Sector);
+   add only these if needed: "Municipal Bond", "Money Market", "Real Estate". Plus three extra fields:
+   `"added": "YYYY-MM-DD"`, `"verified": "YYYY-MM-DD"`, `"source_url": "<https URL of the filing used>"` —
+   build.py refuses to publish an added fund without them.
+4. `editorial`: 2–3 paragraphs in the site's plain-spoken, cost-first Nathan Blake voice: what it holds (from
+   the prospectus strategy), what the fee means in dollars, who it fits, and the honest caveat (cheaper index
+   alternative, load, closed share class, concentration). **Every number and factual claim must come from the
+   filing or from verified fields already on the site.** No performance figures, manager-tenure claims or
+   rankings unless taken from the filing and cited in the report. `alternatives`: 2–4 tickers that already
+   exist on the site in the same category, cheapest first. `best_for`: one line.
+5. Mark the queue entry "added". Build must pass (`python3 build.py`), then commit
+   "Fund expansion YYYY-MM-DD: +N funds (TICKERS)" and push to main. Adding a new fund does not count toward the
+   15-field correction circuit breaker, but never add more than `per_run_cap` in one run.
+6. When fewer than 25 candidates remain pending, append new leads: widely held no-load funds and share classes
+   people actually search for (check search demand where possible), not already on the site or in the queue.
+New funds join the daily audit's rotating verification slice like every other fund.
 
 ## Advancing the verified date — do this EVERY run
 On every run, after verifying whatever slice you verified this run, **set `data/site.json`'s `last_verified` to

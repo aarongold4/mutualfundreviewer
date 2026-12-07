@@ -131,6 +131,15 @@ def validate_data():
             problems.append(f"{t}: minimum {m!r} invalid (int 0..{MIN_MAX})")
         if f.get("type") not in VALID_TYPES:
             problems.append(f"{t}: type {f.get('type')!r} not in {sorted(VALID_TYPES)}")
+        # funds added by the expansion pipeline must carry their filing source + check date
+        if f.get("added"):
+            src = f.get("source_url", "")
+            if not (isinstance(src, str) and src.startswith("https://")):
+                problems.append(f"{t}: added fund has no https source_url (issuer filing) — refusing to publish")
+            try:
+                datetime.date.fromisoformat(str(f.get("verified", "")))
+            except ValueError:
+                problems.append(f"{t}: added fund has no valid 'verified' date (YYYY-MM-DD)")
         ed = f.get("editorial")
         if isinstance(ed, list) and not (1 <= len(ed) <= 4):
             problems.append(f"{t}: editorial has {len(ed)} paragraphs (expected 1-4)")
@@ -184,6 +193,12 @@ def type_human(t):
 def slugify_pair(a, b):
     return f"{a.lower()}-vs-{b.lower()}"
 
+def hub_slug(text):
+    t = text.lower().replace("s&p", "sp").replace("&", "and")
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+HUB_MIN = 3  # a family/category gets its own hub page once it has at least this many funds
+
 def decorate(f):
     """Attach derived display fields to a fund dict (idempotent)."""
     f = dict(f)
@@ -192,6 +207,12 @@ def decorate(f):
     f["cost_10k"] = cost_10k(f["expense_ratio"])
     f["min_human"] = min_human(f["minimum"])
     f["type_human"] = type_human(f["type"])
+    f["family_slug"] = hub_slug(f["family"])
+    f["has_category_hub"] = sum(1 for x in FUNDS if x["category"] == f["category"]) >= HUB_MIN
+    f["has_family_hub"] = sum(1 for x in FUNDS if x["family"] == f["family"]) >= HUB_MIN
+    if f.get("verified"):
+        f["verified_human"] = datetime.date.fromisoformat(f["verified"]).strftime("%B %-d, %Y")
+    f["category_slug"] = hub_slug(f["category"])
     return f
 
 DEC = {t: decorate(f) for t, f in FUND_BY_TICKER.items()}
@@ -367,6 +388,41 @@ def render_fund(f):
         "page_title": title, "meta_desc": desc,
         "og_type": "article", "json_ld": json_ld,
     }, priority="0.8")
+
+# ---------------------------------------------------------------- render: family + category hubs
+def render_hubs():
+    """One page per fund family and per category, each listing its funds cheapest-first.
+    Built purely from verified fund data, so they grow automatically as funds are added."""
+    out = {"family": [], "category": []}
+    for kind, key in (("family", "family"), ("category", "category")):
+        groups = {}
+        for f in FUNDS:
+            groups.setdefault(f[key], []).append(DEC[f["ticker"]])
+        for name in sorted(groups):
+            if len(groups[name]) < HUB_MIN:
+                continue
+            fl = sorted(groups[name], key=lambda x: (x["expense_ratio"], x["ticker"]))
+            slug = hub_slug(name)
+            url = f"/funds/{kind}/{slug}/"
+            n = len(fl)
+            idx = [x for x in fl if x["type"] == "index"]
+            if kind == "family":
+                h1 = f"{name} Funds: {n} Reviewed"
+                desc = (f"All {n} {name} funds we review, ranked by expense ratio — what each holds, "
+                        "what it costs, and who it fits.")
+            else:
+                h1 = f"{name} Funds: {n} Reviewed"
+                desc = (f"{n} {name.lower()} funds compared by expense ratio and minimum, from every "
+                        "fund family we cover — index and active.")
+            render("fund-group.html", os.path.join("funds", kind, slug, "index.html"), url, {
+                "kind": kind, "group_name": name, "funds": fl, "h1": h1,
+                "index_count": len(idx), "cheapest": fl[0],
+                "page_title": f"{name} Funds ({YEAR}): {n} Ranked by Fee | Mutual Fund Reviewer",
+                "meta_desc": desc,
+                "json_ld": [crumb_schema([("Home", "/"), ("Fund Reviews", "/funds/"), (name, url)])],
+            }, priority="0.7")
+            out[kind].append({"name": name, "slug": slug, "count": n})
+    return out
 
 # ---------------------------------------------------------------- render: compare pages
 def render_compare(c):
@@ -743,6 +799,9 @@ def main():
                     crumb_schema([("Home", "/"), ("Robo-Advisors", "/robo-advisors/")])],
     }, priority="0.7")
 
+    # ---- family + category hubs
+    hubs = render_hubs()
+
     # ---- fund directory
     families = []
     seen = set()
@@ -754,7 +813,7 @@ def main():
             families.append({"name": fam, "funds": fl})
             seen.add(fam)
     render("funds-index.html", os.path.join("funds", "index.html"), "/funds/", {
-        "families": families,
+        "families": families, "hubs": hubs,
         "page_title": f"All {len(FUNDS)} Fund Reviews | Mutual Fund Reviewer",
         "meta_desc": f"Browse all {len(FUNDS)} fund reviews — Vanguard, Fidelity, Schwab, T. Rowe Price, "
                      "American Funds and more — grouped by family, with expense ratios.",

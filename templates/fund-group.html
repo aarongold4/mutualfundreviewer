@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="wrap"><nav class="crumbs"><a href="/">Home</a><span>&rsaquo;</span><a href="/funds/">Fund Reviews</a><span>&rsaquo;</span>{{ group_name }}</nav></div>
+<div class="wrap">
+<section class="section-pad" style="padding-bottom:14px">
+  <span class="label">{% if kind == "family" %}Fund family{% else %}Category{% endif %}</span>
+  <h1 style="margin-top:.2em">{{ h1 }}</h1>
+  <p class="lead narrow">{% if kind == "family" %}Every {{ group_name }} fund we review, ranked cheapest first. {{ index_count }} of the {{ funds|length }} are index funds.{% else %}Every {{ group_name|lower }} fund we review, from every family we cover, ranked cheapest first. {{ index_count }} of the {{ funds|length }} are index funds.{% endif %} The lowest-cost option here is <a href="/funds/{{ cheapest.ticker|lower }}/">{{ cheapest.ticker }}</a> at {{ cheapest.er_pct }}.</p>
+  <div class="callout note"><span class="label">How to read this</span><p>Expense ratios are the net figures from each fund&rsquo;s own prospectus, last verified {{ last_verified_human }}. Within a category, a lower fee is the most reliable predictor of better long-run results &mdash; but confirm against the prospectus before investing. Editorial information, not personalized advice.</p></div>
+</section>
+<section class="section-pad" style="padding-top:6px">
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th class="num" style="width:42px">#</th><th>Fund</th><th>{% if kind == "family" %}Category{% else %}Family{% endif %}</th><th>Type</th><th class="num">Expense&nbsp;Ratio</th><th class="num">Minimum</th></tr></thead>
+      <tbody>
+        {% for f in funds %}
+        <tr>
+          <td class="num"><span class="rank">{{ loop.index }}</span></td>
+          <td><a href="/funds/{{ f.ticker|lower }}/"><b>{{ f.ticker }}</b></a> &mdash; {{ f.name|truncate(46,true,'&hellip;') }}</td>
+          <td>{% if kind == "family" %}{% if f.has_category_hub %}<a href="/funds/category/{{ f.category_slug }}/">{{ f.category }}</a>{% else %}{{ f.category }}{% endif %}{% elif f.has_family_hub %}<a href="/funds/family/{{ f.family_slug }}/">{{ f.family }}</a>{% else %}{{ f.family }}{% endif %}</td>
+          <td>{{ f.type_human }}</td>
+          <td class="num {{ f.er_class }}">{{ f.er_pct }}</td>
+          <td class="num">{{ f.min_human }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+<section class="section-pad">
+  <div class="callout note"><span class="label">Keep going</span><p>See the <a href="/best-index-funds/">best index funds by category</a>, the full <a href="/funds/">fund directory</a>, or run any two fees through the <a href="/expense-ratio-calculator/">expense ratio calculator</a>.</p></div>
+</section>
+</div>
+{% endblock %}

@@ -14,7 +14,7 @@
       {% else %}<span class="badge badge-active">Actively Managed</span>{% endif %}
     </div>
     <h1>{{ fund.name }}</h1>
-    <div class="fund-meta">{{ fund.family }} &middot; {{ fund.category }}{% if fund.inception %} &middot; Inception {{ fund.inception }}{% endif %}</div>
+    <div class="fund-meta">{% if fund.has_family_hub %}<a href="/funds/family/{{ fund.family_slug }}/">{{ fund.family }}</a>{% else %}{{ fund.family }}{% endif %} &middot; {% if fund.has_category_hub %}<a href="/funds/category/{{ fund.category_slug }}/">{{ fund.category }}</a>{% else %}{{ fund.category }}{% endif %}{% if fund.inception %} &middot; Inception {{ fund.inception }}{% endif %}</div>
     <div class="statbar">
       <div class="stat"><div class="k">Expense Ratio</div><div class="v">{{ er_pct }}</div></div>
       <div class="stat"><div class="k">Cost per $10k/yr</div><div class="v">{{ cost_10k }}</div></div>
@@ -111,7 +111,7 @@
     </div>
 
     <hr class="rule">
-    <p class="tiny">Expense ratio and minimum for {{ fund.ticker }} drawn from {{ fund.family }} fund documentation; last verified {{ last_verified_human }}. Figures change &mdash; confirm against the official prospectus before investing. This review is editorial opinion, not investment advice.</p>
+    <p class="tiny">Expense ratio and minimum for {{ fund.ticker }} drawn from {% if fund.source_url %}<a href="{{ fund.source_url }}" rel="nofollow noopener" target="_blank">{{ fund.family }}&rsquo;s prospectus filing</a>{% else %}{{ fund.family }} fund documentation{% endif %}; last verified {{ fund.verified_human or last_verified_human }}. Figures change &mdash; confirm against the official prospectus before investing. This review is editorial opinion, not investment advice.</p>
   </section>
 </div>
 {% endblock %}
