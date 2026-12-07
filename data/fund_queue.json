@@ -5,8 +5,8 @@
   {
    "ticker": "VTWNX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "2026-12-07: merging into Vanguard Target Retirement Income Fund (VTINX), expected July 2027; closes to new accounts December 2026. Source: Vanguard Chester Funds N-CSR filed 2026-12-02, https://www.sec.gov/Archives/edgar/data/752177/000110465926133646/tm2626536d1_ncsr.htm"
   },
   {
    "ticker": "VTTVX",
