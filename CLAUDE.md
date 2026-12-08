@@ -74,6 +74,18 @@ The daily Fund Expansion task adds up to `per_run_cap` (25) per run, in queue or
    people actually search for (check search demand where possible), not already on the site or in the queue.
 New funds join the daily audit's rotating verification slice like every other fund.
 
+## Daily audit coverage scales with the fund count (overrides any fixed slice size in a task prompt)
+Every fund must be re-verified against its filing **at least once every 7 days**, however many funds the site has.
+- Slice size per daily run = `ceil(total_funds / 7)` (e.g. 100 funds → 15/day, 350 → 50/day).
+- Pick the slice by **oldest `verified` date first** (funds with no `verified` field count as oldest), so nothing
+  is skipped as the list grows and newly added funds join the rotation automatically.
+- When a fund is re-checked (changed or not), set its `"verified": "YYYY-MM-DD"` to today and keep/refresh its
+  `source_url` to the filing used. Fund pages show that per-fund date publicly.
+- `python3 build.py` prints how many funds are overdue (verified > 7 days ago). If any are overdue after your run,
+  say so in the report and verify extra funds next run until the backlog is zero.
+- The 15-field circuit breaker still applies to *corrections* (changed values); re-stamping `verified`/`source_url`
+  on an unchanged fund doesn't count.
+
 ## Advancing the verified date — do this EVERY run
 On every run, after verifying whatever slice you verified this run, **set `data/site.json`'s `last_verified` to
 today and commit**, even when you found **zero** corrections. A clean re-verification is a real result and must

@@ -150,6 +150,11 @@ def validate_data():
                 problems.append(f"compare {c.get('a')}-vs-{c.get('b')}: '{c.get(side)}' is not a known ticker")
     if problems:
         raise SystemExit("DATA VALIDATION FAILED (nothing published):\n  " + "\n  ".join(problems))
+    stale = [f["ticker"] for f in FUNDS
+             if not f.get("verified")
+             or (TODAY - datetime.date.fromisoformat(str(f["verified"]))).days > 7]
+    print(f"Audit coverage: {len(FUNDS) - len(stale)}/{len(FUNDS)} funds verified in the last 7 days; "
+          f"{len(stale)} overdue (daily slice should be {-(-len(FUNDS) // 7)})")
     print(f"Data validation OK: {len(FUNDS)} funds, {len(COMPARES)} comparisons, all fields sane")
 
 LAST_VERIFIED = SITE.get("last_verified", TODAY.isoformat())
