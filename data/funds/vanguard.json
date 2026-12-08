@@ -681,5 +681,636 @@
       "VFFVX",
       "FDKLX"
     ]
+  },
+  {
+    "ticker": "VTTVX",
+    "name": "Vanguard Target Retirement 2025 Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "Fund of Vanguard funds for people retiring in or near 2025; glides toward the Target Retirement Income mix within seven years after 2025.",
+    "expense_ratio": 0.08,
+    "minimum": 1000,
+    "inception": 2003,
+    "best_for": "People who retired around 2025 and want one self-adjusting fund",
+    "editorial": [
+      "VTTVX is a whole retirement portfolio in one ticker: it owns a mix of Vanguard funds covering US and foreign stocks, US and foreign bonds and inflation-indexed securities, and it keeps shifting from stocks toward bonds as the years pass. Its prospectus puts the September 30, 2025 mix at roughly 30% US stocks, 21% foreign stocks, 29% US bonds, 12% foreign bonds and 8% inflation-indexed securities, and says that within seven years after 2025 the allocation should look like Vanguard Target Retirement Income Fund.",
+      "The fee is the headline: 0.08% a year, about $8 on every $10,000, which is the same price as the rest of the Vanguard Target Retirement lineup on this site. The minimum to open is $1,000.",
+      "The honest caveat is that the target year has arrived. The fund is now in its glide toward its permanent landing allocation, so if you are choosing today rather than already holding it, compare it with VTINX, the destination fund, and pick whichever stock share actually fits your withdrawal plan rather than the year on the label."
+    ],
+    "alternatives": [
+      "VTINX",
+      "VTHRX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/752177/000119312526024997/f43872d1.htm"
+  },
+  {
+    "ticker": "VSVNX",
+    "name": "Vanguard Target Retirement 2070 Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "Fund of Vanguard funds for investors planning to retire in or near 2070; about 91.5% stocks as of September 30, 2025, becoming more conservative over time.",
+    "expense_ratio": 0.08,
+    "minimum": 1000,
+    "inception": 2022,
+    "best_for": "Investors in their early twenties or younger who want one hands-off retirement fund",
+    "editorial": [
+      "VSVNX is Vanguard's target-date fund for someone retiring around 2070. It holds a mix of Vanguard funds, and per the prospectus its September 30, 2025 allocation was about 54.5% US stocks, 37% foreign stocks, 5.5% US bonds and 2.4% foreign bonds. That stock-heavy mix will move steadily toward bonds over the coming decades.",
+      "At 0.08% a year, about $8 per $10,000, it costs the same as Vanguard's other Target Retirement funds, and the $1,000 minimum is low enough for a first Roth IRA. The fund only dates from 2022, so there is little history to study.",
+      "Who it fits: a young saver who wants to make one decision and then leave it alone. The caveat is that a target-date fund sets your stock/bond mix by calendar, not by your circumstances; if your risk tolerance differs from the glide path, a fixed-allocation fund may fit better."
+    ],
+    "alternatives": [
+      "VTTSX",
+      "VLXVX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/752177/000119312526025008/f43863d1.htm"
+  },
+  {
+    "ticker": "VLCAX",
+    "name": "Vanguard Morningstar Large-Cap Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "S&P 500 / Large Blend",
+    "type": "index",
+    "strategy": "Tracks the Morningstar US Large Cap Index (formerly CRSP US Large Cap; renamed July 29, 2026) — roughly the top 85% of US investable market cap.",
+    "expense_ratio": 0.05,
+    "minimum": 3000,
+    "inception": 2004,
+    "best_for": "Index investors who want large caps with a slightly wider net than the S&P 500",
+    "editorial": [
+      "VLCAX tracks a broad index of large US companies covering approximately the top 85% of the US investable market by capitalization, holding each stock in roughly its index weight. On July 29, 2026 the fund was renamed from Vanguard Large-Cap Index Fund, and its index from the CRSP US Large Cap Index to the Morningstar US Large Cap Index, after Morningstar acquired CRSP; Vanguard's supplement says the strategy is unchanged.",
+      "Cost is 0.05% a year, or about $5 per $10,000, with a $3,000 Admiral minimum. That is in the same range as VFIAX (0.04%) and a hair above FXAIX (0.015%), so the choice between them is about which index you prefer rather than price.",
+      "It fits someone who wants broad large-company exposure from a single fund; if you already own a total-market fund such as VTSAX, these large caps are already inside it."
+    ],
+    "alternatives": [
+      "FNILX",
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000211/f44870d1.htm"
+  },
+  {
+    "ticker": "VFTAX",
+    "name": "Vanguard FTSE Social Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Large Growth",
+    "type": "index",
+    "strategy": "Tracks the FTSE US Choice Index — large- and mid-cap US stocks screened by FTSE Russell for ESG criteria (excludes fossil fuels, weapons, tobacco, alcohol, gambling and more).",
+    "expense_ratio": 0.11,
+    "minimum": 3000,
+    "inception": 2019,
+    "best_for": "Investors who want a low-cost index fund with values-based exclusions",
+    "editorial": [
+      "VFTAX is Vanguard's broad ESG index fund. It tracks the FTSE US Choice Index, a cap-weighted index of large- and mid-cap US stocks from which FTSE Russell removes companies involved in areas including adult entertainment, alcohol, tobacco, cannabis, gambling, weapons, civilian firearms, nuclear power, and coal, oil or gas.",
+      "The fee is 0.11% a year, about $11 per $10,000, with a $3,000 minimum. That is low for a screened fund, but it is still more than double the cost of plain large-cap index funds on this site such as VIGAX at 0.05%.",
+      "The caveat is that exclusions change the portfolio: removing entire industries such as energy leaves the fund more concentrated in what remains, which is why Vanguard itself classifies it as large-cap growth. Buy it because the exclusions matter to you, not as a cheaper or safer substitute for a total-market fund."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "SWLGX",
+      "VIGAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000005284826000634/f45571d1.htm"
+  },
+  {
+    "ticker": "VEUSX",
+    "name": "Vanguard European Stock Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "International",
+    "type": "index",
+    "strategy": "Tracks the FTSE Developed Europe All Cap Index — large, mid and small companies in developed European countries, by full replication.",
+    "expense_ratio": 0.08,
+    "minimum": 3000,
+    "inception": 2001,
+    "best_for": "Investors who deliberately want a separate Europe slice",
+    "editorial": [
+      "VEUSX owns European stocks and nothing else. It tracks the FTSE Developed Europe All Cap Index, a market-cap-weighted index of companies located in European countries, and generally holds the same stocks as the index in about the same proportions.",
+      "Cost is 0.08% a year, about $8 per $10,000, with a $3,000 minimum. That is cheaper than VTIAX (0.09%) but more than the developed-markets fund VTMGX (0.05%), which already holds Europe alongside the other developed markets.",
+      "Most investors don't need a single-region fund: a total-international or developed-markets fund gives you Europe at its natural weight with less tinkering. VEUSX earns a place only if you are building region weights by hand, and the honest risk is that a single-region bet makes the portfolio less diversified, not more."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FSPSX",
+      "VTMGX",
+      "VTIAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/857489/000119312526077576/f44215d1.htm"
+  },
+  {
+    "ticker": "VPADX",
+    "name": "Vanguard Pacific Stock Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "International",
+    "type": "index",
+    "strategy": "Tracks the FTSE Developed Asia Pacific All Cap Index — stocks of companies in developed Asia-Pacific markets, by full replication.",
+    "expense_ratio": 0.09,
+    "minimum": 3000,
+    "inception": 2001,
+    "best_for": "Hand-built portfolios that want a separate developed Asia-Pacific slice",
+    "editorial": [
+      "VPADX is the Asia-Pacific counterpart to Vanguard's Europe fund. It tracks the FTSE Developed Asia Pacific All Cap Index, a market-cap-weighted index of companies in the developed Asia-Pacific region, holding the same stocks in about the same proportions.",
+      "The fee is 0.09% a year, about $9 per $10,000, with a $3,000 minimum — the same as VTIAX, which already includes developed Asia-Pacific along with the rest of the world outside the US.",
+      "Like any single-region fund, this is a building block, not a core holding. Unless you are deliberately setting region weights, a total-international fund such as VTIAX or FZILX does the same job with one less decision to get wrong."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FSPSX",
+      "VTMGX",
+      "VTIAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/857489/000119312526077574/f44209d1.htm"
+  },
+  {
+    "ticker": "VDIGX",
+    "name": "Vanguard Dividend Growth Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed (Wellington Management) portfolio of high-quality, mostly large-cap companies with the ability and willingness to raise dividends; at least 80% in dividend growth stocks.",
+    "expense_ratio": 0.2,
+    "minimum": 3000,
+    "inception": 1992,
+    "best_for": "Investors who want a low-cost active fund focused on steady dividend raisers",
+    "editorial": [
+      "VDIGX is an actively managed stock fund that looks for high-quality companies able to grow earnings and willing to raise dividends over time. Under the strategy language Vanguard adopted on June 22, 2026, at least 80% of net assets go to dividend growth stocks, defined as stocks that have paid a dividend within the past five years; holdings are typically large caps that the advisor sees as undervalued.",
+      "The fee is 0.20% a year, about $20 per $10,000, with a $3,000 minimum. That is cheap for active management but five times the 0.04% of an S&P 500 index fund like VFIAX. Vanguard also changed the portfolio management team in July 2026, removing one manager and adding two.",
+      "Who it fits: investors who like a quality-and-dividends approach and accept paying a modest active fee for it. The cost-first default is still a broad index fund; treat VDIGX as a deliberate style choice, not a replacement for your core."
+    ],
+    "alternatives": [
+      "FNILX",
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/734383/000073438326000132/f45298d1.htm"
+  },
+  {
+    "ticker": "VPMAX",
+    "name": "Vanguard PRIMECAP Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed by PRIMECAP Management: large- and mid-cap stocks with above-average earnings growth potential not yet reflected in price; up to 25% foreign.",
+    "expense_ratio": 0.27,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want a long-horizon, growth-oriented active fund",
+    "editorial": [
+      "VPMAX invests mainly in large- and mid-cap stocks that the managers believe have above-average earnings growth potential not yet reflected in their prices, and it may put up to 25% of assets in foreign securities. It is the Admiral share class of Vanguard PRIMECAP Fund.",
+      "The Admiral fee is 0.27% a year, about $27 per $10,000, but the minimum to open is $50,000. The Investor class (VPMCX) opens at $3,000 and costs 0.35%. Either way you are paying several times what a large-growth index fund costs here — VIGAX is 0.05%.",
+      "The fit is a patient investor who wants a growth-oriented active manager and can meet the minimum. The honest caveat: a stock-picking fund can trail its index for years, and at five times the index fee it has to earn its keep. Vanguard's fund data showed it open to new investors when we checked; confirm that before you plan around it."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "SWLGX",
+      "VIGAX",
+      "PRGFX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/752177/000119312526025001/f43838d1.htm"
+  },
+  {
+    "ticker": "VWNAX",
+    "name": "Vanguard Windsor II Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Multi-manager active value fund: large- and mid-cap stocks the advisors consider undervalued, often with above-average dividend yields; up to 30% foreign.",
+    "expense_ratio": 0.24,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Value investors with $50,000+ who prefer active managers over a value index",
+    "editorial": [
+      "Windsor II buys large- and mid-cap stocks its advisors consider undervalued — out of favor, cheap relative to earnings and book value, often with above-average dividend yields. Several advisors each run an independent slice, and the fund may hold up to 30% foreign securities. VWNAX is the Admiral share class.",
+      "The Admiral fee is 0.24% a year, about $24 per $10,000, with a $50,000 minimum. Smaller investors can buy the Investor shares, VWNFX, from $3,000 at 0.33%. Both are cheap for active funds and both cost several times the 0.05% of the value index fund VVIAX.",
+      "The case for it is a disciplined, multi-manager value approach at a modest active fee. The case against is that a value index already captures most of what any value fund does, for a fraction of the cost. Hold it if you want active value exposure; otherwise VVIAX is the cost-first default."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "VHYAX",
+      "DODGX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/107606/000010760626000017/f44309d1.htm"
+  },
+  {
+    "ticker": "VWNFX",
+    "name": "Vanguard Windsor II Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Multi-manager active value fund: large- and mid-cap stocks the advisors consider undervalued, often with above-average dividend yields; up to 30% foreign.",
+    "expense_ratio": 0.33,
+    "minimum": 3000,
+    "inception": 1985,
+    "best_for": "Value investors who want an active, multi-manager fund at a $3,000 minimum",
+    "editorial": [
+      "This is the Investor share class of Vanguard Windsor II, the same portfolio as VWNAX: large- and mid-cap stocks its advisors judge undervalued, frequently with above-average dividend yields, run by several independent advisors, with up to 30% in foreign securities.",
+      "You pay for the lower entry ticket. The minimum is $3,000, but the fee is 0.33% a year, about $33 per $10,000, versus 0.24% for Admiral shares, which require $50,000. Once your balance reaches the Admiral minimum, the cheaper class is worth checking.",
+      "The bigger point is the same for both classes: VVIAX holds a value index for 0.05% with the same $3,000 minimum. Choose VWNFX only if you specifically want active value management."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "VHYAX",
+      "DODGX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/107606/000010760626000017/f44309d1.htm"
+  },
+  {
+    "ticker": "VEIRX",
+    "name": "Vanguard Equity Income Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Multi-manager active fund of mid- and large-cap stocks with above-average dividends that advisors consider undervalued; at least 80% in equities.",
+    "expense_ratio": 0.17,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Income-minded investors with $50,000+ who want active dividend stock selection",
+    "editorial": [
+      "VEIRX invests mainly in mid-size and large companies whose stocks pay above-average dividends and look undervalued to its advisors, favoring companies believed committed to consistent dividends. Multiple advisors each run an independent portfolio, and at least 80% of net assets stay in equity securities.",
+      "The Admiral fee is 0.17% a year, about $17 per $10,000, with a $50,000 minimum; the Investor class (VEIPX) opens at $3,000 for 0.26%. That makes it one of the cheaper active income funds, though still more than the index option VHYAX at 0.08%.",
+      "It fits investors who want dividend income and like the idea of managers screening for value rather than an index. The caveat: the index alternative is cheaper, so the extra fee is a bet on the managers' stock selection."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "VHYAX",
+      "DODGX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/826473/000119312526024983/f43851d1.htm"
+  },
+  {
+    "ticker": "VGHAX",
+    "name": "Vanguard Health Care Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed health-care sector fund (pharma, medical supply, hospitals, research); concentrated in the industry, nondiversified, up to 50% foreign.",
+    "expense_ratio": 0.27,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who deliberately want a health-care sector tilt",
+    "editorial": [
+      "VGHAX is a single-sector fund: at least 80% of net assets go into companies in health care — pharmaceutical firms, medical supply companies, hospital operators and medical research businesses. The advisor aims for balanced representation across the sector's subindustries, may hold up to 50% in foreign stocks, and the fund is nondiversified and concentrated by policy.",
+      "The Admiral fee is 0.27% a year, about $27 per $10,000, with a $50,000 minimum; the Investor class (VGHCX) opens at $3,000 for 0.33%. For an actively managed sector fund that is very low — T. Rowe Price's health sciences fund on this site, PRHSX, charges 0.83%.",
+      "The caveat is the sector bet itself. A total-market fund like VTSAX already owns health care at its market weight; a dedicated fund only makes sense if you deliberately want more, and it should stay a modest slice."
+    ],
+    "alternatives": [
+      "VGSLX",
+      "PRHSX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/734383/000073438326000131/f45296d1.htm"
+  },
+  {
+    "ticker": "VGENX",
+    "name": "Vanguard Energy Opportunities Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed energy-sector fund (oil, gas, electricity, coal, nuclear, geothermal, solar and related); concentrated, nondiversified, may own foreign stocks. Formerly Vanguard Energy Fund.",
+    "expense_ratio": 0.45,
+    "minimum": 3000,
+    "inception": 1984,
+    "best_for": "Investors who deliberately want an energy-sector position",
+    "editorial": [
+      "VGENX, renamed from Vanguard Energy Fund on May 12, 2026, keeps at least 80% of net assets in companies engaged in the energy industry — exploration, production, refining, transmission and services, covering traditional sources such as oil, gas, electricity and coal and newer ones such as nuclear, geothermal and solar. It can own foreign stocks, is nondiversified, and concentrates in energy by fundamental policy.",
+      "The Investor fee is 0.45% a year, about $45 per $10,000, with a $3,000 minimum; the Admiral class (VGELX) costs 0.37% but requires $50,000.",
+      "A single-sector, nondiversified fund concentrates risk that a broad fund spreads out. Most investors already hold energy through a total-market fund. Use VGENX only as a small, deliberate tilt — and remember the name change doesn't change the strategy, which Vanguard says is unchanged."
+    ],
+    "alternatives": [
+      "VGSLX",
+      "VGHAX",
+      "PRHSX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/734383/000073438326000140/f45295d1.htm"
+  },
+  {
+    "ticker": "VWUAX",
+    "name": "Vanguard U.S. Growth Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Multi-manager active fund of large US companies with above-average earnings growth at reasonable prices; at least 80% in US growth securities; nondiversified.",
+    "expense_ratio": 0.24,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Growth investors with $50,000+ who want active managers at a low fee",
+    "editorial": [
+      "VWUAX invests mainly in large US companies expected to grow earnings faster than average and priced reasonably relative to those expectations. Since June 22, 2026, at least 80% of net assets must be in US growth securities (stocks in at least one of a list of named growth indexes). Several advisors each manage an independent slice, and the fund is nondiversified.",
+      "A December 1, 2026 prospectus supplement cut the Admiral expense ratio from 0.25% to 0.24% — about $24 per $10,000 a year — after a change in Wellington Management's advisory fee. The minimum is $50,000; Investor shares (VWUSX) open at $3,000 and now cost 0.34%. Vanguard notes the ratio can still move with performance-based fee adjustments.",
+      "The fit is a growth investor who wants active managers and can meet the minimum. The cost-first comparison is VIGAX, a large-growth index fund at 0.05% with a $3,000 minimum."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "SWLGX",
+      "VIGAX",
+      "PRGFX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000119312526483061/f46793d1.htm"
+  },
+  {
+    "ticker": "VEXPX",
+    "name": "Vanguard Explorer Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Multi-manager active small- and mid-cap growth fund; stocks with superior growth potential, typically little or no dividend income.",
+    "expense_ratio": 0.39,
+    "minimum": 3000,
+    "inception": 1967,
+    "best_for": "Investors who want actively managed small/mid-cap growth from a $3,000 start",
+    "editorial": [
+      "Explorer invests mainly in small and mid-size companies its advisors believe have superior growth potential, which often pay little or no dividend. Several advisors each run their own portion; in June 2026 Vanguard removed ArrowMark Partners and added T. Rowe Price to the lineup, alongside ClearBridge, Stephens, Wellington and Vanguard's own team.",
+      "The Investor fee is 0.39% a year, about $39 per $10,000, with a $3,000 minimum. Admiral shares (VEXRX) cost 0.28% but require $50,000. A small-cap growth index fund such as VSGAX charges 0.07%.",
+      "Small-cap growth stocks can be volatile, and a multi-manager active fund can stray well from its index in either direction. Explorer suits investors who want that bet with a multi-manager structure; the index fund remains the cheaper, simpler way to own the same segment."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSMAX",
+      "VSGAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/34066/000119312526077567/f44198d1.htm"
+  },
+  {
+    "ticker": "VSEQX",
+    "name": "Vanguard Strategic Equity Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed (Vanguard Portfolio Management) small- and mid-cap US stocks chosen by assessed relative return potential; at least 80% in equities.",
+    "expense_ratio": 0.17,
+    "minimum": 3000,
+    "inception": 1995,
+    "best_for": "Investors who want a low-cost active fund in small and mid caps",
+    "editorial": [
+      "VSEQX buys small- and mid-capitalization US stocks selected by the advisor's assessment of each security's relative return potential, keeping at least 80% of net assets in equities. Vanguard's own portfolio management team runs it, and a September 2026 supplement added a co-portfolio manager.",
+      "The fee is 0.17% a year, about $17 per $10,000, with a $3,000 minimum — low for an actively managed fund, though more than three times the 0.05% of VIMAX, a mid-cap index fund with the same minimum.",
+      "As an active fund it will differ from the index in ways that can help or hurt for long stretches. It fits investors who want a cheap active tilt in small and mid caps; a mid-cap index fund is the simpler default."
+    ],
+    "alternatives": [
+      "FZIPX",
+      "FSMDX",
+      "FSMAX",
+      "VIMAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/932471/000119312526024988/f43857d1.htm"
+  },
+  {
+    "ticker": "VMVAX",
+    "name": "Vanguard Morningstar Mid-Cap Value Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Mid Cap",
+    "type": "index",
+    "strategy": "Tracks the Morningstar US Mid Cap Value Index (formerly CRSP US Mid Cap Value; renamed July 29, 2026) — value stocks of mid-size US companies.",
+    "expense_ratio": 0.07,
+    "minimum": 3000,
+    "inception": 2011,
+    "best_for": "Investors adding a deliberate mid-cap value tilt",
+    "editorial": [
+      "VMVAX holds the value half of the US mid-cap market, tracking a broadly diversified index of mid-size value stocks and holding each in about its index weight. On July 29, 2026 Vanguard renamed it from Mid-Cap Value Index Fund, and its index from CRSP US Mid Cap Value to Morningstar US Mid Cap Value, after Morningstar's acquisition of CRSP; strategy is unchanged.",
+      "Cost is 0.07% a year, about $7 per $10,000, with a $3,000 minimum — slightly above the blended mid-cap index fund VIMAX at 0.05%.",
+      "A style-split fund only makes sense if you deliberately want to tilt toward value within mid caps. Otherwise VIMAX owns both halves for less, and a total-market fund owns the whole lot."
+    ],
+    "alternatives": [
+      "FZIPX",
+      "FSMDX",
+      "VIMAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000226/f44891d1.htm"
+  },
+  {
+    "ticker": "VMGMX",
+    "name": "Vanguard Morningstar Mid-Cap Growth Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Mid Cap",
+    "type": "index",
+    "strategy": "Tracks the Morningstar US Mid Cap Growth Index (formerly CRSP US Mid Cap Growth; renamed July 29, 2026) — growth stocks of mid-size US companies.",
+    "expense_ratio": 0.07,
+    "minimum": 3000,
+    "inception": 2011,
+    "best_for": "Investors adding a deliberate mid-cap growth tilt",
+    "editorial": [
+      "VMGMX is the growth half of Vanguard's mid-cap index lineup. It tracks a broadly diversified index of mid-size US growth stocks and holds each in roughly its index weight. Since July 29, 2026 the fund and its index carry Morningstar names (formerly the CRSP US Mid Cap Growth Index) following Morningstar's acquisition of CRSP; the strategy is unchanged.",
+      "The fee is 0.07% a year, about $7 per $10,000, and the minimum is $3,000.",
+      "Growth-only slices tend to be more volatile than the blended market they come from. Unless you want a growth tilt on purpose, VIMAX covers the whole mid-cap market for 0.05%."
+    ],
+    "alternatives": [
+      "FZIPX",
+      "FSMDX",
+      "VIMAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000224/f44890d1.htm"
+  },
+  {
+    "ticker": "VTCLX",
+    "name": "Vanguard Tax-Managed Capital Appreciation Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "S&P 500 / Large Blend",
+    "type": "index",
+    "strategy": "Samples the Russell 1000 Index (large and mid caps) while managing for capital-gains and income tax efficiency.",
+    "expense_ratio": 0.05,
+    "minimum": 10000,
+    "inception": 1994,
+    "best_for": "Taxable-account investors who want large-cap exposure managed for tax efficiency",
+    "editorial": [
+      "VTCLX owns large- and mid-cap US stocks by sampling the Russell 1000 Index — holding a set of stocks that approximates the index's characteristics and performance — while trying to keep both capital gains and dividend income low for taxable investors.",
+      "Cost is 0.05% a year, about $5 per $10,000, but the minimum is $10,000, higher than most Vanguard Admiral funds. That is in line with VFIAX at 0.04%.",
+      "The tax management is the point, and it only matters in a taxable account; in an IRA or 401(k) you gain nothing over an ordinary index fund. The caveat Vanguard's prospectus itself flags is that there is no guarantee the tax strategy works in every year."
+    ],
+    "alternatives": [
+      "FNILX",
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/923202/000092320226000063/f44815d1.htm"
+  },
+  {
+    "ticker": "VTMSX",
+    "name": "Vanguard Tax-Managed Small-Cap Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Small Cap",
+    "type": "index",
+    "strategy": "Samples the S&P SmallCap 600 Index while managing for capital-gains and income tax efficiency; at least 80% in small caps.",
+    "expense_ratio": 0.05,
+    "minimum": 10000,
+    "inception": 1999,
+    "best_for": "Taxable-account investors who want small-cap exposure",
+    "editorial": [
+      "VTMSX tracks the S&P SmallCap 600 Index by sampling — holding stocks that approximate the index — while managing for tax efficiency. At least 80% of net assets stay in small-cap stocks within the index's capitalization range.",
+      "Cost is 0.05% a year, about $5 per $10,000, the same as VSMAX, but the minimum is $10,000 rather than $3,000.",
+      "The tax management is aimed at taxable accounts, and the prospectus notes there is no guarantee the strategy will succeed. Inside a retirement account the tax feature does nothing, so an ordinary small-cap index fund is just as good."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSMAX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/923202/000092320226000066/f44816d1.htm"
+  },
+  {
+    "ticker": "VTMFX",
+    "name": "Vanguard Tax-Managed Balanced Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "About 50%–55% high-quality municipal bonds (actively managed) plus stocks sampled from the Russell 1000 Index, managed for tax efficiency.",
+    "expense_ratio": 0.05,
+    "minimum": 10000,
+    "inception": 1994,
+    "best_for": "Taxable investors in higher brackets who want a tax-aware balanced fund",
+    "editorial": [
+      "VTMFX is a balanced fund built for taxable accounts. About 50% to 55% of assets go into municipal bonds, mostly high quality (typically at least 75% of the bond portion in the top three rating categories) with an average maturity expected between 6 and 12 years. The rest is primarily large- and mid-cap stocks sampled from the Russell 1000 Index with an eye to tax efficiency.",
+      "The fee is 0.05% a year, about $5 per $10,000, with a $10,000 minimum — cheaper than the taxable balanced index fund VBIAX at 0.07%.",
+      "The municipal bonds are the reason to own it, and they only make sense in a taxable account where the federally tax-exempt income the fund seeks is worth more to you. In an IRA, VBIAX's taxable bonds are the better fit."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWINX",
+      "VWELX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/923202/000092320226000064/f44814d1.htm"
+  },
+  {
+    "ticker": "VSCGX",
+    "name": "Vanguard LifeStrategy 40/60 Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Balanced / Allocation",
+    "type": "index",
+    "strategy": "Fund of Vanguard index funds held at a fixed ~40% stocks / 60% bonds (U.S. bonds 42%, U.S. stocks 24%, foreign bonds 18%, foreign stocks 16%). Formerly LifeStrategy Conservative Growth.",
+    "expense_ratio": 0.1,
+    "minimum": 3000,
+    "inception": 1994,
+    "best_for": "Conservative investors who want a fixed 40/60 mix in one fund",
+    "editorial": [
+      "Renamed from LifeStrategy Conservative Growth Fund on May 12, 2026, this fund holds a fixed mix of Vanguard funds targeting about 40% stocks and 60% bonds: 42% US bonds, 24% US stocks, 18% foreign bonds (currency-hedged) and 16% foreign stocks. Unlike a target-date fund, the mix does not change over time.",
+      "The fee is 0.10% a year, about $10 per $10,000, with a $3,000 minimum.",
+      "It suits someone who has settled on a conservative allocation and wants it maintained automatically. The caveat: a fixed 40/60 can be too cautious for a long horizon; if you'd prefer a 60/40 mix, VBIAX does that for 0.07%."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWINX",
+      "VGSTX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/736054/000119312526077506/f44041d1.htm"
+  },
+  {
+    "ticker": "VASGX",
+    "name": "Vanguard LifeStrategy 80/20 Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Balanced / Allocation",
+    "type": "index",
+    "strategy": "Fund of Vanguard index funds held at a fixed ~80% stocks / 20% bonds (U.S. stocks 48%, foreign stocks 32%, U.S. bonds 14%, foreign bonds 6%). Formerly LifeStrategy Growth.",
+    "expense_ratio": 0.1,
+    "minimum": 3000,
+    "inception": 1994,
+    "best_for": "Long-horizon investors who want a fixed, stock-heavy one-fund portfolio",
+    "editorial": [
+      "Formerly LifeStrategy Growth Fund (renamed May 12, 2026), VASGX holds a fixed allocation of about 80% stocks and 20% bonds through Vanguard funds: 48% US stocks, 32% foreign stocks, 14% US bonds and 6% currency-hedged foreign bonds. The mix stays put rather than gliding with age.",
+      "The fee is 0.10% a year, about $10 per $10,000, with a $3,000 minimum.",
+      "It is a sensible one-fund portfolio for a long horizon. Two caveats: the stock-heavy mix will fall hard in bear markets, and because it never gets more conservative on its own, you have to decide when to step down to the 60/40 version."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWELX",
+      "VGSTX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/736054/000119312526077507/f44043d1.htm"
+  },
+  {
+    "ticker": "VSMGX",
+    "name": "Vanguard LifeStrategy 60/40 Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Balanced / Allocation",
+    "type": "index",
+    "strategy": "Fund of Vanguard index funds held at a fixed ~60% stocks / 40% bonds (U.S. stocks 36%, U.S. bonds 28%, foreign stocks 24%, foreign bonds 12%). Formerly LifeStrategy Moderate Growth.",
+    "expense_ratio": 0.1,
+    "minimum": 3000,
+    "inception": 1994,
+    "best_for": "Investors who want a global 60/40 portfolio in one fund",
+    "editorial": [
+      "Renamed from LifeStrategy Moderate Growth Fund on May 12, 2026, VSMGX targets a fixed 60% stocks and 40% bonds through Vanguard funds: 36% US stocks, 24% foreign stocks, 28% US bonds and 12% currency-hedged foreign bonds.",
+      "The fee is 0.10% a year, about $10 per $10,000, with a $3,000 minimum. VBIAX also runs a 60/40 mix for 0.07%, but it indexes only US stocks and US bonds; VSMGX's foreign stocks and bonds are the difference you pay 0.03 points for.",
+      "If you want the classic balanced portfolio with international diversification and no rebalancing chores, this is one of the cheapest ways to get it. Keep it out of taxable accounts if you can, since the bond income is taxable."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWELX",
+      "VGSTX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/736054/000119312526077505/f44044d1.htm"
+  },
+  {
+    "ticker": "VASIX",
+    "name": "Vanguard LifeStrategy 20/80 Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Balanced / Allocation",
+    "type": "index",
+    "strategy": "Fund of Vanguard index funds held at a fixed ~20% stocks / 80% bonds (U.S. bonds 56%, foreign bonds 24%, U.S. stocks 12%, foreign stocks 8%). Formerly LifeStrategy Income.",
+    "expense_ratio": 0.1,
+    "minimum": 3000,
+    "inception": 1994,
+    "best_for": "Very conservative investors who want mostly bonds with a small stock kicker",
+    "editorial": [
+      "Formerly LifeStrategy Income Fund (renamed May 12, 2026), VASIX holds a fixed mix of about 20% stocks and 80% bonds through Vanguard funds: 56% US bonds, 24% currency-hedged foreign bonds, 12% US stocks and 8% foreign stocks.",
+      "The fee is 0.10% a year, about $10 per $10,000, with a $3,000 minimum.",
+      "This is the most conservative LifeStrategy fund. It suits money you need to keep steady, but 80% bonds still lose value when interest rates rise sharply, and the small stock share limits long-run growth. For retirees, VTINX's roughly 30/70 mix at 0.08% is the closest alternative on this site."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWINX",
+      "VGSTX"
+    ],
+    "added": "2026-12-08",
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/736054/000119312526077512/f44042d1.htm"
   }
 ]

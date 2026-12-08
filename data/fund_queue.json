@@ -11,152 +11,152 @@
   {
    "ticker": "VTTVX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/752177/000119312526024997/f43872d1.htm"
   },
   {
    "ticker": "VSVNX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/752177/000119312526025008/f43863d1.htm"
   },
   {
    "ticker": "VLCAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/36405/000003640526000211/f44870d1.htm"
   },
   {
    "ticker": "VFTAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/52848/000005284826000634/f45571d1.htm"
   },
   {
    "ticker": "VEUSX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/857489/000119312526077576/f44215d1.htm"
   },
   {
    "ticker": "VPADX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/857489/000119312526077574/f44209d1.htm"
   },
   {
    "ticker": "VDIGX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/734383/000073438326000132/f45298d1.htm"
   },
   {
    "ticker": "VPMAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/752177/000119312526025001/f43838d1.htm"
   },
   {
    "ticker": "VWNAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/107606/000010760626000017/f44309d1.htm"
   },
   {
    "ticker": "VWNFX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/107606/000010760626000017/f44309d1.htm"
   },
   {
    "ticker": "VEIRX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/826473/000119312526024983/f43851d1.htm"
   },
   {
    "ticker": "VGHAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/734383/000073438326000131/f45296d1.htm"
   },
   {
    "ticker": "VGENX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/734383/000073438326000140/f45295d1.htm"
   },
   {
    "ticker": "VWUAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/52848/000119312526483061/f46793d1.htm"
   },
   {
    "ticker": "VEXPX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/34066/000119312526077567/f44198d1.htm"
   },
   {
    "ticker": "VSEQX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/932471/000119312526024988/f43857d1.htm"
   },
   {
    "ticker": "VMVAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/36405/000003640526000226/f44891d1.htm"
   },
   {
    "ticker": "VMGMX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/36405/000003640526000224/f44890d1.htm"
   },
   {
    "ticker": "VTCLX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/923202/000092320226000063/f44815d1.htm"
   },
   {
    "ticker": "VTMSX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/923202/000092320226000066/f44816d1.htm"
   },
   {
    "ticker": "VTMFX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/923202/000092320226000064/f44814d1.htm"
   },
   {
    "ticker": "VSCGX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/736054/000119312526077506/f44041d1.htm"
   },
   {
    "ticker": "VASGX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/736054/000119312526077507/f44043d1.htm"
   },
   {
    "ticker": "VSMGX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/736054/000119312526077505/f44044d1.htm"
   },
   {
    "ticker": "VASIX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-08: added; verified against https://www.sec.gov/Archives/edgar/data/736054/000119312526077512/f44042d1.htm"
   },
   {
    "ticker": "VWIAX",
