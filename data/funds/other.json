@@ -19,7 +19,9 @@
       "PRFDX",
       "OAKMX",
       "DODFX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197960/d42954d497k.htm"
   },
   {
     "ticker": "DODIX",
@@ -41,7 +43,9 @@
       "FXNAX",
       "PTTRX",
       "MWTRX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197964/d120290d497k.htm"
   },
   {
     "ticker": "DODFX",
@@ -62,7 +66,9 @@
       "VTIAX",
       "FTIHX",
       "DODGX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197961/d110068d497k.htm"
   },
   {
     "ticker": "PTTRX",
@@ -252,7 +258,9 @@
       "VIGAX",
       "FBGRX",
       "TWCUX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1217673/000119312526196143/d131174d497k.htm"
   },
   {
     "ticker": "MDLOX",
@@ -315,7 +323,9 @@
       "VVIAX",
       "DODGX",
       "OAKMX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1096344/000119312526127921/d97586d497k.htm"
   },
   {
     "ticker": "SEQUX",
@@ -369,7 +379,7 @@
     "category": "Large Value",
     "type": "active",
     "strategy": "Patient value investing that will hold large cash stakes when prices are unattractive; quality-at-a-discount focus.",
-    "expense_ratio": 0.70,
+    "expense_ratio": 0.7,
     "minimum": 100000,
     "inception": 1992,
     "best_for": "Defensive value investors who want a manager willing to sit in cash",

@@ -318,7 +318,9 @@
       "VIGAX",
       "FBGRX",
       "TRBCX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/24238/000002423826000030/filing10989.htm"
   },
   {
     "ticker": "FBGRX",
@@ -340,7 +342,9 @@
       "FCNTX",
       "VIGAX",
       "TRBCX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000233/filing13117.htm"
   },
   {
     "ticker": "FMAGX",
@@ -383,7 +387,9 @@
       "FPURX",
       "VWELX",
       "PRWCX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/81205/000008120526000141/filing13337.htm"
   },
   {
     "ticker": "FPURX",
@@ -446,7 +452,9 @@
       "VFORX",
       "SWYGX",
       "FXIFX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000441/filing12325.htm"
   },
   {
     "ticker": "FIPFX",
@@ -488,6 +496,8 @@
       "VTTSX",
       "SWYNX",
       "FIPFX"
-    ]
+    ],
+    "verified": "2026-12-08",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000445/filing12325.htm"
   }
 ]
