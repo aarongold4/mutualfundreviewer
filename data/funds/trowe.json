@@ -82,7 +82,9 @@
       "VVIAX",
       "VHYAX",
       "DODGX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/775688/000199937126004338/eif-497k_030126.htm"
   },
   {
     "ticker": "PRDGX",
@@ -103,7 +105,9 @@
       "VDADX",
       "VHYAX",
       "JENSX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/894024/000199937126004322/dgf-497k_030126.htm"
   },
   {
     "ticker": "PRNHX",

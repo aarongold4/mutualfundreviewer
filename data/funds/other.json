@@ -111,7 +111,9 @@
       "DODIX",
       "PTTRX",
       "VBTLX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526321564/d133330d497k.htm"
   },
   {
     "ticker": "MWTRX",
@@ -132,7 +134,9 @@
       "VBTLX",
       "DODIX",
       "PTTRX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1028621/000119312526323210/d111195d497k.htm"
   },
   {
     "ticker": "OAKMX",
@@ -153,7 +157,9 @@
       "DODGX",
       "VVIAX",
       "YACKX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/872323/000110465926038905/tm269735d5_497k.htm"
   },
   {
     "ticker": "PRBLX",
@@ -174,7 +180,9 @@
       "FXAIX",
       "VFIAX",
       "JENSX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/866256/000119312526195559/d97941d497k.htm"
   },
   {
     "ticker": "FPACX",
@@ -195,7 +203,9 @@
       "VWELX",
       "PRWCX",
       "VBIAX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/924727/000110465926054845/tm2611100d6_497k.htm"
   },
   {
     "ticker": "SGENX",
@@ -281,7 +291,9 @@
       "VBIAX",
       "VTWAX",
       "FPACX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/834237/000119312526379663/d325401d497k.htm"
   },
   {
     "ticker": "HACAX",
@@ -302,7 +314,9 @@
       "FSPGX",
       "TRBCX",
       "FBGRX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/793769/000119312526078673/d36749d497k.htm"
   },
   {
     "ticker": "FAIRX",
@@ -370,7 +384,9 @@
       "VDADX",
       "PRBLX",
       "FXAIX"
-    ]
+    ],
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/887215/000089418926026523/jensenqualitygrowthfundsum.htm"
   },
   {
     "ticker": "YACKX",
