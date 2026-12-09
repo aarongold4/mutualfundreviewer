@@ -161,152 +161,152 @@
   {
    "ticker": "VWIAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/105544/000119312526024979/f43809d1.htm"
   },
   {
    "ticker": "VWENX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/105563/000010556326000104/f44458d1.htm"
   },
   {
    "ticker": "VBIRX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/794105/000079410526000112/f44800d1.htm"
   },
   {
    "ticker": "VBILX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/794105/000079410526000109/f44795d1.htm"
   },
   {
    "ticker": "VBLAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/794105/000079410526000111/f44797d1.htm Purchase fee eliminated per 497 supplement 2026-08-04 https://www.sec.gov/Archives/edgar/data/52848/000102188226000648/f45888d1.htm"
   },
   {
    "ticker": "VFSUX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/106444/000010644426000215/f45302d1.htm"
   },
   {
    "ticker": "VFIDX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/106444/000010644426000220/f45289d1.htm"
   },
   {
    "ticker": "VWEAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/106444/000010644426000221/f45313d1.htm Strategy per 497 supplement 2026-06-22 https://www.sec.gov/Archives/edgar/data/106444/000010644426000259/f45560d1.htm"
   },
   {
    "ticker": "VAIPX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/794105/000079410526000122/f44835d1.htm Strategy per 497 supplement 2026-09-29 https://www.sec.gov/Archives/edgar/data/794105/000079410526000298/f46278d1.htm"
   },
   {
    "ticker": "VSBSX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/1021882/000102188226000456/f45485d1.htm"
   },
   {
    "ticker": "VSIGX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/1021882/000102188226000452/f45492d1.htm"
   },
   {
    "ticker": "VLGSX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/1021882/000102188226000451/f45487d1.htm"
   },
   {
    "ticker": "VTAPX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/836906/000119312526024985/f43881d1.htm"
   },
   {
    "ticker": "VWIUX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/225997/000119312526077544/f44088d1.htm"
   },
   {
    "ticker": "VWLUX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/225997/000119312526077549/f44101d1.htm"
   },
   {
    "ticker": "VMLUX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/225997/000119312526077541/f44084d1.htm"
   },
   {
    "ticker": "VTEAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/225997/000119312526077554/f44107d1.htm"
   },
   {
    "ticker": "VCADX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/783401/000078340126000052/f44462d1.htm"
   },
   {
    "ticker": "VMFXX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/106830/000010683026000009/f45536d1.htm"
   },
   {
    "ticker": "VUSXX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/891190/000089119026000223/f45535d1.htm"
   },
   {
    "ticker": "VIHAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/1004655/000119312526077542/f44081d1.htm Purchase/redemption fees eliminated per 497 supplement 2026-08-04 https://www.sec.gov/Archives/edgar/data/52848/000102188226000648/f45888d1.htm"
   },
   {
    "ticker": "VTRIX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/313850/000119312526077526/f44053d1.htm Sprucegrove exit per 497 supplement 2026-11-10 https://www.sec.gov/Archives/edgar/data/313850/000031385026000213/f46680d1.htm"
   },
   {
    "ticker": "VWILX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/52848/000005284826000660/f45462d1.htm"
   },
   {
    "ticker": "VGRLX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/857489/000085748926000105/f44739d1.htm Purchase/redemption fees eliminated per 497 supplement 2026-08-04 https://www.sec.gov/Archives/edgar/data/52848/000102188226000648/f45888d1.htm"
   },
   {
    "ticker": "VINEX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-09: added; verified against https://www.sec.gov/Archives/edgar/data/1004655/000119312526077540/f44080d1.htm Advisor change per 497 supplement 2026-11-23 https://www.sec.gov/Archives/edgar/data/1004655/000100465526000528/f46713d1.htm"
   },
   {
    "ticker": "VFSAX",

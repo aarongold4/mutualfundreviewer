@@ -1312,5 +1312,629 @@
     "added": "2026-12-08",
     "verified": "2026-12-08",
     "source_url": "https://www.sec.gov/Archives/edgar/data/736054/000119312526077512/f44042d1.htm"
+  },
+  {
+    "ticker": "VWIAX",
+    "name": "Vanguard Wellesley Income Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed: typically 60%–65% investment-grade bonds (corporate, Treasury, agency, mortgage-backed) and 35%–40% dividend-focused, value-leaning stocks.",
+    "expense_ratio": 0.15,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Conservative investors and retirees with $50,000+ who want an income-oriented, mostly-bond active fund",
+    "editorial": [
+      "VWIAX is the Admiral share class of Vanguard Wellesley Income Fund. The fund typically keeps 60% to 65% of its assets in investment-grade bonds (corporate, U.S. Treasury, government agency and mortgage-backed) and the remaining 35% to 40% in stocks of companies with above-average dividends or expectations of rising dividends, which gives the stock side a value tilt.",
+      "The Admiral fee is 0.15% a year, about $15 per $10,000, but opening an account takes $50,000. The Investor class, VWINX, costs 0.22% with a $3,000 minimum. An all-index balanced option such as VBIAX costs 0.07%, though it holds the reverse mix: 60% stocks, 40% bonds.",
+      "Who it fits: conservative investors and retirees who want income and a bond-heavy portfolio run by an active manager in a single fund. The caveat is that roughly two-thirds of the fund is bonds, so it can lose value when interest rates rise, and you are paying about twice an index balanced fund's fee for the manager's choices."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VSCGX",
+      "VASIX",
+      "VWINX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/105544/000119312526024979/f43809d1.htm"
+  },
+  {
+    "ticker": "VWENX",
+    "name": "Vanguard Wellington Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed: typically 60%–70% large-company, mostly dividend-paying value stocks and 30%–40% mainly investment-grade bonds.",
+    "expense_ratio": 0.16,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want a classic actively managed stock/bond balanced fund at a low fee",
+    "editorial": [
+      "VWENX is the Admiral share class of Vanguard Wellington Fund. It typically invests 60% to 70% of its assets in stocks of established large companies, mostly dividend payers that the advisor sees as undervalued but with prospects for improvement, and the remaining 30% to 40% mainly in fixed income: investment-grade corporate bonds plus some U.S. Treasury, government agency and mortgage-backed bonds.",
+      "The Admiral fee is 0.16% a year, about $16 per $10,000, with a $50,000 minimum. The Investor class, VWELX, costs 0.24% and opens at $3,000. The index alternative, VBIAX, holds a fixed 60/40 stock/bond mix for 0.07%.",
+      "Who it fits: someone who wants one fund that holds both stocks and bonds and likes a value-oriented active manager. The honest caveat: the mix is closer to an index balanced fund than the fee gap suggests, so you are paying extra for stock selection that may or may not beat the index over your holding period."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VSMGX",
+      "VWELX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000010556326000104/f44458d1.htm"
+  },
+  {
+    "ticker": "VBIRX",
+    "name": "Vanguard Short-Term Bond Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. 1-5 Year Government/Credit Float Adjusted Index — investment-grade U.S. government, corporate and international dollar bonds maturing in 1 to 5 years.",
+    "expense_ratio": 0.06,
+    "minimum": 3000,
+    "inception": 2001,
+    "best_for": "Investors who want a cheap, low-volatility core bond fund for money needed in a few years",
+    "editorial": [
+      "VBIRX tracks the Bloomberg U.S. 1-5 Year Government/Credit Float Adjusted Index: U.S. government, investment-grade corporate and investment-grade international dollar-denominated bonds with 1 to 5 years to maturity. It samples the index rather than holding every bond, and the prospectus gives the index's average maturity as 2.82 years at the end of 2025.",
+      "The fee is 0.06% a year, about $6 per $10,000, with a $3,000 minimum. That is close to a total bond market index fund like VBTLX at 0.04%.",
+      "Who it fits: money you may need in the next few years, or investors who want less interest-rate swing than a total bond fund. The trade-off is lower long-run yield, and unlike a total bond fund it holds no mortgage-backed securities."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "SWAGX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000112/f44800d1.htm"
+  },
+  {
+    "ticker": "VBILX",
+    "name": "Vanguard Intermediate-Term Bond Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. 5-10 Year Government/Credit Float Adjusted Index — investment-grade U.S. government, corporate and international dollar bonds maturing in 5 to 10 years.",
+    "expense_ratio": 0.06,
+    "minimum": 3000,
+    "inception": 2001,
+    "best_for": "Investors who want a cheap index bond fund with more yield and rate risk than short-term bonds",
+    "editorial": [
+      "VBILX tracks the Bloomberg U.S. 5-10 Year Government/Credit Float Adjusted Index: U.S. government, investment-grade corporate and investment-grade international dollar-denominated bonds maturing in 5 to 10 years. It samples the index, and the prospectus gives the index's average maturity as 7.21 years at the end of 2025.",
+      "The fee is 0.06% a year, about $6 per $10,000, with a $3,000 minimum.",
+      "Who it fits: investors who want a middle-of-the-road government-and-corporate bond fund and accept more price movement than a short-term fund. Most people are better served by a total bond index fund such as VBTLX at 0.04%, which spreads across all maturities and adds mortgage bonds; VBILX makes sense mainly as a deliberate maturity choice."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "SWAGX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000109/f44795d1.htm"
+  },
+  {
+    "ticker": "VBLAX",
+    "name": "Vanguard Long-Term Bond Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. Long Government/Credit Float Adjusted Index — investment-grade U.S. government, corporate and international dollar bonds maturing in more than 10 years.",
+    "expense_ratio": 0.06,
+    "minimum": 3000,
+    "inception": 2019,
+    "best_for": "Investors who deliberately want long-maturity bonds and can stomach large price swings",
+    "editorial": [
+      "VBLAX tracks the Bloomberg U.S. Long Government/Credit Float Adjusted Index: U.S. government, investment-grade corporate and investment-grade international dollar-denominated bonds maturing in more than 10 years. The prospectus gives the index's average maturity as 22.04 years at the end of 2025. The Admiral share class launched in 2019.",
+      "The fee is 0.06% a year, about $6 per $10,000, with a $3,000 minimum. The 0.50% purchase fee this fund used to charge was eliminated on August 4, 2026, per a Vanguard prospectus supplement.",
+      "The caveat is interest-rate risk: with maturities this long, the fund's price can fall sharply when rates rise. It is a tool for investors matching long-dated liabilities or deliberately adding duration, not a core holding; for that, VBTLX at 0.04% is the simpler default."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "SWAGX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000111/f44797d1.htm"
+  },
+  {
+    "ticker": "VFSUX",
+    "name": "Vanguard Short-Term Investment-Grade Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% investment-grade bonds, average maturity of 1 to 4 years; may use derivatives.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want an actively managed short-term, mostly corporate-grade bond fund",
+    "editorial": [
+      "VFSUX is the Admiral share class of Vanguard Short-Term Investment-Grade Fund. It is actively managed, puts at least 80% of net assets in investment-grade bonds (rated Baa3 or better, or judged comparable), keeps an average maturity of 1 to 4 years, and may use derivatives such as futures, options and swaps.",
+      "The Admiral fee is 0.09% a year, about $9 per $10,000, but the minimum is $50,000. The Investor class, VFSTX, costs 0.20% with a $3,000 minimum. The index alternative, VBIRX, covers a similar 1-5 year maturity range for 0.06% with a $3,000 minimum.",
+      "Who it fits: investors who want short-term bonds with an active manager picking credits. The caveat: you take more credit risk than a Treasury-heavy index fund, and with the index option only a few basis points cheaper and a far lower minimum, VBIRX is the simpler choice for most people."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VBIRX",
+      "VSBSX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000215/f45302d1.htm"
+  },
+  {
+    "ticker": "VFIDX",
+    "name": "Vanguard Intermediate-Term Investment-Grade Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% investment-grade bonds, average maturity of 5 to 10 years; may use derivatives.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want an actively managed intermediate-term investment-grade bond fund",
+    "editorial": [
+      "VFIDX is the Admiral share class of Vanguard Intermediate-Term Investment-Grade Fund. It is actively managed, invests at least 80% of net assets in investment-grade bonds (rated Baa3 or better, or judged comparable), keeps an average maturity of 5 to 10 years, and may use derivatives.",
+      "The Admiral fee is 0.09% a year, about $9 per $10,000, with a $50,000 minimum. The Investor class, VFICX, costs 0.20% and opens at $3,000. The index counterpart for this maturity range, VBILX, costs 0.06% with a $3,000 minimum.",
+      "Who it fits: bond investors who want intermediate maturities and are willing to pay a small premium for active credit selection. Expect more interest-rate sensitivity than a short-term fund, and remember a total bond index fund like VBTLX at 0.04% already covers this territory."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VBILX",
+      "VSIGX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000220/f45289d1.htm"
+  },
+  {
+    "ticker": "VWEAX",
+    "name": "Vanguard High-Yield Corporate Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in high-yield (\"junk\") corporate bonds, loans and similar instruments, mostly short- and intermediate-term maturities.",
+    "expense_ratio": 0.12,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want a low-cost junk-bond allocation and accept credit risk",
+    "editorial": [
+      "VWEAX is the Admiral share class of Vanguard High-Yield Corporate Fund. It invests mainly in higher-risk corporate bonds with medium- and lower-range credit ratings, commonly called junk bonds, with mostly short- and intermediate-term maturities. Under strategy language Vanguard adopted on or about June 22, 2026, at least 80% of net assets go to high-yield investments, which can include bonds rated below BBB-/Baa3 and loans rated Baa3 or below; up to 20% can go to bonds rated below B, lower-quality loans, convertibles or preferred stock.",
+      "The Admiral fee is 0.12% a year, about $12 per $10,000, with a $50,000 minimum. The Investor class, VWEHX, costs 0.22% with a $3,000 minimum. That is cheap for a high-yield fund, but it is three times a total bond index fund's 0.04%.",
+      "The caveat is credit risk: junk bonds can drop alongside stocks in a downturn, so this is not a safe-haven bond fund. It fits as a small satellite holding for investors who want extra income and understand the risk, not as a replacement for a core investment-grade bond fund."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "SWAGX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000221/f45313d1.htm"
+  },
+  {
+    "ticker": "VAIPX",
+    "name": "Vanguard Inflation-Protected Securities Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% investment-grade inflation-indexed bonds, mainly U.S. TIPS; average maturity generally 4 to 10 years.",
+    "expense_ratio": 0.1,
+    "minimum": 50000,
+    "inception": 2005,
+    "best_for": "Investors with $50,000+ who want broad TIPS exposure to hedge inflation",
+    "editorial": [
+      "VAIPX is the Admiral share class of Vanguard Inflation-Protected Securities Fund. It invests at least 80% of net assets in investment-grade inflation-indexed bonds, primarily U.S. Treasury Inflation-Protected Securities (TIPS), whose principal and interest adjust with the Consumer Price Index. A September 29, 2026 supplement shortened the expected average maturity range to 4 to 10 years (from 7 to 20) and allowed some non-inflation-indexed agency bonds and agency mortgage-backed securities.",
+      "The Admiral fee is 0.10% a year, about $10 per $10,000, with a $50,000 minimum. The Investor class, VIPSX, costs 0.20% with a $3,000 minimum.",
+      "Who it fits: investors who want a dedicated hedge against unexpected inflation in the bond part of their portfolio. TIPS still lose value when real interest rates rise. If you want less rate risk, the index fund VTAPX holds only TIPS maturing within five years, for 0.06% with a $3,000 minimum."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VTAPX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000122/f44835d1.htm"
+  },
+  {
+    "ticker": "VSBSX",
+    "name": "Vanguard Short-Term Treasury Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. Treasury 1-3 Year Index — U.S. Treasury bonds maturing in 1 to 3 years.",
+    "expense_ratio": 0.06,
+    "minimum": 3000,
+    "inception": 2009,
+    "best_for": "Savers who want a cheap, very low-risk Treasury fund for near-term money",
+    "editorial": [
+      "VSBSX tracks the Bloomberg U.S. Treasury 1-3 Year Index: bonds issued by the U.S. Treasury (excluding inflation-protected and floating-rate issues) maturing in 1 to 3 years. It samples the index, whose average maturity the prospectus put at 2 years as of August 31, 2025.",
+      "The fee is 0.06% a year, about $6 per $10,000, with a $3,000 minimum.",
+      "Who it fits: a home-down-payment fund or emergency reserve where you want Treasury credit quality and a bit more yield potential than cash, with small price swings. It is not risk-free: if rates rise, the share price can dip. For money you might need tomorrow, a money market fund such as VUSXX keeps a stable $1 share price target."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VBIRX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1021882/000102188226000456/f45485d1.htm"
+  },
+  {
+    "ticker": "VSIGX",
+    "name": "Vanguard Intermediate-Term Treasury Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. Treasury 3-10 Year Index — U.S. Treasury bonds maturing in 3 to 10 years.",
+    "expense_ratio": 0.06,
+    "minimum": 3000,
+    "inception": 2010,
+    "best_for": "Investors who want pure Treasury exposure in the intermediate maturity range at index cost",
+    "editorial": [
+      "VSIGX tracks the Bloomberg U.S. Treasury 3-10 Year Index: U.S. Treasury bonds (excluding inflation-protected and floating-rate issues) maturing in 3 to 10 years. It samples the index, whose average maturity the prospectus put at 5.6 years as of August 31, 2025.",
+      "The fee is 0.06% a year, about $6 per $10,000, with a $3,000 minimum.",
+      "Who it fits: investors who want the credit safety of Treasuries without the corporate and mortgage bonds in a total bond fund. Treasuries can still lose value when interest rates rise, and an all-Treasury fund usually yields less than a total bond fund such as VBTLX (0.04%)."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VBILX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1021882/000102188226000452/f45492d1.htm"
+  },
+  {
+    "ticker": "VLGSX",
+    "name": "Vanguard Long-Term Treasury Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. Long Treasury Index — U.S. Treasury bonds maturing in more than 10 years.",
+    "expense_ratio": 0.06,
+    "minimum": 3000,
+    "inception": 2010,
+    "best_for": "Investors deliberately adding long-duration Treasuries as a portfolio diversifier",
+    "editorial": [
+      "VLGSX tracks the Bloomberg U.S. Long Treasury Index: U.S. Treasury bonds (excluding inflation-protected and floating-rate issues) maturing in more than 10 years. It samples the index, whose average maturity the prospectus put at 22 years as of August 31, 2025.",
+      "The fee is 0.06% a year, about $6 per $10,000, with a $3,000 minimum.",
+      "The caveat is interest-rate risk. With maturities this long, the share price can fall a lot when rates rise, even though default risk is minimal. Use it as a deliberate long-duration position, not as a safe place to park cash. For a core bond holding, VBTLX at 0.04% is the default."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VBLAX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1021882/000102188226000451/f45487d1.htm"
+  },
+  {
+    "ticker": "VTAPX",
+    "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. Treasury Inflation-Protected Securities (TIPS) 0-5 Years Index — TIPS with less than 5 years to maturity.",
+    "expense_ratio": 0.06,
+    "minimum": 3000,
+    "inception": 2012,
+    "best_for": "Investors who want an inflation hedge with little interest-rate risk",
+    "editorial": [
+      "VTAPX tracks the Bloomberg U.S. Treasury Inflation-Protected Securities (TIPS) 0-5 Years Index: inflation-protected U.S. Treasury bonds with less than five years left to maturity. It aims to hold all, or substantially all, of the index's securities, and the prospectus gave the index's average maturity as 2.4 years as of September 30, 2025.",
+      "The fee is 0.06% a year, about $6 per $10,000, with a $3,000 minimum.",
+      "Who it fits: investors, especially those near or in retirement, who want spending money protected against inflation without the bigger price swings of long-dated TIPS. The trade-off is that short TIPS give less protection if inflation stays high for many years, and their income moves with inflation, so payouts can be uneven."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VAIPX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/836906/000119312526024985/f43881d1.htm"
+  },
+  {
+    "ticker": "VWIUX",
+    "name": "Vanguard Intermediate-Term Tax-Exempt Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed national municipal bond fund: at least 80% federally tax-exempt income, average maturity of 6 to 12 years, mostly top-three credit ratings.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Taxpayers in higher brackets with $50,000+ who want federally tax-free income",
+    "editorial": [
+      "VWIUX is the Admiral share class of Vanguard Intermediate-Term Tax-Exempt Fund. As a fundamental policy it puts at least 80% of net assets in securities whose income is exempt from federal income tax, mainly state and local municipal bonds. It targets an average maturity of 6 to 12 years and typically keeps at least 75% in bonds rated in the top three credit categories (Aaa, Aa, A or equivalent).",
+      "The Admiral fee is 0.09% a year, about $9 per $10,000, with a $50,000 minimum. The Investor class, VWITX, costs 0.17% with a $3,000 minimum. The muni index fund VTEAX costs 0.07% with a $3,000 minimum.",
+      "Who it fits: investors in a high tax bracket holding bonds in a taxable account. In an IRA or 401(k) the tax exemption is wasted, so a taxable bond fund usually makes more sense there. Munis also carry interest-rate and credit risk, and the fund may still produce taxable capital gains."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VMLUX",
+      "VWLUX",
+      "VCADX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077544/f44088d1.htm"
+  },
+  {
+    "ticker": "VWLUX",
+    "name": "Vanguard Long-Term Tax-Exempt Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed national municipal bond fund: at least 80% federally tax-exempt income, average maturity of 10 to 25 years, mostly top-three credit ratings.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "High-bracket taxable investors with $50,000+ who want long-maturity tax-free income",
+    "editorial": [
+      "VWLUX is the Admiral share class of Vanguard Long-Term Tax-Exempt Fund. As a fundamental policy it puts at least 80% of net assets in securities whose income is exempt from federal income tax, mainly state and local municipal bonds, and it targets an average maturity of 10 to 25 years. At least 75% typically sits in bonds rated in the top three credit categories.",
+      "The Admiral fee is 0.09% a year, about $9 per $10,000, with a $50,000 minimum. The Investor class, VWLTX, costs 0.17% and opens at $3,000.",
+      "The caveat is interest-rate risk: the long maturities mean bigger price swings than an intermediate or limited-term muni fund. It only makes sense in a taxable account for investors whose tax bracket makes tax-free income worth the extra risk. The broad muni index fund VTEAX costs 0.07% with a $3,000 minimum."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VMLUX",
+      "VWIUX",
+      "VCADX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077549/f44101d1.htm"
+  },
+  {
+    "ticker": "VMLUX",
+    "name": "Vanguard Limited-Term Tax-Exempt Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed national municipal bond fund: at least 80% federally tax-exempt income, average maturity of 2 to 6 years, mostly top-three credit ratings.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "High-bracket taxable investors with $50,000+ who want short-maturity tax-free income",
+    "editorial": [
+      "VMLUX is the Admiral share class of Vanguard Limited-Term Tax-Exempt Fund. As a fundamental policy it puts at least 80% of net assets in securities whose income is exempt from federal income tax, mainly state and local municipal bonds, with a target average maturity of 2 to 6 years. At least 75% typically sits in bonds rated in the top three credit categories.",
+      "The Admiral fee is 0.09% a year, about $9 per $10,000, with a $50,000 minimum. The Investor class, VMLTX, costs 0.17% with a $3,000 minimum.",
+      "Who it fits: taxable-account investors in higher brackets who want a steadier, shorter-maturity muni fund, for example for cash needed in a few years. Lower rate risk also means lower yield, and the tax advantage is useless inside a retirement account."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWIUX",
+      "VWLUX",
+      "VCADX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077541/f44084d1.htm"
+  },
+  {
+    "ticker": "VTEAX",
+    "name": "Vanguard Tax-Exempt Bond Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "index",
+    "strategy": "Tracks the S&P National AMT-Free Municipal Bond Index — investment-grade U.S. municipal bonds exempt from federal income tax and the AMT.",
+    "expense_ratio": 0.07,
+    "minimum": 3000,
+    "inception": 2015,
+    "best_for": "Taxable-account investors who want the cheapest broad municipal bond index fund",
+    "editorial": [
+      "VTEAX tracks the S&P National AMT-Free Municipal Bond Index, the investment-grade segment of the U.S. municipal bond market, made of bonds whose interest is exempt from federal income tax and the federal alternative minimum tax. Bonds from U.S. territories are excluded. The fund samples the index rather than holding every bond.",
+      "The fee is 0.07% a year, about $7 per $10,000, with a $3,000 minimum. That is the cheapest municipal bond fund on this site, and it avoids the $50,000 Admiral minimum on Vanguard's actively managed muni funds.",
+      "Who it fits: investors in higher tax brackets who hold bonds in a taxable account. Run the after-tax math first, though: in a lower bracket, or inside an IRA or 401(k), a taxable bond fund like VBTLX usually comes out ahead."
+    ],
+    "alternatives": [
+      "VMLUX",
+      "VWIUX",
+      "VWLUX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077554/f44107d1.htm"
+  },
+  {
+    "ticker": "VCADX",
+    "name": "Vanguard California Intermediate-Term Tax-Exempt Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed California municipal bond fund: at least 80% income exempt from federal and California tax, mostly investment-grade, average maturity of 6 to 12 years.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "California residents in high tax brackets with $50,000+ seeking double-tax-free income",
+    "editorial": [
+      "VCADX is the Admiral share class of Vanguard California Intermediate-Term Tax-Exempt Fund. As a fundamental policy it puts at least 80% of net assets in securities whose income is exempt from both federal and California state taxes, mainly high-quality bonds issued by California state and local governments and public authorities. It buys mainly investment-grade bonds and targets an average maturity of 6 to 12 years.",
+      "The Admiral fee is 0.09% a year, about $9 per $10,000, with a $50,000 minimum. The Investor class, VCAIX, costs 0.14% with a $3,000 minimum.",
+      "Who it fits: California residents in high brackets holding bonds in a taxable account, for whom the state tax exemption adds to the federal one. The caveat is concentration: every holding depends on California issuers. Investors outside California get no state tax benefit and are better off with a national fund such as VTEAX (0.07%)."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VMLUX",
+      "VWIUX",
+      "VWLUX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/783401/000078340126000052/f44462d1.htm"
+  },
+  {
+    "ticker": "VMFXX",
+    "name": "Vanguard Federal Money Market Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Money Market",
+    "type": "active",
+    "strategy": "Government money market fund: invests essentially all assets in U.S. government securities and government-collateralized repos; seeks a stable $1 share price.",
+    "expense_ratio": 0.11,
+    "minimum": 3000,
+    "inception": 1981,
+    "best_for": "Emergency funds and cash waiting to be invested",
+    "editorial": [
+      "VMFXX is a government money market fund. It invests in high-quality, short-term U.S. government securities and repurchase agreements backed by government securities or cash, and generally holds 100% of its assets in those instruments. It seeks to keep a stable $1 share price, with an average maturity of 60 days or less.",
+      "The fee is 0.11% a year, about $11 per $10,000, with a $3,000 minimum.",
+      "Who it fits: emergency funds and cash waiting to be invested. It is not a bank account and is not FDIC-insured; the prospectus says it cannot guarantee the $1 price, though government money funds are designed to be very stable. If you only want Treasury exposure, VUSXX costs less, at 0.07%."
+    ],
+    "alternatives": [
+      "VUSXX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106830/000010683026000009/f45536d1.htm"
+  },
+  {
+    "ticker": "VUSXX",
+    "name": "Vanguard Treasury Money Market Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Money Market",
+    "type": "active",
+    "strategy": "Government money market fund that seeks to invest 100% in U.S. Treasury securities and Treasury-backed repurchase agreements with the Federal Reserve Bank of New York; seeks a stable $1 share price.",
+    "expense_ratio": 0.07,
+    "minimum": 3000,
+    "inception": 1992,
+    "best_for": "Cash reserves where Treasury-only holdings and state-tax considerations matter",
+    "editorial": [
+      "VUSXX is a government money market fund that seeks to invest 100% (and will invest at least 80%) of net assets in U.S. Treasury securities and repurchase agreements fully backed by Treasuries. The prospectus says all of its repurchase agreements are with the Federal Reserve Bank of New York. It seeks a stable $1 share price.",
+      "The fee is 0.07% a year, about $7 per $10,000, with a $3,000 minimum. That is cheaper than Vanguard's Federal Money Market Fund, VMFXX, at 0.11%.",
+      "Who it fits: emergency funds and cash reserves where you want the plainest possible holdings. Like any money fund, it is not FDIC-insured and the prospectus says the $1 price is not guaranteed. Interest on U.S. Treasuries is generally exempt from state income tax, but states differ on how they treat money-fund dividends, so check your own state's rules."
+    ],
+    "alternatives": [
+      "VMFXX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/891190/000089119026000223/f45535d1.htm"
+  },
+  {
+    "ticker": "VIHAX",
+    "name": "Vanguard International High Dividend Yield Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "International",
+    "type": "index",
+    "strategy": "Tracks the FTSE All-World ex US High Dividend Yield Index — developed- and emerging-market stocks outside the U.S. with above-average forecast dividend yields, excluding REITs.",
+    "expense_ratio": 0.16,
+    "minimum": 3000,
+    "inception": 2016,
+    "best_for": "Income-focused investors who want an international dividend tilt at index cost",
+    "editorial": [
+      "VIHAX tracks the FTSE All-World ex US High Dividend Yield Index: companies in developed and emerging markets outside the United States that are forecast to pay above-average dividend yields, excluding real estate investment trusts. The fund samples the index rather than holding every stock.",
+      "The fee is 0.16% a year, about $16 per $10,000, with a $3,000 minimum. The 0.25% purchase fee and 0.25% redemption fee in the February 2026 prospectus were eliminated on August 4, 2026, per a Vanguard supplement. A plain total international index fund such as VTIAX costs 0.09%.",
+      "Who it fits: investors who want income and a value-leaning slice of foreign stocks. The caveat is that a dividend screen narrows the market and can tilt the fund toward a few sectors, and high dividends are taxed every year in a taxable account. For most people, a broad international index fund is the simpler default."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FSPSX",
+      "VFWAX",
+      "VTIAX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1004655/000119312526077542/f44081d1.htm"
+  },
+  {
+    "ticker": "VTRIX",
+    "name": "Vanguard International Value Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed by multiple advisors: value stocks of companies outside the U.S., all market caps, developed and emerging markets.",
+    "expense_ratio": 0.36,
+    "minimum": 3000,
+    "inception": 1983,
+    "best_for": "Investors who want an actively managed, value-oriented international stock fund",
+    "editorial": [
+      "VTRIX invests mainly in stocks of companies outside the United States that one of its advisors considers undervalued, across large, mid and small companies in developed and emerging markets. It uses multiple advisors, each running its own portfolio. Vanguard filed a supplement on November 10, 2026 saying advisor Sprucegrove Investment Management intends to end its advisory agreement on or about December 21, 2026; the fund's objective and strategies are unchanged.",
+      "The fee is 0.36% a year, about $36 per $10,000, with a $3,000 minimum. That is four times the 0.09% of a total international index fund such as VTIAX.",
+      "Who it fits: investors who specifically want a value tilt abroad and accept paying for active management. Keep in mind that the advisory lineup is changing at year-end, and that a broad international index fund remains the cost-first default."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FSPSX",
+      "VTIAX",
+      "DODFX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313850/000119312526077526/f44053d1.htm"
+  },
+  {
+    "ticker": "VWILX",
+    "name": "Vanguard International Growth Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed by multiple advisors: growth stocks of companies outside the U.S., all market caps, developed and emerging markets.",
+    "expense_ratio": 0.26,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want an aggressive, growth-oriented international active fund",
+    "editorial": [
+      "VWILX is the Admiral share class of Vanguard International Growth Fund. It invests mainly in stocks of companies outside the United States, in developed and emerging markets, that its advisors consider to have above-average growth potential, across large, mid and small companies. Multiple advisors each run an independent portfolio.",
+      "The Admiral fee is 0.26% a year, about $26 per $10,000, with a $50,000 minimum. The Investor class, VWIGX, costs 0.38% and opens at $3,000. A total international index fund such as VTIAX costs 0.09%.",
+      "Who it fits: investors who want a deliberate growth tilt in their foreign stocks and can meet the minimum. The honest caveat: concentrated growth portfolios can swing much harder than the market in both directions, and the active fee is nearly three times the index fund's."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FSPSX",
+      "VTIAX",
+      "AEPGX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000005284826000660/f45462d1.htm"
+  },
+  {
+    "ticker": "VGRLX",
+    "name": "Vanguard Global ex-U.S. Real Estate Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Sector",
+    "type": "index",
+    "strategy": "Tracks the S&P Global ex-U.S. Property Index — REITs and real estate companies in developed and emerging markets outside the U.S.",
+    "expense_ratio": 0.12,
+    "minimum": 3000,
+    "inception": 2011,
+    "best_for": "Investors who want international real estate stocks alongside a U.S. REIT fund",
+    "editorial": [
+      "VGRLX tracks the S&P Global ex-U.S. Property Index: publicly traded REITs and certain real estate management and development companies in developed and emerging markets outside the United States. It replicates the index, holding the same stocks in about the same proportions, and it concentrates more than 25% of assets in the real estate industry as a fundamental policy.",
+      "The fee is 0.12% a year, about $12 per $10,000, with a $3,000 minimum. The 0.25% purchase and redemption fees in the earlier prospectus were eliminated on August 4, 2026, per a Vanguard supplement.",
+      "Who it fits: investors who already hold U.S. real estate (such as VGSLX) and want the foreign half. The caveat is concentration in one industry plus currency and foreign-market risk. A total international index fund like VTIAX already holds some foreign real estate, so this is an optional tilt, not a core holding."
+    ],
+    "alternatives": [
+      "VGSLX",
+      "VTIAX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/857489/000085748926000105/f44739d1.htm"
+  },
+  {
+    "ticker": "VINEX",
+    "name": "Vanguard International Explorer Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed by multiple advisors: small-cap stocks of companies outside the U.S. with growth potential, reasonable valuations and competitive advantages.",
+    "expense_ratio": 0.46,
+    "minimum": 3000,
+    "inception": 1996,
+    "best_for": "Investors who want an actively managed international small-cap fund",
+    "editorial": [
+      "VINEX invests mainly in stocks of small companies located outside the United States that an advisor believes offer capital appreciation potential, weighing earnings growth, valuation and competitive advantage. It uses multiple advisors, each running its own portfolio. A November 23, 2026 supplement removed Schroders as an advisor and added Vanguard, through Vanguard Portfolio Management, using a quantitative approach alongside Wellington Management, which remains.",
+      "The fee is 0.46% a year, about $46 per $10,000, with a $3,000 minimum. That is far above a broad international index fund like VTIAX at 0.09%, which includes small caps but is dominated by large companies.",
+      "Who it fits: investors who specifically want a dedicated international small-cap allocation. Small foreign stocks are more volatile than large ones, the active fee is meaningful, and the advisory team just changed, so the fund's track record under its previous lineup may say little about the future."
+    ],
+    "alternatives": [
+      "FZILX",
+      "VTIAX",
+      "DODFX",
+      "AEPGX"
+    ],
+    "added": "2026-12-09",
+    "verified": "2026-12-09",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1004655/000119312526077540/f44080d1.htm"
   }
 ]
