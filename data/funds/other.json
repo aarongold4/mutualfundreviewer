@@ -90,7 +90,9 @@
       "FXNAX",
       "DODIX",
       "MWTRX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526321531/d78854d497k.htm"
   },
   {
     "ticker": "PIMIX",
@@ -226,7 +228,9 @@
       "VTWAX",
       "CWGIX",
       "FPACX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/906352/000093041326000618/c115128_497k.htm"
   },
   {
     "ticker": "TWCUX",
@@ -247,7 +251,9 @@
       "FSPGX",
       "VIGAX",
       "FBGRX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/100334/000010033426000069/acmf08012615cultra497k.htm"
   },
   {
     "ticker": "BPTRX",
@@ -363,7 +369,9 @@
     ],
     "status": "merged",
     "status_note": "On October 16, 2026, Sequoia Fund was reorganized into the Sequoia ETF (ticker SEQ, NYSE Arca), approved by stockholders on July 27, 2026. SEQUX mutual fund shares no longer exist; the expense ratio and minimum shown are from the fund's last prospectus (May 1, 2026). The ETF's prospectus lists a 0.99% unitary fee.",
-    "status_source": "https://www.sec.gov/Archives/edgar/data/1518042/000158064226006930/sequoia497k.htm"
+    "status_source": "https://www.sec.gov/Archives/edgar/data/1518042/000158064226006930/sequoia497k.htm",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1518042/000158064226006932/sequoia_497.htm"
   },
   {
     "ticker": "JENSX",
@@ -407,6 +415,8 @@
       "DODGX",
       "VVIAX",
       "OAKMX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1089951/000119312526198032/d87911d497k.htm"
   }
 ]

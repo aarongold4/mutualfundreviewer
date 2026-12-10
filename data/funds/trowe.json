@@ -18,7 +18,9 @@
       "VWELX",
       "FBALX",
       "VBIAX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/793347/000199937126004314/caf-497k_030126.htm"
   },
   {
     "ticker": "TRBCX",
@@ -40,7 +42,9 @@
       "VIGAX",
       "FBGRX",
       "FCNTX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/902259/000199937126004311/bcg-497k_030126.htm"
   },
   {
     "ticker": "PRGFX",
@@ -61,7 +65,9 @@
       "FSPGX",
       "VIGAX",
       "TRBCX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/80257/000199937126004347/gsf-497k_030126.htm"
   },
   {
     "ticker": "PRFDX",
@@ -128,7 +134,9 @@
       "VSGAX",
       "VSMAX",
       "FSSNX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/80248/000199937126004341/nhf-497k_030126.htm"
   },
   {
     "ticker": "PRHSX",
@@ -148,7 +156,9 @@
     "alternatives": [
       "VTSAX",
       "FXAIX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1002624/000199937126004357/hsf-497k_030126.htm"
   },
   {
     "ticker": "TRRDX",
@@ -169,7 +179,9 @@
       "VFORX",
       "FBIFX",
       "SWYGX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016120/rpd-497k_080126.htm"
   },
   {
     "ticker": "TRRMX",
@@ -190,6 +202,8 @@
       "VFIFX",
       "FIPFX",
       "SWYMX"
-    ]
+    ],
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016124/rpl-497k_080126.htm"
   }
 ]
