@@ -535,5 +535,298 @@
     ],
     "verified": "2026-12-08",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000445/filing12325.htm"
+  },
+  {
+    "ticker": "FOCPX",
+    "name": "Fidelity OTC Portfolio",
+    "family": "Fidelity",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in securities principally traded on NASDAQ or over the counter; more than 25% in technology; growth and/or value; non-diversified.",
+    "expense_ratio": 0.78,
+    "minimum": 0,
+    "inception": 1984,
+    "best_for": "Investors who want an actively managed, tech-heavy NASDAQ growth fund with no minimum",
+    "editorial": [
+      "FOCPX normally invests at least 80% of assets in securities principally traded on NASDAQ or the over-the-counter market, and more than 25% of total assets in the technology sector. It can own companies of any size, U.S. or foreign, growth or value, and it is classified as non-diversified.",
+      "The fee is 0.78% a year, about $78 per $10,000, with no purchase minimum. The management fee is performance-adjusted, so it moves up or down depending on how the fund does against its benchmark index. A large-cap growth index fund like FSPGX costs 0.035%.",
+      "Who it fits: investors who want an actively managed bet on NASDAQ-listed growth companies, with a heavy technology weight, and accept that it will move much more than the broad market. The fee and concentration both cut against using it as a core holding."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX",
+      "FBGRX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000240/filing13117.htm"
+  },
+  {
+    "ticker": "FLPSX",
+    "name": "Fidelity Low-Priced Stock Fund",
+    "family": "Fidelity",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in low-priced stocks (at or below $35 a share, or high earnings yield versus the Russell 2000 median); U.S. and foreign.",
+    "expense_ratio": 0.59,
+    "minimum": 0,
+    "inception": 1989,
+    "best_for": "Investors who want a long-running, value-leaning small/mid-cap fund that also buys abroad",
+    "editorial": [
+      "FLPSX normally invests at least 80% of assets in low-priced stocks, which Fidelity defines as stocks priced at or below $35 a share or with an earnings yield at or above the median of the Russell 2000 Index. It can also own stocks that are not low-priced, invests in U.S. and foreign companies, and can buy growth or value stocks.",
+      "The fee is 0.59% a year, about $59 per $10,000, with no purchase minimum. The management fee is performance-adjusted against a benchmark. A mid-cap index fund like FSMDX costs 0.025%.",
+      "Who it fits: investors who want an actively managed, cheap-stock-hunting fund that ranges across smaller U.S. and foreign companies. Its foreign holdings mean it is not a pure U.S. mid-cap fund, so check overlap with your international funds, and remember the active fee is many times an index fund's."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "VIMAX",
+      "VMVAX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/81205/000008120526000080/filing13116.htm"
+  },
+  {
+    "ticker": "FSELX",
+    "name": "Fidelity Select Semiconductors Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the design, manufacture, or sale of semiconductors and semiconductor equipment; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.6,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who deliberately want a concentrated semiconductor bet, kept to a small slice",
+    "editorial": [
+      "FSELX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the design, manufacture, or sale of semiconductors and semiconductor equipment, mostly common stocks of U.S. and foreign issuers picked by fundamental analysis. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.60% a year — a 0.60% management fee plus 0.00% other expenses — about $60 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate semiconductor tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX",
+      "FSCSX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000268/filing11573.htm"
+  },
+  {
+    "ticker": "FSPHX",
+    "name": "Fidelity Select Health Care Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in products or services used for or in connection with health care or medicine — pharmaceuticals, biotechnology, medical equipment and supplies, and health care facilities and managed care; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.62,
+    "minimum": 0,
+    "inception": 1981,
+    "best_for": "Investors who deliberately want a concentrated health care bet, kept to a small slice",
+    "editorial": [
+      "FSPHX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in products or services used for or in connection with health care or medicine — pharmaceuticals, biotechnology, medical equipment and supplies, and health care facilities and managed care, mostly common stocks of U.S. and foreign issuers picked by fundamental analysis. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.62% a year — a 0.61% management fee plus 0.01% other expenses — about $62 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate health care tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "VGHAX",
+      "PRHSX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000260/filing11573.htm"
+  },
+  {
+    "ticker": "FSCSX",
+    "name": "Fidelity Select Software and IT Services Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in software or information-based services, such as internet software, IT services and systems integration, and enterprise and cloud software; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.61,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who deliberately want a concentrated software bet, kept to a small slice",
+    "editorial": [
+      "FSCSX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in software or information-based services, such as internet software, IT services and systems integration, and enterprise and cloud software, mostly common stocks of U.S. and foreign issuers picked by fundamental analysis. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.61% a year — a 0.60% management fee plus 0.01% other expenses — about $61 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate software tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX",
+      "FSELX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000269/filing11573.htm"
+  },
+  {
+    "ticker": "FBIOX",
+    "name": "Fidelity Select Biotechnology Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the research, development, manufacture, and distribution of biotechnological products, services, and processes; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.62,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who deliberately want a concentrated biotechnology bet, kept to a small slice",
+    "editorial": [
+      "FBIOX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the research, development, manufacture, and distribution of biotechnological products, services, and processes, mostly common stocks of U.S. and foreign issuers picked by fundamental analysis. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.62% a year — a 0.61% management fee plus 0.01% other expenses — about $62 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate biotechnology tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "VGHAX",
+      "FSPHX",
+      "PRHSX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000247/filing11573.htm"
+  },
+  {
+    "ticker": "FSRPX",
+    "name": "Fidelity Select Retailing Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in merchandising finished goods and services to individual consumers, such as department stores, online retailers, specialty retailers and food retailers; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.63,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who deliberately want a concentrated retailing bet, kept to a small slice",
+    "editorial": [
+      "FSRPX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in merchandising finished goods and services to individual consumers, such as department stores, online retailers, specialty retailers and food retailers, mostly common stocks of U.S. and foreign issuers picked by fundamental analysis. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.63% a year — a 0.62% management fee plus 0.01% other expenses — about $63 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate retailing tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000267/filing11573.htm"
+  },
+  {
+    "ticker": "FSENX",
+    "name": "Fidelity Select Energy Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the energy field — oil, gas, electricity and coal, plus newer sources such as nuclear, geothermal and solar; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.65,
+    "minimum": 0,
+    "inception": 1981,
+    "best_for": "Investors who deliberately want a concentrated energy bet, kept to a small slice",
+    "editorial": [
+      "FSENX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the energy field — oil, gas, electricity and coal, plus newer sources such as nuclear, geothermal and solar, mostly common stocks of U.S. and foreign issuers picked by fundamental analysis. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.65% a year — a 0.63% management fee plus 0.02% other expenses — about $65 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate energy tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VGENX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000255/filing11573.htm"
+  },
+  {
+    "ticker": "FSUTX",
+    "name": "Fidelity Select Utilities Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the utilities industry, such as electric, gas and water utilities and independent power producers; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.64,
+    "minimum": 0,
+    "inception": 1981,
+    "best_for": "Investors who deliberately want a concentrated utilities bet, kept to a small slice",
+    "editorial": [
+      "FSUTX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the utilities industry, such as electric, gas and water utilities and independent power producers, mostly common stocks of U.S. and foreign issuers picked by fundamental analysis. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.64% a year — a 0.62% management fee plus 0.02% other expenses — about $64 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate utilities tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000274/filing11573.htm"
+  },
+  {
+    "ticker": "FSRBX",
+    "name": "Fidelity Select Banking Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in banking, such as national and regional banks; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.69,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who deliberately want a concentrated bank-stock bet, kept to a small slice",
+    "editorial": [
+      "FSRBX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in banking, such as national and regional banks, mostly common stocks of U.S. and foreign issuers picked by fundamental analysis. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.69% a year — a 0.66% management fee plus 0.03% other expenses — about $69 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate bank-stock tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000246/filing11573.htm"
+  },
+  {
+    "ticker": "FDFAX",
+    "name": "Fidelity Select Consumer Staples Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the manufacture, sale, or distribution of consumer staples, such as food, beverage, household and personal care products, and drug and food retailers; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who deliberately want a concentrated consumer staples bet, kept to a small slice",
+    "editorial": [
+      "FDFAX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the manufacture, sale, or distribution of consumer staples, such as food, beverage, household and personal care products, and drug and food retailers, mostly common stocks of U.S. and foreign issuers picked by fundamental analysis. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.68% a year — a 0.66% management fee plus 0.02% other expenses — about $68 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate consumer staples tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000253/filing11573.htm"
+  },
+  {
+    "ticker": "FSAGX",
+    "name": "Fidelity Select Gold Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in gold-related companies and gold bullion or coins; up to 25% in gold and precious metals via a Cayman subsidiary; non-diversified.",
+    "expense_ratio": 0.64,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who deliberately want a concentrated gold bet, kept to a small slice",
+    "editorial": [
+      "FSAGX is Fidelity's Select Gold Portfolio. It normally invests at least 80% of assets in companies engaged in gold-related activities — exploration, mining, processing or dealing — and in gold bullion or coins, and can put up to 25% of assets into gold and other precious metals through a wholly-owned Cayman Islands subsidiary. It invests in U.S. and foreign issuers and is classified as non-diversified.",
+      "The fee is 0.64% a year — a 0.62% management fee plus 0.02% other expenses — about $64 per $10,000, with no purchase minimum. Gold is not a sector you can index cheaply inside a total-market fund, so the honest comparison is simply whether you want a gold position at all.",
+      "The caveat is volatility. Gold-mining stocks tend to swing much harder than the price of gold itself, and the fund can drop sharply for long stretches. It fits investors who deliberately want a small gold position, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000259/filing11573.htm"
   }
 ]

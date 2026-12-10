@@ -1936,5 +1936,303 @@
     "added": "2026-12-09",
     "verified": "2026-12-09",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1004655/000119312526077540/f44080d1.htm"
+  },
+  {
+    "ticker": "VFSAX",
+    "name": "Vanguard FTSE All-World ex-US Small-Cap Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "International",
+    "type": "index",
+    "strategy": "Index fund tracking the FTSE Global Small Cap ex US Index of international small-cap stocks, using sampling.",
+    "expense_ratio": 0.16,
+    "minimum": 3000,
+    "inception": 2019,
+    "best_for": "Index investors who want a dedicated, low-cost slice of international small-cap stocks",
+    "editorial": [
+      "VFSAX tracks the FTSE Global Small Cap ex US Index, a market-cap-weighted index of smaller companies in developed and emerging markets outside the United States. It holds at least 80% of net assets in the index's stocks and uses sampling, so it owns a representative set rather than every name.",
+      "The fee is 0.16% a year, about $16 per $10,000, with a $3,000 minimum. That is cheap for international small caps, but it is not free next to a total international index fund: VTIAX costs 0.09% and Fidelity's FZILX costs nothing.",
+      "Who it fits: investors who already own broad international stocks and deliberately want more weight in small foreign companies. Small foreign stocks tend to swing harder than large ones, and a total international fund already owns some of them, so this is a tilt, not a core holding."
+    ],
+    "alternatives": [
+      "FZILX",
+      "VTIAX",
+      "VINEX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/857489/000119312526077571/f44093d1.htm"
+  },
+  {
+    "ticker": "VGWAX",
+    "name": "Vanguard Global Wellington Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed by Wellington Management: typically 60%–70% in dividend-paying U.S. and foreign value stocks, 30%–40% in U.S. and foreign bonds.",
+    "expense_ratio": 0.3,
+    "minimum": 50000,
+    "inception": 2017,
+    "best_for": "Investors with $50,000+ who want a one-fund global stock/bond mix with a value tilt",
+    "editorial": [
+      "VGWAX is the global cousin of Vanguard's Wellington Fund. Wellington Management typically puts 60% to 70% of assets in mostly dividend-paying stocks of established large and mid-size U.S. and foreign companies that look undervalued, and the remaining 30% to 40% in U.S. and foreign fixed income securities of any maturity chosen for moderate current income.",
+      "The Admiral fee is 0.30% a year, about $30 per $10,000, with a $50,000 minimum; the Investor class (VGWLX) costs 0.43% with a $3,000 minimum. For an actively managed global balanced fund that is low, but an index balanced fund like VBIAX charges 0.07%, though it holds only U.S. assets.",
+      "Who it fits: someone who wants a single fund that handles a global stock-and-bond mix and is comfortable with an active value-leaning manager. The value tilt means it can lag in growth-led markets, and the fixed 60/40-ish mix will not adjust as you approach retirement the way a target-date fund does."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWENX",
+      "VWELX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000005284826000636/f45495d1.htm"
+  },
+  {
+    "ticker": "VMNVX",
+    "name": "Vanguard Global Minimum Volatility Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Quantitative active fund: U.S. and foreign stocks chosen to minimize expected volatility versus the FTSE Global All Cap Index (USD Hedged), with most currency exposure hedged to the dollar.",
+    "expense_ratio": 0.14,
+    "minimum": 50000,
+    "inception": 2013,
+    "best_for": "Investors with $50,000+ who want global stock exposure with a smoother ride",
+    "editorial": [
+      "VMNVX invests in U.S. and foreign stocks expected to be less volatile than the global market. Vanguard uses quantitative models across the stocks in its benchmark, the FTSE Global All Cap Index (USD Hedged), to build the lowest-expected-volatility portfolio it can within diversification and liquidity limits, and it hedges most of its foreign currency exposure back to the U.S. dollar.",
+      "The Admiral fee is 0.14% a year, about $14 per $10,000, but the minimum is $50,000; the Investor class (VMVFX) costs 0.21% with a $3,000 minimum. A total world index fund like VTWAX costs 0.09%.",
+      "Who it fits: investors who want stocks but would rather give up some upside for smaller swings. Lower volatility is not the same as no losses, and in strong rallies a minimum-volatility fund will usually trail the market. Vanguard changed the fund's portfolio managers in a September 29, 2026 supplement; the strategy did not change."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "CWGIX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1004655/000119312526077520/f44021d1.htm"
+  },
+  {
+    "ticker": "VWESX",
+    "name": "Vanguard Long-Term Investment-Grade Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in investment-grade bonds, mostly long-term corporate bonds.",
+    "expense_ratio": 0.21,
+    "minimum": 3000,
+    "inception": 1973,
+    "best_for": "Investors who want actively managed long-term, high-quality corporate bonds and accept interest-rate risk",
+    "editorial": [
+      "VWESX invests at least 80% of net assets in investment-grade fixed income securities, rated the equivalent of Baa3 or better, with a focus on long-term bonds. A September 29, 2026 supplement removed Wellington Management as an advisor; Vanguard, through Vanguard Capital Management, now runs the whole fund, and the objective and strategy are unchanged.",
+      "The Investor fee is 0.21% a year, about $21 per $10,000, with a $3,000 minimum; the Admiral class (VWETX) costs 0.10% with a $50,000 minimum. A long-term bond index fund like VBLAX costs 0.06%.",
+      "The caveat is duration. Long-term bonds move sharply when interest rates change, so this fund can fall a lot in a rising-rate year. It fits investors deliberately matching long-dated needs, not someone looking for a stable cash-like holding."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VBLAX",
+      "VLGSX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000222/f45299d1.htm"
+  },
+  {
+    "ticker": "VUSFX",
+    "name": "Vanguard Ultra-Short-Term Bond Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in investment-grade bonds, dollar-weighted average maturity of 0 to 2 years.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2015,
+    "best_for": "Investors with $50,000+ parking money a step beyond a money market fund",
+    "editorial": [
+      "VUSFX holds a diversified portfolio of high- and, to a lesser extent, medium-quality investment-grade bonds — corporates, Treasuries, agency securities and asset-backed and mortgage-backed securities — and keeps the dollar-weighted average maturity between 0 and 2 years.",
+      "The Admiral fee is 0.09% a year, about $9 per $10,000, with a $50,000 minimum; the Investor class (VUBFX) costs 0.20% with a $3,000 minimum. That is cheap for an active bond fund, and roughly in line with Vanguard's money market funds on this site.",
+      "Who it fits: someone holding cash for a year or two who will accept small price wiggles in exchange for a bit more income than a money market fund. It is not a money market fund — its share price floats and can dip — and it is not a substitute for a core bond fund like VBTLX."
+    ],
+    "alternatives": [
+      "VBIRX",
+      "VUSXX",
+      "VFSUX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000217/f45319d1.htm"
+  },
+  {
+    "ticker": "VGIAX",
+    "name": "Vanguard Growth and Income Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Multi-advisor active fund: at least 65% (typically over 90%) in S&P 500 stocks, aiming to beat the S&P 500's total return.",
+    "expense_ratio": 0.28,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want a multi-manager try at beating the S&P 500 at a modest fee",
+    "editorial": [
+      "VGIAX aims to beat the S&P 500's total return while holding a portfolio that looks much like it: at least 65%, and typically more than 90%, of assets are in S&P 500 stocks. Several advisors each run a separate slice. A June 29, 2026 supplement replaced Los Angeles Capital with T. Rowe Price; D. E. Shaw and Wellington Management remain.",
+      "The Admiral fee in the January 2026 prospectus fee table is 0.28% a year, about $28 per $10,000, with a $50,000 minimum. The same supplement says the advisory change is expected to lift that by one basis point, to 0.29% for Admiral (0.40% for the Investor class, VQNPX). An S&P 500 index fund like FXAIX costs 0.015%.",
+      "That gap is the whole question. A fund built to track close to the S&P 500 has to beat it by more than its extra fee just to break even with an index fund, and most such funds do not do that consistently. It fits investors who specifically want active, multi-manager large-cap exposure."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "VFIAX",
+      "VDIGX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/799127/000119312526024976/f43853d1.htm"
+  },
+  {
+    "ticker": "VSTCX",
+    "name": "Vanguard Strategic Small-Cap Equity Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Quantitative active fund: at least 80% in U.S. small-cap stocks in the MSCI US Small Cap 1750 Index range.",
+    "expense_ratio": 0.21,
+    "minimum": 3000,
+    "inception": 2006,
+    "best_for": "Small-cap investors who want a low-cost quantitative active fund",
+    "editorial": [
+      "VSTCX invests at least 80% of net assets in small-cap U.S. stocks, generally within the market-cap range of its benchmark, the MSCI US Small Cap 1750 Index. Vanguard runs it through Vanguard Portfolio Management using an active approach.",
+      "The fee is 0.21% a year, about $21 per $10,000, with a $3,000 minimum. That is low for active small-cap management, but a small-cap index fund like VSMAX costs 0.05% and Fidelity's FSSNX costs 0.025%.",
+      "Who it fits: investors who want a small-cap fund that tries to edge out its index without paying a typical active fee. Small caps are volatile, and a quantitative strategy can trail its benchmark for long stretches, so an index fund remains the simpler default."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "VSMAX",
+      "VEXPX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/932471/000119312526024973/f43858d1.htm"
+  },
+  {
+    "ticker": "VASVX",
+    "name": "Vanguard Selected Value Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Multi-advisor active fund: mainly undervalued mid-size U.S. stocks; at least 80% in value stocks; up to 25% foreign.",
+    "expense_ratio": 0.34,
+    "minimum": 3000,
+    "inception": 1996,
+    "best_for": "Investors who want an actively managed mid-cap value fund at a moderate fee",
+    "editorial": [
+      "VASVX invests mainly in stocks of mid-size U.S. companies its advisors consider undervalued — out of favor and cheap relative to earnings and book value, often with above-average dividend yields. Three advisors, Cooke & Bieler, Donald Smith & Co. and Pzena, each run a slice. Since a June 22, 2026 supplement, at least 80% of net assets must be in value stocks as defined by a list of value indexes, and up to 25% can be foreign.",
+      "The fee is 0.34% a year, about $34 per $10,000, with a $3,000 minimum. A mid-cap value index fund like VMVAX costs 0.07%.",
+      "Who it fits: investors who want deep-value, manager-picked mid-caps and accept that this style can lag for years when growth stocks lead. With three independent value managers it is less concentrated than a single-manager fund, but the extra cost over an index is still the hurdle."
+    ],
+    "alternatives": [
+      "VIMAX",
+      "VMVAX",
+      "VSEQX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1004655/000119312526077536/f44078d1.htm"
+  },
+  {
+    "ticker": "VTIFX",
+    "name": "Vanguard Total International Bond Index Fund Institutional Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Index fund tracking the Bloomberg Global Aggregate ex-USD Float Adjusted RIC Capped Index (USD Hedged): non-dollar investment-grade bonds, hedged to the dollar.",
+    "expense_ratio": 0.03,
+    "minimum": 5000000,
+    "inception": 2013,
+    "best_for": "Institutions and very large accounts ($5 million+) wanting hedged international bonds",
+    "editorial": [
+      "VTIFX is the institutional share class of Vanguard's total international bond index fund. It tracks the Bloomberg Global Aggregate ex-USD Float Adjusted RIC Capped Index (USD Hedged): investment-grade government, agency, corporate and securitized bonds from developed and emerging markets, issued in currencies other than the dollar, with currency risk hedged back to U.S. dollars.",
+      "The fee is 0.03% a year, about $3 per $10,000, but the minimum is $5 million. For almost everyone, the practical version is the Admiral class, VTABX, at 0.10% with a $3,000 minimum; same portfolio, higher fee.",
+      "Who it fits: institutions, plans and very large individual accounts. Hedged foreign bonds behave a lot like U.S. bonds with different interest-rate exposure; they diversify a bond holding but are not a reason on their own to skip a core fund like VBTLX."
+    ],
+    "alternatives": [
+      "VTABX",
+      "VBTLX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1532203/000119312526077545/f44090d1.htm"
+  },
+  {
+    "ticker": "VPCCX",
+    "name": "Vanguard PRIMECAP Core Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed by PRIMECAP: stocks across sectors and sizes with growth not reflected in their price; up to 25% foreign.",
+    "expense_ratio": 0.37,
+    "minimum": 3000,
+    "inception": 2004,
+    "best_for": "Investors who want PRIMECAP's growth-at-a-reasonable-price stock picking with a $3,000 minimum",
+    "editorial": [
+      "VPCCX is run by PRIMECAP Management, which buys stocks it believes balance reasonable valuations with attractive growth prospects — companies whose earnings growth potential is not yet reflected in their price. It can invest across all sectors and company sizes and put up to 25% of assets in foreign securities.",
+      "The fee is 0.37% a year, about $37 per $10,000, with a $3,000 minimum; the fee table notes it was restated to reflect current fees. Vanguard's other PRIMECAP fund on this site, VPMAX, costs 0.27% but needs $50,000. A growth index fund like VIGAX costs 0.05%.",
+      "Who it fits: investors who want PRIMECAP's long-horizon, sector-concentrated style and can live with it diverging sharply from the index. The firm has managed the fund since its 2004 inception. An active fee still needs to be earned over a full cycle."
+    ],
+    "alternatives": [
+      "VIGAX",
+      "VWUAX",
+      "VPMAX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/826473/000119312526025005/f43854d1.htm"
+  },
+  {
+    "ticker": "VEMBX",
+    "name": "Vanguard Emerging Markets Bond Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds of issuers tied to emerging-market countries, sovereign and corporate.",
+    "expense_ratio": 0.5,
+    "minimum": 3000,
+    "inception": 2016,
+    "best_for": "Investors who want a small, deliberate emerging-market debt allocation",
+    "editorial": [
+      "VEMBX invests at least 80% of net assets in bonds of issuers economically tied to emerging-market countries — sovereign bonds issued or guaranteed by foreign governments and their agencies, and bonds of foreign corporations and financial institutions — across maturities, yields and credit qualities.",
+      "The Investor fee is 0.50% a year, about $50 per $10,000, with a $3,000 minimum; the Admiral class (VEGBX) costs 0.35% with a $50,000 minimum. That is moderate for emerging-market debt, but it is far above a core bond index fund.",
+      "The caveat is risk: emerging-market bonds carry credit, political and liquidity risk and can fall with stocks in a crisis. This is a satellite for income seekers who understand that, not a replacement for a core bond fund like VBTLX."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VTABX",
+      "VWEAX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/836906/000119312526024984/f43877d1.htm"
+  },
+  {
+    "ticker": "VCOBX",
+    "name": "Vanguard Core Bond Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds — Treasuries, agencies, corporates, foreign government and securitized bonds — mostly investment grade.",
+    "expense_ratio": 0.1,
+    "minimum": 50000,
+    "inception": 2016,
+    "best_for": "Investors with $50,000+ who want an actively managed core bond fund at a near-index fee",
+    "editorial": [
+      "VCOBX is an actively managed core bond fund. At least 80% of net assets go to bonds: corporate bonds, U.S. Treasury and agency securities, foreign government obligations, and asset-backed and mortgage-backed securities, across maturities, yields and qualities.",
+      "The Admiral fee is 0.10% a year, about $10 per $10,000, with a $50,000 minimum; the Investor class (VCORX) costs 0.20% with a $3,000 minimum. A total bond index fund like VBTLX costs 0.04%, and Fidelity's FXNAX 0.025%.",
+      "Who it fits: investors who want a core bond holding with some active management at a fee close to indexing. The managers' choices can help or hurt relative to the index; an index fund remains the cheapest default."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "DODIX"
+    ],
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/836906/000119312526024987/f43876d1.htm"
   }
 ]
