@@ -828,5 +828,610 @@
     "added": "2026-12-10",
     "verified": "2026-12-10",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000259/filing11573.htm"
+  },
+  {
+    "ticker": "FSPTX",
+    "name": "Fidelity Select Technology Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in offering, using, or developing products, processes, or services that will provide or will benefit significantly from technological advances and improvements, such as makers of communications equipment and personal computers; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.61,
+    "minimum": 0,
+    "inception": 1981,
+    "best_for": "Investors who deliberately want a concentrated technology bet, kept to a small slice",
+    "editorial": [
+      "FSPTX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in offering, using, or developing products, processes, or services that will provide or will benefit significantly from technological advances and improvements, such as makers of communications equipment and personal computers, using fundamental analysis to pick stocks of U.S. and foreign issuers. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.61% a year — a 0.60% management fee plus 0.01% other expenses — about $61 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate technology tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000271/filing11573.htm"
+  },
+  {
+    "ticker": "FSDAX",
+    "name": "Fidelity Select Defense and Aerospace Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the research, manufacture, or sale of products or services related to the defense or aerospace industries, such as manufacturers of civil or military aerospace and defense equipment, defense electronics and space equipment; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.63,
+    "minimum": 0,
+    "inception": 1984,
+    "best_for": "Investors who deliberately want a concentrated defense and aerospace bet, kept to a small slice",
+    "editorial": [
+      "FSDAX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the research, manufacture, or sale of products or services related to the defense or aerospace industries, such as manufacturers of civil or military aerospace and defense equipment, defense electronics and space equipment, using fundamental analysis to pick stocks of U.S. and foreign issuers. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.63% a year — a 0.62% management fee plus 0.01% other expenses — about $63 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate defense and aerospace tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000254/filing11573.htm"
+  },
+  {
+    "ticker": "FSCPX",
+    "name": "Fidelity Select Consumer Discretionary Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the manufacture and distribution of consumer discretionary products and services, such as online, department and specialty retailers, automakers and auto-parts makers, home-furnishing and apparel makers, hotels, cruise lines and restaurants; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.69,
+    "minimum": 0,
+    "inception": 1990,
+    "best_for": "Investors who deliberately want a concentrated consumer discretionary bet, kept to a small slice",
+    "editorial": [
+      "FSCPX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the manufacture and distribution of consumer discretionary products and services, such as online, department and specialty retailers, automakers and auto-parts makers, home-furnishing and apparel makers, hotels, cruise lines and restaurants, using fundamental analysis to pick stocks of U.S. and foreign issuers. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.69% a year — a 0.66% management fee plus 0.03% other expenses — about $69 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate consumer discretionary tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000252/filing11573.htm"
+  },
+  {
+    "ticker": "FSDPX",
+    "name": "Fidelity Select Materials Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the manufacture, mining, processing, or distribution of raw materials and intermediate goods, such as chemicals, building materials, containers and packaging, metals and mining, and paper and forest products; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.69,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who deliberately want a concentrated materials bet, kept to a small slice",
+    "editorial": [
+      "FSDPX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the manufacture, mining, processing, or distribution of raw materials and intermediate goods, such as chemicals, building materials, containers and packaging, metals and mining, and paper and forest products, using fundamental analysis to pick stocks of U.S. and foreign issuers. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.69% a year — a 0.66% management fee plus 0.03% other expenses — about $69 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate materials tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000264/filing11573.htm"
+  },
+  {
+    "ticker": "FSLBX",
+    "name": "Fidelity Select Brokerage and Investment Management Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in stock and commodity brokerage, investment banking, investment management and related advisory and financial decision support services, such as asset managers, custody banks, investment banks and financial exchanges; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.66,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who deliberately want a concentrated brokerage and asset management bet, kept to a small slice",
+    "editorial": [
+      "FSLBX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in stock and commodity brokerage, investment banking, investment management and related advisory and financial decision support services, such as asset managers, custody banks, investment banks and financial exchanges, using fundamental analysis to pick stocks of U.S. and foreign issuers. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.66% a year — a 0.65% management fee plus 0.01% other expenses — about $66 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate brokerage and asset management tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000248/filing11573.htm"
+  },
+  {
+    "ticker": "FIDSX",
+    "name": "Fidelity Select Financials Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in providing financial services to consumers and industry, such as investment banks, brokerage and asset management firms, insurers, commercial banks, mortgage providers, consumer lenders and stock exchanges; diversified (since a May 2026 supplement); may invest in foreign issuers.",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1981,
+    "best_for": "Investors who deliberately want a concentrated financials bet, kept to a small slice",
+    "editorial": [
+      "FIDSX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in providing financial services to consumers and industry, such as investment banks, brokerage and asset management firms, insurers, commercial banks, mortgage providers, consumer lenders and stock exchanges, using fundamental analysis to pick stocks of U.S. and foreign issuers. A May 2026 supplement to the summary prospectus changed its classification from non-diversified to diversified, but it is still a single-sector fund.",
+      "The fee is 0.68% a year — a 0.66% management fee plus 0.02% other expenses — about $68 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate financials tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000257/filing11573.htm"
+  },
+  {
+    "ticker": "FSRFX",
+    "name": "Fidelity Select Transportation Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in providing transportation services or designing, manufacturing, distributing or selling transportation equipment, such as air freight and airlines, maritime, rail and trucking companies, and airport, road, rail and port operators; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who deliberately want a concentrated transportation bet, kept to a small slice",
+    "editorial": [
+      "FSRFX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in providing transportation services or designing, manufacturing, distributing or selling transportation equipment, such as air freight and airlines, maritime, rail and trucking companies, and airport, road, rail and port operators, using fundamental analysis to pick stocks of U.S. and foreign issuers. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.68% a year — a 0.66% management fee plus 0.02% other expenses — about $68 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate transportation tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000273/filing11573.htm"
+  },
+  {
+    "ticker": "FSHOX",
+    "name": "Fidelity Select Construction and Housing Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the design and construction of residential, commercial, industrial and public works facilities, and the manufacture, supply, distribution or sale of construction and housing products or services, such as homebuilders, home-improvement retailers, building-products and construction-materials makers, and real estate companies; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who deliberately want a concentrated construction and housing bet, kept to a small slice",
+    "editorial": [
+      "FSHOX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the design and construction of residential, commercial, industrial and public works facilities, and the manufacture, supply, distribution or sale of construction and housing products or services, such as homebuilders, home-improvement retailers, building-products and construction-materials makers, and real estate companies, using fundamental analysis to pick stocks of U.S. and foreign issuers. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.68% a year — a 0.66% management fee plus 0.02% other expenses — about $68 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate construction and housing tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000251/filing11573.htm"
+  },
+  {
+    "ticker": "FSMEX",
+    "name": "Fidelity Select Medical Technology and Devices Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in medical equipment and devices and related technologies, companies enabling drug discovery, and companies providing information technology services primarily to health care providers; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.62,
+    "minimum": 0,
+    "inception": 1998,
+    "best_for": "Investors who deliberately want a concentrated medical technology bet, kept to a small slice",
+    "editorial": [
+      "FSMEX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in medical equipment and devices and related technologies, companies enabling drug discovery, and companies providing information technology services primarily to health care providers, using fundamental analysis to pick stocks of U.S. and foreign issuers. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.62% a year — a 0.61% management fee plus 0.01% other expenses — about $62 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate medical technology tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000265/filing11573.htm"
+  },
+  {
+    "ticker": "FDLSX",
+    "name": "Fidelity Select Leisure Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in the design, production, or distribution of goods or services in the leisure industries, such as casinos, hotels, cruise lines, restaurants, fitness and amusement operators, leisure-product makers, and TV and cable companies; non-diversified; may invest in foreign issuers.",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1984,
+    "best_for": "Investors who deliberately want a concentrated leisure bet, kept to a small slice",
+    "editorial": [
+      "FDLSX is one of Fidelity's Select Portfolios. It normally invests at least 80% of assets in companies principally engaged in the design, production, or distribution of goods or services in the leisure industries, such as casinos, hotels, cruise lines, restaurants, fitness and amusement operators, leisure-product makers, and TV and cable companies, using fundamental analysis to pick stocks of U.S. and foreign issuers. It is classified as non-diversified, so it can hold larger positions in fewer companies than a typical fund.",
+      "The fee is 0.68% a year — a 0.66% management fee plus 0.02% other expenses — about $68 per $10,000, with no purchase minimum. For comparison, a total-market index fund like FSKAX costs 0.015% and already owns this sector at its market weight.",
+      "The caveat is concentration. A single-industry fund can rise or fall far more than the broad market, and active stock picking inside one sector adds manager risk on top. It fits investors who want a deliberate leisure tilt in a small part of a portfolio, not a core holding."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000263/filing11573.htm"
+  },
+  {
+    "ticker": "FSGGX",
+    "name": "Fidelity Global ex U.S. Index Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "index",
+    "strategy": "Tracks the MSCI ACWI ex USA Index — developed and emerging-market stocks outside the United States — using statistical sampling.",
+    "expense_ratio": 0.055,
+    "minimum": 0,
+    "inception": 2011,
+    "best_for": "One-fund, low-cost exposure to developed and emerging markets outside the U.S.",
+    "editorial": [
+      "FSGGX normally invests at least 80% of assets in securities in the MSCI ACWI (All Country World Index) ex USA Index and depositary receipts for them. That index is market-cap weighted and is designed to measure developed and emerging stock markets everywhere except the United States. Fidelity uses statistical sampling rather than buying every name.",
+      "The fee is 0.055% a year, about $5.50 per $10,000, with no purchase minimum. That sits just under Fidelity Total International Index (FTIHX, 0.06%) and Vanguard Total International Stock Index (VTIAX, 0.09%), and above Fidelity ZERO International (FZILX, 0.00%).",
+      "The caveat is the usual one for foreign stocks: currency swings and emerging-market risk come with the territory. It suits investors who want a single, cheap international fund to pair with a U.S. index fund."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FTIHX",
+      "VTIAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531525001303/filing10370.htm"
+  },
+  {
+    "ticker": "FUAMX",
+    "name": "Fidelity Intermediate Treasury Bond Index Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. 5-10 Year Treasury Bond Index — U.S. Treasury notes maturing in five to ten years; average maturity kept at 5–10 years.",
+    "expense_ratio": 0.03,
+    "minimum": 0,
+    "inception": 2005,
+    "best_for": "Investors who want pure intermediate Treasury exposure for almost nothing",
+    "editorial": [
+      "FUAMX normally invests at least 80% of assets in securities in the Bloomberg U.S. 5-10 Year Treasury Bond Index, a market value-weighted index of investment-grade, fixed-rate U.S. Treasury obligations maturing in five to ten years. Its dollar-weighted average maturity is generally expected to stay between five and ten years, in line with the index.",
+      "The fee is 0.03% a year, about $3 per $10,000, with no purchase minimum — half the 0.06% charged by Vanguard's Intermediate-Term Treasury Index Admiral (VSIGX).",
+      "The caveat is interest-rate risk: with no corporate bonds and a five-to-ten-year maturity range, the fund's price moves mainly with Treasury yields. Investors who want one broad bond holding may prefer a total-market bond index fund such as FXNAX (0.025%), which includes Treasuries alongside corporate and mortgage bonds."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VSIGX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000232/filing11575.htm"
+  },
+  {
+    "ticker": "FNSOX",
+    "name": "Fidelity Short-Term Bond Index Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. 1-5 Year Government/Credit Bond Index — investment-grade Treasury, government-related and corporate bonds maturing in one to five years.",
+    "expense_ratio": 0.03,
+    "minimum": 0,
+    "inception": 2017,
+    "best_for": "A cheap, short-maturity core bond holding",
+    "editorial": [
+      "FNSOX normally invests at least 80% of assets in securities in the Bloomberg U.S. 1-5 Year Government/Credit Bond Index — fixed-rate, investment-grade bonds maturing in one to five years from the U.S. Treasury, government-related and corporate indexes. Its dollar-weighted average maturity is generally expected to be three years or less.",
+      "The fee is 0.03% a year, about $3 per $10,000, with no purchase minimum. Vanguard's Short-Term Bond Index Admiral (VBIRX) charges 0.06%.",
+      "The caveat: short maturities mean less sensitivity to rising rates than a total-market bond fund, but also less income when rates fall, and the corporate slice carries some credit risk. It suits investors who want a steadier bond sleeve without paying for active management."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBIRX",
+      "VSBSX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000787/filing13335.htm"
+  },
+  {
+    "ticker": "FNBGX",
+    "name": "Fidelity Long-Term Treasury Bond Index Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. Long Treasury Bond Index — U.S. Treasury bonds maturing in ten years or more; average maturity kept at 10+ years.",
+    "expense_ratio": 0.03,
+    "minimum": 0,
+    "inception": 2005,
+    "best_for": "Investors who deliberately want long-duration Treasury exposure at rock-bottom cost",
+    "editorial": [
+      "FNBGX normally invests at least 80% of assets in securities in the Bloomberg U.S. Long Treasury Bond Index, a market value-weighted index of investment-grade, fixed-rate U.S. Treasury obligations maturing in ten years or more. Its dollar-weighted average maturity is generally expected to be ten years or more.",
+      "The fee is 0.03% a year, about $3 per $10,000, with no purchase minimum — half the 0.06% of Vanguard's Long-Term Treasury Index Admiral (VLGSX).",
+      "The caveat is large interest-rate risk. Long Treasuries carry essentially no credit risk, but their prices swing sharply when yields change, far more than a short or intermediate bond fund. This is a specialized tool; for a single core bond holding, a total-market bond index fund such as FXNAX (0.025%) is the simpler choice."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VLGSX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000233/filing11575.htm"
+  },
+  {
+    "ticker": "FIPDX",
+    "name": "Fidelity Inflation-Protected Bond Index Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. Treasury Inflation-Protected Securities (TIPS) Index — inflation-protected bonds issued by the U.S. Treasury.",
+    "expense_ratio": 0.05,
+    "minimum": 0,
+    "inception": 2012,
+    "best_for": "A low-cost TIPS sleeve to hedge against unexpected inflation",
+    "editorial": [
+      "FIPDX normally invests at least 80% of assets in inflation-protected debt securities in the Bloomberg U.S. Treasury Inflation-Protected Securities (TIPS) Index, which measures the performance of inflation-protected securities issued by the U.S. Treasury. Fidelity uses statistical sampling to try to match the index's returns.",
+      "The fee is 0.05% a year, about $5 per $10,000, with no purchase minimum. Vanguard's Short-Term Inflation-Protected Securities Index Admiral (VTAPX) charges 0.06% but holds only shorter TIPS.",
+      "The caveat: TIPS protect against inflation, not against rising real interest rates, so a fund holding TIPS across all maturities can still lose value when rates climb. It fits investors who want a dedicated inflation hedge alongside a regular bond fund."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VTAPX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000094/filing10985.htm"
+  },
+  {
+    "ticker": "FSRNX",
+    "name": "Fidelity Real Estate Index Fund",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "index",
+    "strategy": "Tracks the MSCI US IMI Real Estate 25/25 Index — U.S. real estate companies, mainly through replication.",
+    "expense_ratio": 0.07,
+    "minimum": 0,
+    "inception": 2011,
+    "best_for": "A cheap way to hold U.S. REITs and real estate stocks as a deliberate tilt",
+    "editorial": [
+      "FSRNX normally invests at least 80% of assets in securities in the MSCI US IMI Real Estate 25/25 Index, a modified market-cap-weighted index of real estate companies in the MSCI US Investable Market 2500 Index. The fund primarily replicates the index, though it may not hold every security.",
+      "The fee is 0.07% a year, about $7 per $10,000, with no purchase minimum — roughly half the 0.13% of Vanguard Real Estate Index Admiral (VGSLX).",
+      "The caveat is concentration in one industry: real estate stocks are sensitive to interest rates and property markets, and a total-market fund such as FSKAX (0.015%) already owns them at market weight. Treat this as an optional tilt, not a core holding."
+    ],
+    "alternatives": [
+      "VGRLX",
+      "VGSLX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000596/filing13118.htm"
+  },
+  {
+    "ticker": "FLCOX",
+    "name": "Fidelity Large Cap Value Index Fund",
+    "family": "Fidelity",
+    "category": "Large Value",
+    "type": "index",
+    "strategy": "Tracks the Russell 1000 Value Index — large U.S. companies with lower price-to-book ratios and lower expected growth.",
+    "expense_ratio": 0.035,
+    "minimum": 0,
+    "inception": 2016,
+    "best_for": "Value-style large-cap exposure for less than most value index funds charge",
+    "editorial": [
+      "FLCOX normally invests at least 80% of assets in securities in the Russell 1000 Value Index, which covers the Russell 1000 companies with lower price-to-book ratios and lower expected growth rates — so-called value stocks. The index caps any single company at 22.5% of its weight.",
+      "The fee is 0.035% a year, about $3.50 per $10,000, with no purchase minimum. Vanguard's Morningstar Value Index Admiral (VVIAX) charges 0.05%; actively managed value funds on this site, such as Dodge & Cox Stock (DODGX), charge 0.51%.",
+      "The caveat is that a value tilt means owning less of the market's large growth companies, so it can lag a total-market fund for long stretches. It suits investors who deliberately want a value tilt next to a broad index fund, or a value sleeve in a 401(k)."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "VHYAX",
+      "DODGX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000393/filing12077.htm"
+  },
+  {
+    "ticker": "FECGX",
+    "name": "Fidelity Small Cap Growth Index Fund",
+    "family": "Fidelity",
+    "category": "Small Cap",
+    "type": "index",
+    "strategy": "Tracks the Russell 2000 Growth Index — small U.S. companies with higher price-to-book ratios and higher forecast growth.",
+    "expense_ratio": 0.05,
+    "minimum": 0,
+    "inception": 2019,
+    "best_for": "A cheap small-cap growth tilt",
+    "editorial": [
+      "FECGX normally invests at least 80% of assets in securities in the Russell 2000 Growth Index, which covers the Russell 2000 companies with higher price-to-book ratios and higher forecast growth rates. The index caps any single company at 22.5% of its weight.",
+      "The fee is 0.05% a year, about $5 per $10,000, with no purchase minimum, below the 0.07% of Vanguard's Morningstar Small-Cap Growth Index Admiral (VSGAX). Fidelity's broader Small Cap Index Fund (FSSNX) costs 0.025%.",
+      "The caveat: small growth companies tend to be the most volatile corner of the U.S. stock market. Unless you specifically want a growth tilt within small caps, the blended FSSNX is cheaper and simpler."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "VSGAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000498/filing12615.htm"
+  },
+  {
+    "ticker": "FISVX",
+    "name": "Fidelity Small Cap Value Index Fund",
+    "family": "Fidelity",
+    "category": "Small Cap",
+    "type": "index",
+    "strategy": "Tracks the Russell 2000 Value Index — small U.S. companies with lower price-to-book ratios and lower forecast growth.",
+    "expense_ratio": 0.05,
+    "minimum": 0,
+    "inception": 2019,
+    "best_for": "Investors who want a deliberate small-cap value tilt at index-fund cost",
+    "editorial": [
+      "FISVX normally invests at least 80% of assets in securities in the Russell 2000 Value Index, which covers the Russell 2000 companies with lower price-to-book ratios and lower forecast growth rates. The index caps any single company at 22.5% of its weight.",
+      "The fee is 0.05% a year, about $5 per $10,000, with no purchase minimum, below the 0.07% of Vanguard's Morningstar Small-Cap Value Index Admiral (VSIAX). Fidelity's blended Small Cap Index Fund (FSSNX) costs 0.025%.",
+      "The caveat: a small-value tilt can trail the broad market for years at a time, and small companies are more volatile than large ones. It suits investors who have chosen a value tilt on purpose and will stick with it."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "VSIAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000499/filing12615.htm"
+  },
+  {
+    "ticker": "FMDGX",
+    "name": "Fidelity Mid Cap Growth Index Fund",
+    "family": "Fidelity",
+    "category": "Mid Cap",
+    "type": "index",
+    "strategy": "Tracks the Russell Midcap Growth Index — mid-size U.S. companies with higher price-to-book ratios and higher forecast growth.",
+    "expense_ratio": 0.05,
+    "minimum": 0,
+    "inception": 2019,
+    "best_for": "A low-cost mid-cap growth tilt",
+    "editorial": [
+      "FMDGX normally invests at least 80% of assets in securities in the Russell Midcap Growth Index, which covers the Russell Midcap companies with higher price-to-book ratios and higher forecast growth. The index caps any single company at 22.5% of its weight.",
+      "The fee is 0.05% a year, about $5 per $10,000, with no purchase minimum, below the 0.07% of Vanguard's Morningstar Mid-Cap Growth Index Admiral (VMGMX). Fidelity's blended Mid Cap Index Fund (FSMDX) costs 0.025%.",
+      "The caveat: slicing mid caps by style narrows the portfolio and adds a bet on growth stocks. Most investors who just want mid-cap exposure are better served by the cheaper blended FSMDX."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "VMGMX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000495/filing12615.htm"
+  },
+  {
+    "ticker": "FIMVX",
+    "name": "Fidelity Mid Cap Value Index Fund",
+    "family": "Fidelity",
+    "category": "Mid Cap",
+    "type": "index",
+    "strategy": "Tracks the Russell Midcap Value Index — mid-size U.S. companies with lower price-to-book ratios and lower forecast growth.",
+    "expense_ratio": 0.05,
+    "minimum": 0,
+    "inception": 2019,
+    "best_for": "A low-cost mid-cap value tilt",
+    "editorial": [
+      "FIMVX normally invests at least 80% of assets in securities in the Russell Midcap Value Index, which covers the Russell Midcap companies with lower price-to-book ratios and lower forecast growth. The index caps any single company at 22.5% of its weight.",
+      "The fee is 0.05% a year, about $5 per $10,000, with no purchase minimum, below the 0.07% of Vanguard's Morningstar Mid-Cap Value Index Admiral (VMVAX). Fidelity's blended Mid Cap Index Fund (FSMDX) costs 0.025%.",
+      "The caveat: a value tilt can lag for long stretches. It suits investors who want a deliberate mid-cap value position; for plain mid-cap exposure, FSMDX is cheaper."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "VMVAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000496/filing12615.htm"
+  },
+  {
+    "ticker": "FNCMX",
+    "name": "Fidelity Nasdaq Composite Index Fund",
+    "family": "Fidelity",
+    "category": "Large Growth",
+    "type": "index",
+    "strategy": "Tracks the Nasdaq Composite Index — roughly 3,000 stocks listed on Nasdaq — using statistical sampling; may operate as non-diversified to the extent the index is.",
+    "expense_ratio": 0.29,
+    "minimum": 0,
+    "inception": 2003,
+    "best_for": "Investors who specifically want the Nasdaq Composite in a mutual fund — and accept a high fee for an index fund",
+    "editorial": [
+      "FNCMX normally invests at least 80% of assets in securities in the Nasdaq Composite Index, a market-cap-weighted index of Nasdaq-listed securities that includes approximately 3,000 stocks. Fidelity uses statistical sampling, and the fund may operate as non-diversified to the extent the index itself is non-diversified.",
+      "The fee is 0.29% a year, about $29 per $10,000, with no purchase minimum. That is expensive for an index fund: Fidelity Large Cap Growth Index (FSPGX) charges 0.035% and Fidelity Total Market Index (FSKAX) 0.015%.",
+      "The caveat is both cost and concentration. A Nasdaq-only portfolio leaves out companies listed elsewhere and can be dominated by its largest members. Unless you specifically want this index, a cheaper growth or total-market index fund does the job for a fraction of the fee."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000020/filing10692.htm"
+  },
+  {
+    "ticker": "FITLX",
+    "name": "Fidelity U.S. Sustainability Index Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "index",
+    "strategy": "Tracks the MSCI USA ESG Leaders Index — large and mid-size U.S. companies with high ESG ratings relative to sector peers, as rated by MSCI ESG Research.",
+    "expense_ratio": 0.11,
+    "minimum": 0,
+    "inception": 2017,
+    "best_for": "Investors who want an ESG screen on U.S. stocks at a modest index-fund fee",
+    "editorial": [
+      "FITLX normally invests at least 80% of assets in securities in the MSCI USA ESG Leaders Index, which holds large- and mid-cap U.S. companies with high environmental, social and governance (ESG) performance relative to their sector peers, as rated by MSCI ESG Research. Fidelity uses statistical sampling, and a May 2026 supplement says the fund may operate as non-diversified to the extent the index is.",
+      "The fee is 0.11% a year, about $11 per $10,000, with no purchase minimum. A plain S&P 500 index fund such as Fidelity 500 Index (FXAIX) costs 0.015%.",
+      "The caveat is that you pay roughly seven times FXAIX's fee for MSCI's ESG screen, and the screen decides what you own. It fits investors who value that screen enough to pay for it."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531525001315/filing10370.htm"
+  },
+  {
+    "ticker": "FNIDX",
+    "name": "Fidelity International Sustainability Index Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "index",
+    "strategy": "Tracks the MSCI ACWI ex USA ESG Leaders Index — large and mid-size developed and emerging-market companies outside the U.S. with high ESG ratings relative to sector peers.",
+    "expense_ratio": 0.2,
+    "minimum": 0,
+    "inception": 2017,
+    "best_for": "Investors who want an ESG screen on their international stocks",
+    "editorial": [
+      "FNIDX normally invests at least 80% of assets in securities in the MSCI ACWI (All Country World Index) ex USA ESG Leaders Index and depositary receipts for them. The index holds large- and mid-cap companies across developed and emerging markets, excluding the U.S., with high ESG performance relative to sector peers as rated by MSCI ESG Research.",
+      "The fee is 0.20% a year, about $20 per $10,000, with no purchase minimum. Unscreened international index funds on this site cost far less: Fidelity Total International Index (FTIHX) charges 0.06%, and Fidelity ZERO International (FZILX) 0.00%.",
+      "The caveat is cost plus the usual foreign-stock risks — currency swings and emerging-market volatility. It makes sense only for investors who specifically want MSCI's ESG screen on the international side of a portfolio."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FTIHX",
+      "VTIAX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531525001304/filing10370.htm"
+  },
+  {
+    "ticker": "FQIFX",
+    "name": "Fidelity Freedom Index 2025 Fund",
+    "family": "Fidelity",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "All-index target-date fund for retirement around 2025; invests in Fidelity index funds across U.S. and international stocks, bonds and short-term funds, and keeps de-risking until it resembles Freedom Index Retirement about 15–20 years after 2025.",
+    "expense_ratio": 0.12,
+    "minimum": 0,
+    "inception": 2009,
+    "best_for": "Investors at or near retirement in a Fidelity plan who want the INDEX version of Freedom",
+    "editorial": [
+      "FQIFX invests mainly in Fidelity index funds covering U.S. stocks, international stocks, bonds and short-term investments, following a glide path that keeps adjusting for roughly 15 to 20 years after 2025 until it matches the allocation of Fidelity Freedom Index Retirement Fund. The May 2026 prospectus says a revised asset-allocation strategy is expected to take effect by the end of the first quarter of 2027, and the adviser has already begun the transition.",
+      "The Investor Class fee is 0.12% a year, about $12 per $10,000, with no purchase minimum — the same as the other Freedom Index Investor funds on this site, such as FXIFX. Vanguard Target Retirement 2025 (VTTVX) costs 0.08%.",
+      "The caveat: make sure your plan offers Freedom Index, not Fidelity's separate, actively managed Freedom series, which has a nearly identical name. And with the glide path being revised, check the fund's current allocation against your own comfort with stock risk in retirement."
+    ],
+    "alternatives": [
+      "VTTVX",
+      "FXIFX"
+    ],
+    "added": "2026-12-11",
+    "verified": "2026-12-11",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000438/filing12325.htm"
   }
 ]
