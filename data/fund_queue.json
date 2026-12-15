@@ -611,170 +611,170 @@
   {
    "ticker": "FIHFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/880195/000088019526000440/filing12325.htm"
   },
   {
    "ticker": "FIOFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/880195/000088019526000442/filing12325.htm"
   },
   {
    "ticker": "FDEWX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/880195/000088019526000444/filing12325.htm"
   },
   {
    "ticker": "FIKFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/880195/000088019526000448/filing12325.htm"
   },
   {
    "ticker": "FDGFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/754510/000075451026000236/filing13117.htm"
   },
   {
    "ticker": "FEQIX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/35341/000003534126000088/filing11218.htm"
   },
   {
    "ticker": "FDVLX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/275309/000027530925000324/filing10369.htm"
   },
   {
    "ticker": "FMCSX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/819118/000081911826000149/filing12076.htm"
   },
   {
    "ticker": "FSLCX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/819118/000081911826000152/filing12076.htm"
   },
   {
    "ticker": "FCPGX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "2026-12-15: closed to new investors per its 2026-09-29 summary prospectus (https://www.sec.gov/Archives/edgar/data/754510/000075451026000243/filing13117.htm)"
   },
   {
    "ticker": "FDSCX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/275309/000027530925000323/filing10369.htm"
   },
   {
    "ticker": "FIVFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "2026-12-15: fund reorganized into Fidelity Advisor International Capital Appreciation Fund in 2025; the retail class is now FICQX (queued as a new lead)"
   },
   {
    "ticker": "FDIVX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/744822/000074482225000242/filing10368.htm"
   },
   {
    "ticker": "FIGRX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/744822/000074482225000250/filing10368.htm"
   },
   {
    "ticker": "FOSFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/744822/000074482225000259/filing10368.htm"
   },
   {
    "ticker": "FEMKX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/744822/000074482225000246/filing10368.htm"
   },
   {
    "ticker": "FTBFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/751199/000075119926000138/filing13336.htm"
   },
   {
    "ticker": "FBNDX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/35315/000003531526000778/filing13335.htm"
   },
   {
    "ticker": "FGOVX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/751199/000075119926000136/filing13336.htm"
   },
   {
    "ticker": "FSHBX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/35315/000003531526000786/filing13335.htm"
   },
   {
    "ticker": "FHIGX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/35373/000003537326000038/filing10986.htm"
   },
   {
    "ticker": "FTABX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/35315/000003531526000177/filing11217.htm"
   },
   {
    "ticker": "FAGIX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/225322/000022532226000118/filing12074.htm"
   },
   {
    "ticker": "FADMX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/795422/000079542226000018/filing10990.htm"
   },
   {
    "ticker": "FNMIX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/225322/000022532226000046/filing10987.htm"
   },
   {
    "ticker": "FCONX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "2026-12-15: ticker not in SEC's current fund/class list and not in the fund's current 497K; Fidelity Conservative Income Bond Fund now trades as FCNVX (queued as a new lead)"
   },
   {
    "ticker": "FASMX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/354046/000035404626000082/filing13577.htm"
   },
   {
    "ticker": "FMILX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-15: added; verified against https://www.sec.gov/Archives/edgar/data/707823/000070782326000029/filing10689.htm"
   },
   {
    "ticker": "FDCAX",
@@ -1493,6 +1493,18 @@
   {
    "ticker": "WAAEX",
    "family_hint": "Wasatch",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FICQX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FCNVX",
+   "family_hint": "Fidelity",
    "status": "pending",
    "note": ""
   }

@@ -1433,5 +1433,629 @@
     "added": "2026-12-11",
     "verified": "2026-12-11",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000438/filing12325.htm"
+  },
+  {
+    "ticker": "FIHFX",
+    "name": "Fidelity Freedom Index 2035 Fund",
+    "family": "Fidelity",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "All-index target-date fund for retirement around 2035; invests in Fidelity index funds across U.S. and international stocks, bonds and short-term funds, and keeps adjusting until it resembles Freedom Index Retirement about 15–20 years after 2035.",
+    "expense_ratio": 0.12,
+    "minimum": 0,
+    "inception": 2009,
+    "best_for": "Savers retiring around 2035 who want Fidelity's INDEX version of Freedom, with no minimum",
+    "editorial": [
+      "FIHFX invests mainly in Fidelity index funds covering U.S. stocks, international stocks, bonds and short-term investments. Its mix follows a glide path that keeps shifting until roughly 15 to 20 years after 2035, when it should resemble Fidelity Freedom Index Retirement Fund. It is built for people who expect to retire in or within a few years of 2035, at around age 65.",
+      "The Investor Class fee is 0.12% a year, about $12 per $10,000, with no purchase minimum. That matches the other Freedom Index Investor funds on this site. Vanguard Target Retirement 2035 (VTTHX) costs 0.08%, or $8 per $10,000, with a $1,000 minimum.",
+      "The caveat is the name. Fidelity also runs a separate, actively managed Freedom series with nearly identical fund names, so check for the word \"Index\" in your plan menu. The May 2026 prospectus says a revised asset-allocation strategy is expected to take effect by the end of the first quarter of 2027, and the adviser has already begun the transition. If you are within a decade of retiring, look at the current mix before you assume it suits you."
+    ],
+    "alternatives": [
+      "VTTHX",
+      "FXIFX",
+      "FBIFX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000440/filing12325.htm"
+  },
+  {
+    "ticker": "FIOFX",
+    "name": "Fidelity Freedom Index 2045 Fund",
+    "family": "Fidelity",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "All-index target-date fund for retirement around 2045; invests in Fidelity index funds across U.S. and international stocks, bonds and short-term funds, and keeps adjusting until it resembles Freedom Index Retirement about 15–20 years after 2045.",
+    "expense_ratio": 0.12,
+    "minimum": 0,
+    "inception": 2009,
+    "best_for": "Savers retiring around 2045 who want one cheap, all-index Fidelity fund with no minimum",
+    "editorial": [
+      "FIOFX invests mainly in Fidelity index funds covering U.S. stocks, international stocks, bonds and short-term investments. Its mix follows a glide path that keeps shifting until roughly 15 to 20 years after 2045, when it should resemble Fidelity Freedom Index Retirement Fund. It is built for people who expect to retire in or within a few years of 2045, at around age 65.",
+      "The Investor Class fee is 0.12% a year, about $12 per $10,000, with no purchase minimum. That matches the other Freedom Index Investor funds on this site. Vanguard Target Retirement 2045 (VTIVX) costs 0.08%, or $8 per $10,000, with a $1,000 minimum.",
+      "Two things to know before buying. Fidelity's actively managed Freedom series has nearly the same names, so make sure yours says \"Index.\" And the glide path is changing: the May 2026 prospectus says a revised asset-allocation strategy is expected to take effect by the end of the first quarter of 2027, and the adviser has already begun the transition."
+    ],
+    "alternatives": [
+      "VTIVX",
+      "FBIFX",
+      "FIPFX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000442/filing12325.htm"
+  },
+  {
+    "ticker": "FDEWX",
+    "name": "Fidelity Freedom Index 2055 Fund",
+    "family": "Fidelity",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "All-index target-date fund for retirement around 2055; invests in Fidelity index funds across U.S. and international stocks, bonds and short-term funds, and keeps adjusting until it resembles Freedom Index Retirement about 15–20 years after 2055.",
+    "expense_ratio": 0.12,
+    "minimum": 0,
+    "inception": 2011,
+    "best_for": "Savers retiring around 2055 who want a hands-off, all-index Fidelity fund with no minimum",
+    "editorial": [
+      "FDEWX invests mainly in Fidelity index funds covering U.S. stocks, international stocks, bonds and short-term investments. Its mix follows a glide path that keeps shifting until roughly 15 to 20 years after 2055, when it should resemble Fidelity Freedom Index Retirement Fund. It is built for people who expect to retire in or within a few years of 2055, at around age 65.",
+      "The Investor Class fee is 0.12% a year, about $12 per $10,000, with no purchase minimum. That matches the other Freedom Index Investor funds on this site. Vanguard Target Retirement 2055 (VFFVX) costs 0.08%, or $8 per $10,000, with a $1,000 minimum.",
+      "The honest caveat: at four cents per $100 more than Vanguard's version, this is cheap but not the cheapest. Fidelity also sells an actively managed Freedom series under nearly identical names, so confirm yours says \"Index.\" The May 2026 prospectus says a revised asset-allocation strategy is expected to take effect by the end of the first quarter of 2027, and the adviser has already begun the transition."
+    ],
+    "alternatives": [
+      "VFFVX",
+      "FIPFX",
+      "FDKLX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000444/filing12325.htm"
+  },
+  {
+    "ticker": "FIKFX",
+    "name": "Fidelity Freedom Index Retirement Fund",
+    "family": "Fidelity",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "All-index fund for people already in retirement: a stable, bond-heavy mix of Fidelity index funds rather than a glide path. Formerly Fidelity Freedom Index Income Fund.",
+    "expense_ratio": 0.12,
+    "minimum": 0,
+    "inception": 2009,
+    "best_for": "Retirees who want one low-cost, all-index, mostly-bond Fidelity fund with no minimum",
+    "editorial": [
+      "FIKFX is where Fidelity's Freedom Index target-date funds are headed. It invests mainly in Fidelity index funds and holds a stable mix instead of following a glide path. It seeks high current income first, with capital appreciation as a secondary goal. It was formerly called Fidelity Freedom Index Income Fund.",
+      "The mix is being revised. The May 2026 prospectus describes a new allocation, expected to be in place by the end of the first quarter of 2027, of roughly 28% in stock funds (17% U.S., 11% international) and 2% in commodity funds. Most of the rest goes to bonds, including 37% in U.S. investment-grade bond funds and 21% in short-term inflation-protected bond funds.",
+      "The Investor Class fee is 0.12% a year, about $12 per $10,000, with no purchase minimum. Vanguard Target Retirement Income (VTINX) does a similar job for 0.08% with a $1,000 minimum. The caveat is that a mostly-bond fund still carries stock and interest-rate risk, and the prospectus says there is no guarantee that any single fund will provide enough retirement income."
+    ],
+    "alternatives": [
+      "VTINX",
+      "FQIFX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000448/filing12325.htm"
+  },
+  {
+    "ticker": "FDGFX",
+    "name": "Fidelity Dividend Growth Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in stocks of companies the adviser expects to pay and grow dividends; U.S. or foreign, growth or value.",
+    "expense_ratio": 0.87,
+    "minimum": 0,
+    "inception": 1993,
+    "best_for": "Investors who want an active manager picking dividend growers, with no minimum",
+    "editorial": [
+      "FDGFX normally invests at least 80% of assets in what Fidelity calls dividend growth companies: ones the adviser believes have good prospects to pay dividends and raise them over time. The definition is loose. A company can qualify on past dividend growth, on share buybacks while paying a dividend, or on projected growth in free cash flow. The stated goal is capital appreciation, not income.",
+      "Total annual expenses are 0.87%, about $87 per $10,000, with no purchase minimum. That includes 0.19% for other funds it owns (acquired fund fees); the fund's own management fee and other costs come to 0.68%. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the S&P 500 Index.",
+      "The caveat is price. Vanguard Dividend Appreciation Index (VDADX) tracks companies with at least ten straight years of dividend increases for 0.07%, and the actively managed Vanguard Dividend Growth Fund (VDIGX) costs 0.20%. FDGFX has to earn back that gap every year."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "VDIGX",
+      "VGIAX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000236/filing13117.htm"
+  },
+  {
+    "ticker": "FEQIX",
+    "name": "Fidelity Equity-Income Fund",
+    "family": "Fidelity",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in income-producing stocks, which tends to lead to large-cap value; seeks a yield above that of the S&P 500.",
+    "expense_ratio": 0.52,
+    "minimum": 0,
+    "inception": 1966,
+    "best_for": "Investors who want an actively managed, dividend-focused stock fund with no minimum",
+    "editorial": [
+      "FEQIX normally invests at least 80% of assets in income-producing equity securities and aims for a yield above that of the S&P 500. The prospectus says this focus tends to lead to large-cap value stocks, though the manager isn't tied to a style. It can also own foreign stocks and lower-quality debt, and it may use covered call options.",
+      "The fee is 0.52% a year, about $52 per $10,000, with no purchase minimum. FEQIX is the no-load retail class. The same fund is also sold as Fidelity Advisor Equity-Income, whose Class A shares carry a sales charge of up to 5.75%, so check which one you are being offered.",
+      "The caveat is that dividend investing is available for much less. Vanguard High Dividend Yield Index (VHYAX) costs 0.08% with a $3,000 minimum, and Fidelity's own Large Cap Value Index (FLCOX) costs 0.035%. FEQIX fits investors who specifically want a manager choosing the dividend payers."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VHYAX",
+      "VEIRX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35341/000003534126000088/filing11218.htm"
+  },
+  {
+    "ticker": "FDVLX",
+    "name": "Fidelity Value Fund",
+    "family": "Fidelity",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in companies the adviser considers undervalued, focused on medium-sized companies but free to own larger or smaller ones.",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1978,
+    "best_for": "Investors who want an active manager hunting for undervalued mid-size companies",
+    "editorial": [
+      "FDVLX normally invests at least 80% of assets in companies the adviser believes are undervalued, judged on measures such as free cash flow yield, enterprise value to earnings, price-to-book and projected price-to-earnings. Despite the plain name, it focuses on medium-sized companies, though it may invest substantially in larger or smaller ones, in the U.S. or abroad.",
+      "The fee is 0.68% a year, about $68 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the Russell Midcap Value Index.",
+      "The caveat: Fidelity sells an index fund tracking that same benchmark. Fidelity Mid Cap Value Index (FIMVX) costs 0.05% with no minimum. Pick FDVLX only if you want a manager's judgment enough to pay more than ten times as much for it."
+    ],
+    "alternatives": [
+      "FIMVX",
+      "VMVAX",
+      "VASVX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530925000324/filing10369.htm"
+  },
+  {
+    "ticker": "FMCSX",
+    "name": "Fidelity Mid-Cap Stock Fund",
+    "family": "Fidelity",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in common stocks of medium-sized companies, similar in size to those in the Russell Midcap or S&P MidCap 400; growth and/or value.",
+    "expense_ratio": 0.62,
+    "minimum": 0,
+    "inception": 1994,
+    "best_for": "Investors who want an actively managed mid-cap fund with no minimum",
+    "editorial": [
+      "FMCSX normally invests at least 80% of assets in common stocks of medium-sized companies, defined as those similar in size to companies in the Russell Midcap Index or the S&P MidCap 400 Index. It can stray into smaller or larger companies, own foreign stocks, and buy growth, value or both.",
+      "The fee is 0.62% a year, about $62 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the S&P MidCap 400 Index.",
+      "The caveat is the cheap alternative next door. Fidelity Mid Cap Index (FSMDX) covers mid-size U.S. stocks for 0.025%, about $2.50 per $10,000, also with no minimum. FMCSX suits investors who already have a low-cost core and want an active mid-cap sleeve beside it."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "VIMAX",
+      "FLPSX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000149/filing12076.htm"
+  },
+  {
+    "ticker": "FSLCX",
+    "name": "Fidelity Small Cap Stock Fund",
+    "family": "Fidelity",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in common stocks of small companies, similar in size to those in the Russell 2000 or S&P SmallCap 600; growth and/or value.",
+    "expense_ratio": 0.86,
+    "minimum": 0,
+    "inception": 1998,
+    "best_for": "Investors who want an actively managed small-cap fund with no style constraint and no minimum",
+    "editorial": [
+      "FSLCX normally invests at least 80% of assets in common stocks of small companies, defined as those similar in size to companies in the Russell 2000 Index or the S&P SmallCap 600 Index. The manager can buy growth or value, U.S. or foreign, choosing on fundamentals such as financial condition and industry position.",
+      "The fee is 0.86% a year, about $86 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the Russell 2000 Index.",
+      "The caveat is cost. Fidelity Small Cap Index (FSSNX) charges 0.025% and also has no minimum, so FSLCX starts each year more than $80 per $10,000 behind. Small-company stocks are volatile either way, so this belongs in a side allocation, not the core of a portfolio."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSMAX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000152/filing12076.htm"
+  },
+  {
+    "ticker": "FDSCX",
+    "name": "Fidelity Stock Selector Small Cap Fund",
+    "family": "Fidelity",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in small-company stocks, with assets split across market sectors run by different Fidelity managers; growth and/or value.",
+    "expense_ratio": 0.85,
+    "minimum": 0,
+    "inception": 1993,
+    "best_for": "Investors who want a team of sector managers, not one stock-picker, running an active small-cap fund",
+    "editorial": [
+      "FDSCX normally invests at least 80% of assets in stocks of small companies, similar in size to those in the Russell 2000 Index or the S&P SmallCap 600 Index. What sets it apart is the structure. Assets are divided among market sectors, currently eleven of them, with different Fidelity managers handling different pieces. It can own growth or value stocks, U.S. or foreign.",
+      "The fee is 0.85% a year, about $85 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the Russell 2000 Index.",
+      "The caveat: spreading money across every sector and several managers can leave you with something that looks a lot like the index at an active price. Fidelity Small Cap Index (FSSNX) costs 0.025%. If you choose FDSCX, do it because you believe in the stock-picking, not for diversification the index fund already gives you."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSMAX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530925000323/filing10369.htm"
+  },
+  {
+    "ticker": "FDIVX",
+    "name": "Fidelity Diversified International Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: primarily common stocks of companies outside the U.S., spread across countries and regions.",
+    "expense_ratio": 0.66,
+    "minimum": 0,
+    "inception": 1991,
+    "best_for": "Investors who want an actively managed, broadly spread foreign stock fund with no minimum",
+    "editorial": [
+      "FDIVX normally invests primarily in non-U.S. securities, mostly common stocks, and spreads them across different countries and regions. Holdings are chosen by fundamental analysis of each company's finances, its industry position, and market and economic conditions.",
+      "The fee is 0.66% a year, about $66 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the MSCI EAFE Index.",
+      "The caveat is what the index costs. Fidelity International Index (FSPSX) charges 0.035% and Fidelity Total International Index (FTIHX) charges 0.06%, both with no minimum. With any of them you also take on currency swings and foreign-market risk. FDIVX makes sense only if you want a manager deciding which foreign companies to own."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "FTIHX",
+      "VWILX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000242/filing10368.htm"
+  },
+  {
+    "ticker": "FIGRX",
+    "name": "Fidelity International Discovery Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: primarily common stocks of companies outside the U.S., allocated across countries and regions.",
+    "expense_ratio": 0.66,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who want an actively managed foreign stock fund and have compared it with FDIVX and FOSFX",
+    "editorial": [
+      "FIGRX normally invests primarily in non-U.S. securities, mostly common stocks, across different countries and regions. If that sounds familiar, it should: the strategy section of its summary prospectus closely matches that of its sibling, Fidelity Diversified International (FDIVX). The funds differ in the stocks their managers pick, not in their stated approach.",
+      "The fee is 0.66% a year, about $66 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the MSCI EAFE Index.",
+      "The caveat: owning this alongside another broad Fidelity international fund mostly adds overlap. A single index fund such as Fidelity International Index (FSPSX, 0.035%) covers developed markets for about $3.50 per $10,000. FIGRX is for investors who want active foreign stock-picking and will accept currency and country risk to get it."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "FTIHX",
+      "VWILX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000250/filing10368.htm"
+  },
+  {
+    "ticker": "FOSFX",
+    "name": "Fidelity Overseas Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in non-U.S. securities, primarily common stocks, allocated across countries and regions.",
+    "expense_ratio": 0.67,
+    "minimum": 0,
+    "inception": 1984,
+    "best_for": "Investors who want a long-established active foreign stock fund with no minimum",
+    "editorial": [
+      "FOSFX normally invests at least 80% of assets in non-U.S. securities, primarily common stocks, spread across different countries and regions. That 80% floor is a firmer commitment than the \"primarily\" wording in the prospectuses of its siblings FDIVX and FIGRX. The fund dates to 1984.",
+      "The fee is 0.67% a year, about $67 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the MSCI EAFE Index. FOSFX is the no-load retail class. The Fidelity Advisor version's Class A shares carry a sales charge of up to 5.75%.",
+      "The caveat is the usual one for active foreign funds. Fidelity International Index (FSPSX) costs 0.035%, so FOSFX has to beat it by more than 0.6 percentage points a year just to break even on fees. Currency and country risk come with both."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "FTIHX",
+      "VWILX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000259/filing10368.htm"
+  },
+  {
+    "ticker": "FEMKX",
+    "name": "Fidelity Emerging Markets Fund",
+    "family": "Fidelity",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in securities tied to emerging markets, primarily common stocks, allocated across emerging-market countries.",
+    "expense_ratio": 0.86,
+    "minimum": 0,
+    "inception": 1990,
+    "best_for": "Investors who want a manager choosing emerging-market stocks and accept high volatility",
+    "editorial": [
+      "FEMKX normally invests at least 80% of assets in issuers in emerging markets or investments tied economically to them, primarily common stocks. The prospectus defines emerging markets broadly, using MSCI's list, the World Bank's low- and middle-income countries, and others the adviser judges similar. Money is spread across different emerging countries.",
+      "The fee is 0.86% a year, about $86 per $10,000, with no purchase minimum. Unlike several other Fidelity stock funds, its fee table shows a plain management fee with no performance adjustment.",
+      "The caveat is that the index version costs about a tenth as much. Fidelity Emerging Markets Index (FPADX) charges 0.075% with no minimum. Emerging markets are volatile to begin with, so most investors should keep any fund like this to a small slice of their stock money."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000246/filing10368.htm"
+  },
+  {
+    "ticker": "FTBFX",
+    "name": "Fidelity Total Bond Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in debt securities across investment-grade, high-yield and emerging-market bonds, with up to 20% in junk bonds; interest-rate risk kept similar to the Bloomberg U.S. Aggregate.",
+    "expense_ratio": 0.45,
+    "minimum": 0,
+    "inception": 2002,
+    "best_for": "Investors who want an active core-plus bond fund that can hold some high-yield debt",
+    "editorial": [
+      "FTBFX normally invests at least 80% of assets in debt securities of all types, spread across investment-grade, high-yield and emerging-market bonds. Up to 20% can go into lower-quality \"junk\" bonds. It is managed to have interest-rate risk similar to the Bloomberg U.S. Aggregate Bond Index, and it can use derivatives. A November 2026 supplement adds collateralized loan obligations (CLOs) to its principal strategies.",
+      "The fee is 0.45% a year, about $45 per $10,000, with no purchase minimum. Fidelity U.S. Bond Index (FXNAX) costs 0.025%, or $2.50.",
+      "The caveat: the \"total\" in the name means more credit risk, not just more bonds. High-yield and emerging-market debt can fall when stocks do, which is when many people most want their bond fund to hold up. If your bonds are there for ballast, the index fund is the simpler and cheaper choice."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "VCOBX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/751199/000075119926000138/filing13336.htm"
+  },
+  {
+    "ticker": "FBNDX",
+    "name": "Fidelity Investment Grade Bond Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in investment-grade debt of all types; interest-rate risk kept similar to the Bloomberg U.S. Aggregate; may also hold some lower-quality debt.",
+    "expense_ratio": 0.45,
+    "minimum": 0,
+    "inception": 1971,
+    "best_for": "Investors who want an actively managed, mostly investment-grade core bond fund with no minimum",
+    "editorial": [
+      "FBNDX normally invests at least 80% of assets in investment-grade debt securities, meaning those rated at least BBB- or judged comparable. It is managed to have interest-rate risk similar to the Bloomberg U.S. Aggregate Bond Index. It can also hold some lower-quality debt and use derivatives, and a November 2026 supplement adds collateralized loan obligations (CLOs) to its principal strategies.",
+      "The fee is 0.45% a year, about $45 per $10,000, with no purchase minimum. That is the same price as its bolder sibling, Fidelity Total Bond (FTBFX), which spells out a larger role for high-yield and emerging-market debt.",
+      "The caveat is arithmetic. A fund run to the Aggregate's interest-rate risk competes directly with Fidelity U.S. Bond Index (FXNAX), which costs 0.025%. In high-quality bonds, a 0.425-point head start is hard to make up."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "VCOBX",
+      "DODIX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000778/filing13335.htm"
+  },
+  {
+    "ticker": "FGOVX",
+    "name": "Fidelity Government Income Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in U.S. government securities, including Treasuries, agency debt and mortgage-backed securities; interest-rate risk kept similar to a 75% government / 25% mortgage-backed index.",
+    "expense_ratio": 0.45,
+    "minimum": 0,
+    "inception": 1979,
+    "best_for": "Investors who want an actively managed government bond fund that includes mortgage-backed securities",
+    "editorial": [
+      "FGOVX normally invests at least 80% of assets in U.S. government securities and repurchase agreements for them. It is managed to have interest-rate risk similar to a Bloomberg blend of 75% U.S. government bonds and 25% U.S. mortgage-backed securities. The prospectus notes that debt from issuers such as Fannie Mae and Freddie Mac is neither issued nor guaranteed by the U.S. Treasury.",
+      "The fee is 0.45% a year, about $45 per $10,000, with no purchase minimum. Fidelity Intermediate Treasury Bond Index (FUAMX) costs 0.03%, or $3.",
+      "The caveat: government bonds carry little default risk, so there is less for a manager to add and the fee matters more. They still lose value when interest rates rise. Unless you specifically want active management or the mortgage exposure, a Treasury index fund does most of this job for far less."
+    ],
+    "alternatives": [
+      "FUAMX",
+      "VSIGX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/751199/000075119926000136/filing13336.htm"
+  },
+  {
+    "ticker": "FSHBX",
+    "name": "Fidelity Short-Term Bond Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in investment-grade debt, with an average maturity of three years or less; interest-rate risk kept similar to the Bloomberg U.S. 1-3 Year Government/Credit Index.",
+    "expense_ratio": 0.3,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who want an actively managed short-term bond fund with no minimum",
+    "editorial": [
+      "FSHBX normally invests at least 80% of assets in investment-grade debt and keeps its dollar-weighted average maturity at three years or less. It is managed to have interest-rate risk similar to the Bloomberg U.S. 1-3 Year Government/Credit Bond Index. A November 2026 supplement adds collateralized loan obligations (CLOs) to its principal strategies.",
+      "The fee is 0.30% a year, about $30 per $10,000, with no purchase minimum. The same fund now has an ETF share class (ticker FSTB) that costs 0.20% after a fee waiver, so check that before buying this one.",
+      "The caveat is that fees bite harder in short-term bonds, where yields are usually modest. Fidelity Short-Term Bond Index (FNSOX) costs 0.03% with no minimum, though it reaches out to five-year bonds. And this is a bond fund, not a savings account: the price can fall."
+    ],
+    "alternatives": [
+      "FNSOX",
+      "VBIRX",
+      "VFSUX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000786/filing13335.htm"
+  },
+  {
+    "ticker": "FHIGX",
+    "name": "Fidelity Municipal Income Fund",
+    "family": "Fidelity",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed national municipal bond fund: at least 80% in munis whose interest is exempt from federal income tax, normally investment-grade.",
+    "expense_ratio": 0.43,
+    "minimum": 0,
+    "inception": 1977,
+    "best_for": "Taxable-account investors who want an actively managed national muni fund with no minimum",
+    "editorial": [
+      "FHIGX normally invests at least 80% of assets in municipal securities whose interest is exempt from federal income tax, normally investment-grade. It can put more than 25% of assets into munis that finance similar types of projects. Some of its dividends may still be subject to federal or state income tax, or to the federal alternative minimum tax.",
+      "The fee is 0.43% a year, about $43 per $10,000, with no purchase minimum. Fidelity Tax-Free Bond (FTABX) costs 0.25% after a fee waiver and normally avoids bonds subject to the alternative minimum tax, but it asks for $25,000 up front.",
+      "The caveat: munis only make sense in a taxable account, and usually only in higher tax brackets. If yours qualifies, Vanguard Tax-Exempt Bond Index (VTEAX) costs 0.07% with a $3,000 minimum. FHIGX's real advantage is that you can start with any amount."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWLUX",
+      "VWIUX",
+      "FTABX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35373/000003537326000038/filing10986.htm"
+  },
+  {
+    "ticker": "FTABX",
+    "name": "Fidelity Tax-Free Bond Fund",
+    "family": "Fidelity",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed national municipal bond fund: at least 80% in federally tax-exempt munis, normally investment-grade, and normally avoids bonds subject to the alternative minimum tax.",
+    "expense_ratio": 0.25,
+    "minimum": 25000,
+    "inception": 2001,
+    "best_for": "Higher-bracket investors with $25,000 who want an active muni fund that normally avoids AMT bonds",
+    "editorial": [
+      "FTABX normally invests at least 80% of assets in municipal securities whose interest is exempt from federal income tax, normally investment-grade. It also normally avoids munis whose interest is subject to the federal alternative minimum tax, which is the main difference from its sibling, Fidelity Municipal Income (FHIGX).",
+      "You pay 0.25% a year, about $25 per $10,000, and the minimum initial investment is $25,000. That price depends on a waiver. Before it, expenses are 0.43%, the same as FHIGX. Fidelity has agreed to cap expenses at 0.25% through May 31, 2027, and may extend the cap after that.",
+      "The caveat is twofold: the waiver can end, and the index alternative is cheaper anyway. Vanguard Tax-Exempt Bond Index (VTEAX) tracks an AMT-free muni index for 0.07% with a $3,000 minimum. Keep any of these in a taxable account, since a tax-advantaged one wastes the exemption."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWLUX",
+      "VWIUX",
+      "FHIGX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000177/filing11217.htm"
+  },
+  {
+    "ticker": "FAGIX",
+    "name": "Fidelity Capital & Income Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: a mix of debt and income-producing stocks with an emphasis on junk bonds, including debt of troubled companies and defaulted securities.",
+    "expense_ratio": 0.86,
+    "minimum": 0,
+    "inception": 1977,
+    "best_for": "Risk-tolerant investors who want high-yield bonds plus some stocks in one active fund",
+    "editorial": [
+      "FAGIX normally invests at least 80% of assets in a combination of debt and income-producing stocks, with an emphasis on lower-quality debt, also known as junk bonds. It can buy defaulted securities and invest in companies in troubled or uncertain financial condition. We file it under bonds, but it is far more aggressive than a typical bond fund.",
+      "Total expenses after a small waiver are 0.86%, about $86 per $10,000, with no purchase minimum. Part of that comes from the underlying funds it owns. Fidelity says the figure is 0.66% if you leave out interest expense at certain underlying Fidelity funds.",
+      "The caveat is risk. Junk bonds and stocks tend to struggle at the same time, so don't count on this fund to cushion a bad stock market. Vanguard High-Yield Corporate (VWEAX) offers plainer high-yield exposure for 0.12%, with a $50,000 minimum. Hold FAGIX, if at all, as part of your risky money rather than your safe money."
+    ],
+    "alternatives": [
+      "VWEAX",
+      "PIMIX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000118/filing12074.htm"
+  },
+  {
+    "ticker": "FADMX",
+    "name": "Fidelity Strategic Income Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed multi-sector bond fund with a neutral mix of about 45% high yield, 30% U.S. government and investment-grade, 15% emerging markets and 10% foreign developed markets.",
+    "expense_ratio": 0.64,
+    "minimum": 0,
+    "inception": 2018,
+    "best_for": "Investors who want one active fund spanning high-yield, government and foreign bonds",
+    "editorial": [
+      "FADMX spreads its money across four kinds of bonds. The neutral mix in the prospectus is about 45% high yield, 30% U.S. government and investment-grade, 15% emerging markets and 10% foreign developed markets. It hedges some, but not all, of its foreign currency exposure, and it can use derivatives that have a leveraging effect.",
+      "The fee is 0.64% a year, about $64 per $10,000, with no purchase minimum. FADMX is the no-load retail class of Fidelity Advisor Strategic Income Fund. This share class began in 2018, though the fund itself is older.",
+      "The caveat is in the mix: about 60% of the neutral allocation is high-yield or emerging-market debt. That is credit risk, and it can hurt at the same time as a falling stock market. Use it as a complement to a plain bond fund such as Fidelity U.S. Bond Index (FXNAX, 0.025%), not a replacement for one."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "PIMIX",
+      "MWTRX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/795422/000079542226000018/filing10990.htm"
+  },
+  {
+    "ticker": "FNMIX",
+    "name": "Fidelity New Markets Income Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed emerging-market bond fund: at least 80% in debt and income-producing stocks of emerging-market issuers, primarily debt.",
+    "expense_ratio": 0.75,
+    "minimum": 0,
+    "inception": 1993,
+    "best_for": "Investors who want a dedicated, actively managed emerging-market bond fund with no minimum",
+    "editorial": [
+      "FNMIX normally invests at least 80% of assets in debt and income-producing stocks of issuers in, or economically tied to, emerging markets. In practice that means primarily bonds, spread across different emerging-market countries. Up to 20% of net assets can go into derivatives and similar holdings that have a leveraging effect.",
+      "The fee is 0.75% a year, about $75 per $10,000, with no purchase minimum. Vanguard Emerging Markets Bond (VEMBX), also actively managed, costs 0.50% with a $3,000 minimum.",
+      "The caveat: this is a narrow, high-risk corner of the bond market, exposed to political trouble, defaults and currency swings. It is not a core bond holding. If you want it, keep it small and compare it with VEMBX first."
+    ],
+    "alternatives": [
+      "VEMBX",
+      "PIMIX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000046/filing10987.htm"
+  },
+  {
+    "ticker": "FASMX",
+    "name": "Fidelity Asset Manager 50%",
+    "family": "Fidelity",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed allocation fund with a neutral mix of 50% stocks, 40% bonds and 10% short-term investments, adjusted gradually within set ranges.",
+    "expense_ratio": 0.52,
+    "minimum": 0,
+    "inception": 1988,
+    "best_for": "Investors who want a middle-of-the-road 50% stock fund that a manager adjusts over time",
+    "editorial": [
+      "FASMX keeps a neutral mix of 50% stocks, 40% bonds and 10% short-term and money market investments. The managers can shift gradually within wide limits: stocks from 30% to 70%, bonds from 20% to 60%, and short-term holdings from 0% to 50%. The bond portion can include high-yield debt, and the stock portion can include foreign companies.",
+      "Total expenses after a waiver are 0.52% a year, about $52 per $10,000, with no purchase minimum. Before the waiver they are 0.55%. Both figures include 0.04% for other funds it owns.",
+      "The caveat is that a steady mix costs much less elsewhere. Vanguard's LifeStrategy 40/60 (VSCGX) and 60/40 (VSMGX) funds sit on either side of this one for 0.10% each, with $3,000 minimums. With FASMX you are paying for the managers' allocation calls, and the 30% to 70% stock range means your risk level can drift from the number in the name."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VSCGX",
+      "VSMGX",
+      "FPURX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/354046/000035404626000082/filing13577.htm"
+  },
+  {
+    "ticker": "FMILX",
+    "name": "Fidelity New Millennium Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: looks for early signs of long-term change in the marketplace and the companies that may benefit; any size, growth and/or value, U.S. or foreign.",
+    "expense_ratio": 0.76,
+    "minimum": 0,
+    "inception": 1992,
+    "best_for": "Investors who want a flexible, theme-driven active stock fund alongside an index core",
+    "editorial": [
+      "FMILX invests primarily in common stocks and tries to spot early signs of long-term change, such as technological advances, product innovation, demographics and shifting social attitudes, then owns the companies that may benefit. The prospectus says this can lead it to small and medium-sized companies. It can buy growth or value stocks, U.S. or foreign.",
+      "The fee is 0.76% a year, about $76 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the S&P 500 Index. Because that is its yardstick, we file it under large blend.",
+      "The caveat is that the mandate is wide open, so you are trusting the manager's judgment rather than buying a defined slice of the market. Fidelity 500 Index (FXAIX) costs 0.015%. FMILX fits as a satellite holding for someone who likes this approach, not as a core fund."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "VFIAX",
+      "VGIAX"
+    ],
+    "added": "2026-12-15",
+    "verified": "2026-12-15",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707823/000070782326000029/filing10689.htm"
   }
 ]
