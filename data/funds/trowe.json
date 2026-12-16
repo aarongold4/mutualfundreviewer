@@ -5,21 +5,21 @@
     "family": "T. Rowe Price",
     "category": "Balanced / Allocation",
     "type": "active",
-    "strategy": "Active balanced fund (~60% stocks, plus bonds, convertibles, and cash) run by David Giroux; closed to new investors outside certain channels.",
+    "strategy": "Active balanced fund (~60% stocks, plus bonds, convertibles, and cash) run by David Giroux; reopened to new investors on December 7, 2026.",
     "expense_ratio": 0.71,
     "minimum": 2500,
     "inception": 1986,
-    "best_for": "The lucky investors who already have access — it's largely closed (note: the fund is closed to new investors; existing shareholders can still add)",
+    "best_for": "Investors who want one actively managed stock-and-bond fund and accept the manager risk; open to new investors again since December 7, 2026",
     "editorial": [
       "PRWCX is the active fund that index-fund writers bring up when they want to seem fair, because the record is absurd: under David Giroux it has beaten its category in essentially every rolling multi-year period for nearly two decades, with a flexible stocks-bonds-convertibles mandate executed with unusual discipline. If skill exists in mutual fund management, the strongest evidence files live here.",
-      "The catches are instructive. It's closed to new retail investors precisely because Giroux protects the strategy from asset bloat — the same bloat that broke Magellan — so most readers can't buy it anyway. The fee, 0.71%, is a high hurdle that the fund has so far cleared. And the whole thesis rests on one manager's continued tenure; the day Giroux retires, owners will face the exact succession gamble Contrafund holders face. Keep it if you have it. The inaccessibility is, perversely, part of why it works."
+      "The catches are instructive. The fund had been closed to new investors until T. Rowe Price reopened it to new investors and new accounts on December 7, 2026. That makes it available again, and it also means new money can come in, so asset bloat — the thing that broke Magellan — is worth watching. The fee, 0.71%, is a high hurdle that the fund has so far cleared. And the whole thesis rests on one manager's continued tenure; the day Giroux retires, owners will face the exact succession gamble Contrafund holders face. If you have it, the reopening is no reason to leave. If you're new to it, weigh that fee and that one-manager risk against a cheaper balanced fund first."
     ],
     "alternatives": [
       "VWELX",
       "FBALX",
       "VBIAX"
     ],
-    "verified": "2026-12-10",
+    "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/793347/000199937126004314/caf-497k_030126.htm"
   },
   {
@@ -43,7 +43,7 @@
       "FBGRX",
       "FCNTX"
     ],
-    "verified": "2026-12-10",
+    "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/902259/000199937126004311/bcg-497k_030126.htm"
   },
   {
@@ -66,7 +66,7 @@
       "VIGAX",
       "TRBCX"
     ],
-    "verified": "2026-12-10",
+    "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/80257/000199937126004347/gsf-497k_030126.htm"
   },
   {
@@ -121,21 +121,21 @@
     "family": "T. Rowe Price",
     "category": "Small Cap",
     "type": "active",
-    "strategy": "Active small/mid-cap growth investing in emerging companies, including pre-IPO positions; closed to new investors.",
+    "strategy": "Active small/mid-cap growth investing in emerging companies, including pre-IPO positions; open again since April 2023 to most people who invest directly with T. Rowe Price.",
     "expense_ratio": 0.8,
     "minimum": 2500,
     "inception": 1960,
-    "best_for": "Existing holders only — closed, and a study in small-cap capacity limits",
+    "best_for": "Believers in active small-cap growth who accept the 0.80% fee, and anyone studying small-cap capacity limits",
     "editorial": [
-      "New Horizons is one of the legendary small-cap growth funds — six decades old, an early backer of countless companies before they were famous, and under Henry Ellenbogen's 2010s tenure, the rare fund whose pre-IPO sleeve added real, measurable value. It closed to new investors years ago, which is both a disappointment and the responsible move: small-cap alpha dies of asset bloat faster than any other kind.",
-      "For the readers who hold it: the post-Ellenbogen era has been rockier, with the 2022 growth unwind hitting hard, and the fund's size forces it ever further up the cap spectrum from its small-cap roots. For everyone else, the lesson generalizes nicely — when an active fund is good enough to be worth buying, it's usually closed, and when it's open to you, ask why. Index funds never face this paradox; VSGAX takes all comers at 0.07% precisely because it isn't trying to be clever."
+      "New Horizons is one of the legendary small-cap growth funds — six decades old, an early backer of countless companies before they were famous, and under Henry Ellenbogen's 2010s tenure, the rare fund whose pre-IPO sleeve added real, measurable value. It spent years closed to new investors, the responsible move, since small-cap alpha dies of asset bloat faster than any other kind. On April 26, 2023 it resumed accepting new accounts from most people who invest directly with T. Rowe Price.",
+      "For the readers who hold it: the post-Ellenbogen era has been rockier, with the 2022 growth unwind hitting hard, and the fund's size forces it ever further up the cap spectrum from its small-cap roots. For everyone else, the reopening is a reason to ask questions, not a reason to rush in: 0.80% is a steep hurdle, and the capacity problem hasn't gone away. Index funds never face this paradox; VSGAX takes all comers at 0.07% precisely because it isn't trying to be clever."
     ],
     "alternatives": [
       "VSGAX",
       "VSMAX",
       "FSSNX"
     ],
-    "verified": "2026-12-10",
+    "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/80248/000199937126004341/nhf-497k_030126.htm"
   },
   {
@@ -157,7 +157,7 @@
       "VTSAX",
       "FXAIX"
     ],
-    "verified": "2026-12-10",
+    "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1002624/000199937126004357/hsf-497k_030126.htm"
   },
   {
@@ -180,7 +180,7 @@
       "FBIFX",
       "SWYGX"
     ],
-    "verified": "2026-12-10",
+    "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016120/rpd-497k_080126.htm"
   },
   {
@@ -203,7 +203,7 @@
       "FIPFX",
       "SWYMX"
     ],
-    "verified": "2026-12-10",
+    "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016124/rpl-497k_080126.htm"
   },
   {
