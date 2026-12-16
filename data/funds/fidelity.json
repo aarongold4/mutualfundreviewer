@@ -2057,5 +2057,186 @@
     "added": "2026-12-15",
     "verified": "2026-12-15",
     "source_url": "https://www.sec.gov/Archives/edgar/data/707823/000070782326000029/filing10689.htm"
+  },
+  {
+    "ticker": "FDCAX",
+    "name": "Fidelity Capital Appreciation Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: primarily common stocks, growth and/or value, U.S. or foreign, picked through company-by-company research.",
+    "expense_ratio": 0.66,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who want a flexible, go-anywhere active stock fund alongside an index core",
+    "editorial": [
+      "FDCAX invests mainly in common stocks and gives its manager a lot of room. It can own growth stocks, value stocks or both, from U.S. or foreign companies. The summary prospectus lists no company-size limit and no required tilt, so what you own depends on the manager's research.",
+      "The fee is 0.66% a year, about $66 per $10,000, with no purchase minimum. That total includes 0.03% for other funds it owns. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the S&P 500 Index. Because that is its yardstick, we file it under large blend.",
+      "The caveat is cost and turnover. Fidelity 500 Index (FXAIX) covers the same yardstick for 0.015%. FDCAX also reported 84% portfolio turnover in its most recent fiscal year, and the prospectus notes that higher turnover can mean higher taxes in a taxable account. If you want it, an IRA is the tidier home."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-16",
+    "verified": "2026-12-16",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530925000320/filing10369.htm"
+  },
+  {
+    "ticker": "FFIDX",
+    "name": "Fidelity Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: primarily common stocks, growth and/or value, U.S. or foreign, with room for some bonds, including lower-quality debt.",
+    "expense_ratio": 0.42,
+    "minimum": 0,
+    "inception": 1930,
+    "best_for": "Investors who want a lower-fee active large-company fund at Fidelity with no minimum",
+    "editorial": [
+      "FFIDX, named simply Fidelity Fund, dates to 1930. It invests primarily in common stocks, growth or value, U.S. or foreign. The prospectus also lets it put a portion of assets in bonds, including high-yield (junk) debt. It is measured against the S&P 500 Index.",
+      "The fee is 0.42% a year, about $42 per $10,000, with no purchase minimum. That is low for an active stock fund: Fidelity Capital Appreciation (FDCAX) costs 0.66% and Fidelity Focused Stock (FTQGX) costs 0.69%.",
+      "The caveat is that low for active is still many times the price of an index fund. Fidelity 500 Index (FXAIX) costs 0.015%, or about $1.50 per $10,000. You are paying the difference for a manager's stock picks, with no promise that they will beat the index."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX",
+      "VDIGX"
+    ],
+    "added": "2026-12-16",
+    "verified": "2026-12-16",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35348/000003534826000122/filing12616.htm"
+  },
+  {
+    "ticker": "FLVCX",
+    "name": "Fidelity Leveraged Company Stock Fund",
+    "family": "Fidelity",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in stocks of companies that issue long-term debt, mainly those with lower- and medium-quality debt.",
+    "expense_ratio": 0.67,
+    "minimum": 0,
+    "inception": 2000,
+    "best_for": "Investors who want a small, deliberate bet on stocks of companies that carry debt",
+    "editorial": [
+      "The name confuses people. FLVCX is not a leveraged fund that borrows to double its returns. It buys stocks of leveraged companies, meaning businesses that issue long-term debt, and it focuses on those whose debt is rated lower or medium quality. At least 80% of assets go into these stocks. It can also hold some high-yield bonds and foreign companies.",
+      "The fee is 0.67% a year, about $67 per $10,000, with no purchase minimum. Its prospectus compares it with the Russell Midcap Index, so we file it under mid cap. Fidelity Mid Cap Index (FSMDX) tracks that index for 0.025%.",
+      "The caveat is built into the idea. Companies with weaker credit have less room for error when business slows or borrowing costs rise, and their shareholders stand behind their lenders. Treat this as a satellite holding, not a core mid-cap fund."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "FSMAX",
+      "VIMAX",
+      "FLPSX"
+    ],
+    "added": "2026-12-16",
+    "verified": "2026-12-16",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000238/filing13117.htm"
+  },
+  {
+    "ticker": "FGRTX",
+    "name": "Fidelity Mega Cap Stock Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in common stocks of mega-cap companies, similar in size to those in the Russell Top 200 or S&P 100.",
+    "expense_ratio": 0.58,
+    "minimum": 0,
+    "inception": 1998,
+    "best_for": "Investors who want an active manager choosing only among the very largest companies",
+    "editorial": [
+      "FGRTX puts at least 80% of assets in common stocks of mega-cap companies, which Fidelity generally defines as those similar in size to the companies in the Russell Top 200 Index or the S&P 100 Index. Within that group it can own growth or value stocks, U.S. or foreign. Its goal is high total return from a mix of income and growth.",
+      "The fee is 0.58% a year, about $58 per $10,000, with no purchase minimum. Portfolio turnover was 16% in the most recent fiscal year, which is low for an active fund and helps keep trading costs down.",
+      "The caveat is overlap. S&P 500 index funds already put their biggest weights in the biggest companies, and Fidelity 500 Index (FXAIX) does that for 0.015%. If you own one, FGRTX mostly adds a manager's opinion on stocks you already hold."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX",
+      "VLCAX"
+    ],
+    "added": "2026-12-16",
+    "verified": "2026-12-16",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35348/000003534826000124/filing12616.htm"
+  },
+  {
+    "ticker": "FDSVX",
+    "name": "Fidelity Growth Discovery Fund",
+    "family": "Fidelity",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in companies the adviser believes have above-average growth potential, U.S. or foreign.",
+    "expense_ratio": 0.53,
+    "minimum": 0,
+    "inception": 1998,
+    "best_for": "Investors who want active growth stock picking at a lower fee than many active growth funds",
+    "editorial": [
+      "FDSVX normally invests at least 80% of assets in companies Fidelity believes have above-average growth potential. The test is broad: a company can qualify through its earnings, sales or cash flow growth, its research spending, or its place in a growth index. The fund can own U.S. and foreign companies.",
+      "The fee is 0.53% a year, about $53 per $10,000, with no purchase minimum. On this site that undercuts Fidelity's better-known active growth funds, including Contrafund (FCNTX) at 0.74% and Blue Chip Growth (FBGRX) at 0.72%. The fee can change, though: it moves up or down by as much as 0.20 percentage points based on performance against the Russell 3000 Growth Index.",
+      "The caveat is the usual one. Fidelity Large Cap Growth Index (FSPGX) costs 0.035%, about $3.50 per $10,000. FDSVX also reported 82% portfolio turnover in its latest fiscal year, which can add to taxes in a taxable account."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "SWLGX",
+      "VIGAX",
+      "FCNTX"
+    ],
+    "added": "2026-12-16",
+    "verified": "2026-12-16",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35348/000003534826000123/filing12616.htm"
+  },
+  {
+    "ticker": "FTQGX",
+    "name": "Fidelity Focused Stock Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed, concentrated: normally holds 30 to 80 stocks, growth and/or value, U.S. or foreign.",
+    "expense_ratio": 0.69,
+    "minimum": 0,
+    "inception": 1996,
+    "best_for": "Investors who want a concentrated active stock fund and accept a bumpier ride",
+    "editorial": [
+      "FTQGX normally owns just 30 to 80 stocks, with at least 80% of assets in stocks. It can buy growth or value companies, U.S. or foreign. A short list means each pick matters more, for better or worse.",
+      "The fee is 0.69% a year, about $69 per $10,000, with no purchase minimum. It is performance-adjusted, moving up or down by as much as 0.20 percentage points depending on results against the S&P 500 Index. Because that is its yardstick, we file it under large blend.",
+      "The caveat is twofold. Concentration can widen the gap between this fund and the market in either direction, and turnover was 153% in the most recent fiscal year, which the prospectus says can raise trading costs and taxes. Fidelity 500 Index (FXAIX) costs 0.015%. If you still want FTQGX, keep it small and hold it in an IRA."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX",
+      "FDCAX"
+    ],
+    "added": "2026-12-16",
+    "verified": "2026-12-16",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530925000322/filing10369.htm"
+  },
+  {
+    "ticker": "FTRNX",
+    "name": "Fidelity Trend Fund",
+    "family": "Fidelity",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed: primarily common stocks of companies the adviser believes have above-average growth potential, U.S. or foreign.",
+    "expense_ratio": 0.74,
+    "minimum": 0,
+    "inception": 1958,
+    "best_for": "Fidelity investors who specifically want this long-running active growth fund",
+    "editorial": [
+      "FTRNX dates to 1958. Despite the name, the prospectus describes no chart-following or trend-trading system. It is a growth stock fund: it invests primarily in common stocks of companies Fidelity believes have above-average growth potential, in the U.S. and abroad.",
+      "The fee is 0.74% a year, about $74 per $10,000, with no purchase minimum. The management fee can move up or down by as much as 0.20 percentage points based on performance against the Russell 1000 Growth Index.",
+      "The caveat is that its own yardstick is for sale cheaply. Fidelity Large Cap Growth Index (FSPGX) tracks the Russell 1000 Growth Index for 0.035%. If you want an active Fidelity growth fund, Growth Discovery (FDSVX) also costs less, at 0.53%."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "SWLGX",
+      "VIGAX",
+      "FDSVX"
+    ],
+    "added": "2026-12-16",
+    "verified": "2026-12-16",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35402/000003540226001362/filing10984.htm"
   }
 ]

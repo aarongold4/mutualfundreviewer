@@ -205,5 +205,30 @@
     ],
     "verified": "2026-12-10",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016124/rpl-497k_080126.htm"
+  },
+  {
+    "ticker": "PRMTX",
+    "name": "T. Rowe Price Communications & Technology Fund",
+    "family": "T. Rowe Price",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in communications and technology companies, U.S. and foreign; nondiversified.",
+    "expense_ratio": 0.77,
+    "minimum": 2500,
+    "inception": 1993,
+    "best_for": "Investors who want an active communications and technology fund and can handle concentration",
+    "editorial": [
+      "PRMTX puts at least 80% of net assets in communications and technology companies. The prospectus casts a wide net: digital advertising, e-commerce, streaming, media, telecom, payment networks, software, hardware and semiconductors. It can hold U.S. and foreign stocks without limit, plus a small amount in private companies.",
+      "The net fee on the Investor Class is 0.77% a year, about $77 per $10,000, after a waiver that runs through at least February 28, 2027; it is 0.81% before the waiver. The minimum is $2,500, or $1,000 for an IRA. T. Rowe Price also charges a $20 annual account fee, with some exceptions.",
+      "The caveat is concentration on top of concentration. The fund is nondiversified, may hold a relatively small number of stocks, and stays in one part of the market. Fidelity Select Technology (FSPTX) costs 0.61% with no minimum, and Fidelity Nasdaq Composite Index (FNCMX) offers a tech-heavy index for 0.29%."
+    ],
+    "alternatives": [
+      "FSELX",
+      "FSPTX",
+      "FSCSX"
+    ],
+    "added": "2026-12-16",
+    "verified": "2026-12-16",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/910671/000199937126004316/mtf-497k_030126.htm"
   }
 ]

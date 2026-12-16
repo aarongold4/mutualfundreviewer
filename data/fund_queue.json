@@ -779,158 +779,158 @@
   {
    "ticker": "FDCAX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/275309/000027530925000320/filing10369.htm"
   },
   {
    "ticker": "FFIDX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/35348/000003534826000122/filing12616.htm"
   },
   {
    "ticker": "FLVCX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/754510/000075451026000238/filing13117.htm"
   },
   {
    "ticker": "FGRTX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/35348/000003534826000124/filing12616.htm"
   },
   {
    "ticker": "FDSVX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/35348/000003534826000123/filing12616.htm"
   },
   {
    "ticker": "FTQGX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/275309/000027530925000322/filing10369.htm"
   },
   {
    "ticker": "FTRNX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/35402/000003540226001362/filing10984.htm"
   },
   {
    "ticker": "FEXPX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "2026-12-16: ticker not in SEC's current fund/class list; Fidelity filed an N-14 in January 2021 to reorganize Export and Multinational Fund into Fidelity Fund (FFIDX, added today)"
   },
   {
    "ticker": "SWMCX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000054/c497k.htm"
   },
   {
    "ticker": "SFLNX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000043/c497k.htm"
   },
   {
    "ticker": "SFSNX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000047/c497k.htm"
   },
   {
    "ticker": "SFNNX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000046/c497k.htm"
   },
   {
    "ticker": "SWDSX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000089/c497k.htm"
   },
   {
    "ticker": "SWANX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000090/c497k.htm"
   },
   {
    "ticker": "SWHFX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000094/c497k.htm"
   },
   {
    "ticker": "SWRSX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/869365/000110465926029168/tm268738-3_497k.htm"
   },
   {
    "ticker": "SWYEX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000375/c497k.htm"
   },
   {
    "ticker": "SWYFX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000374/c497k.htm"
   },
   {
    "ticker": "SWYHX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000376/c497k.htm"
   },
   {
    "ticker": "SWYJX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000372/c497k.htm"
   },
   {
    "ticker": "SWYOX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000088454626000370/c497k.htm"
   },
   {
    "ticker": "SWOBX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/904333/000110465926018684/tm262483-27_497k.htm"
   },
   {
    "ticker": "SWVXX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/857156/000088454626000181/c497k.htm"
   },
   {
    "ticker": "SNSXX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/857156/000088454626000177/c497k.htm"
   },
   {
    "ticker": "SWASX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/869365/000088454626000289/c497k.htm"
   },
   {
    "ticker": "PRMTX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-16: added; verified against https://www.sec.gov/Archives/edgar/data/910671/000199937126004316/mtf-497k_030126.htm"
   },
   {
    "ticker": "PRSCX",
