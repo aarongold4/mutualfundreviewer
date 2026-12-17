@@ -230,5 +230,632 @@
     "added": "2026-12-16",
     "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/910671/000199937126004316/mtf-497k_030126.htm"
+  },
+  {
+    "ticker": "PRSCX",
+    "name": "T. Rowe Price Science & Technology Fund",
+    "family": "T. Rowe Price",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies expected to benefit from science and technology, including health care; nondiversified.",
+    "expense_ratio": 0.8,
+    "minimum": 2500,
+    "inception": 1987,
+    "best_for": "Investors who want an active tech fund that can also own health care and defense stocks",
+    "editorial": [
+      "PRSCX puts at least 80% of net assets in companies expected to benefit from the development and use of science or technology. That goes beyond software and chips. The prospectus also lists health care, media, alternative energy, aerospace and defense, and chemicals. Most of the money is usually in U.S. stocks, but the fund can buy foreign and emerging-market stocks and shares of private companies.",
+      "The Investor Class costs 0.80% a year, about $80 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Two caveats. The fund is nondiversified, so a few holdings can drive results. It also trades a lot: portfolio turnover was 229.2% in its most recent fiscal year, and the prospectus warns that high turnover can mean larger capital gains distributions, which matters in a taxable account. Fidelity Select Technology (FSPTX) costs 0.61% with no minimum."
+    ],
+    "alternatives": [
+      "FSELX",
+      "FSPTX",
+      "PRMTX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819930/000199937126004331/stf-497k_030126.htm"
+  },
+  {
+    "ticker": "PRGTX",
+    "name": "T. Rowe Price Global Technology Fund",
+    "family": "T. Rowe Price",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in technology companies worldwide, typically 25% or more in foreign issuers; nondiversified.",
+    "expense_ratio": 0.93,
+    "minimum": 2500,
+    "inception": 2000,
+    "best_for": "Investors who want an active technology fund with a real foreign component",
+    "editorial": [
+      "PRGTX keeps at least 80% of net assets in companies the adviser expects to earn most of their revenue from technology. What sets it apart from T. Rowe Price's other tech funds is geography: it typically invests in at least five countries, with at least 25% of net assets in foreign issuers.",
+      "The Investor Class costs 0.93% a year, about $93 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "That is the highest fee of the three T. Rowe Price technology funds we cover; Communications & Technology (PRMTX) is 0.77% and Science & Technology (PRSCX) is 0.80%. The fund is also nondiversified and may run a fairly concentrated portfolio. Treat it as a small satellite. A total world index fund such as VTWAX already owns large technology companies around the globe for 0.09%."
+    ],
+    "alternatives": [
+      "FSPTX",
+      "PRMTX",
+      "PRSCX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1116626/000199937126004350/gtf-497k_030126.htm"
+  },
+  {
+    "ticker": "TRMCX",
+    "name": "T. Rowe Price Mid-Cap Value Fund",
+    "family": "T. Rowe Price",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in mid-cap companies with value characteristics.",
+    "expense_ratio": 0.87,
+    "minimum": 2500,
+    "inception": 1996,
+    "best_for": "Investors who want active stock picking in mid-cap value and accept the higher fee",
+    "editorial": [
+      "TRMCX keeps at least 80% of net assets in mid-cap companies with value characteristics. The managers look for stocks whose prices don't seem to reflect what the business is worth, and they favor sound balance sheets, capable management and low prices relative to earnings, cash flow or book value.",
+      "Total annual expenses on the Investor Class are 0.87%, about $87 per $10,000. That includes 0.06% for other funds it owns (acquired fund fees). The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "The cheaper route is an index. Fidelity Mid Cap Value Index (FIMVX) costs 0.05% with no minimum, and Vanguard's version (VMVAX) costs 0.07% with a $3,000 minimum. TRMCX has to beat those funds by roughly 0.80 percentage points a year just to break even on cost."
+    ],
+    "alternatives": [
+      "FIMVX",
+      "VMVAX",
+      "VASVX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1012678/000199937126004346/mcv_497k-030126.htm"
+  },
+  {
+    "ticker": "RPMGX",
+    "name": "T. Rowe Price Mid-Cap Growth Fund",
+    "family": "T. Rowe Price",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in mid-cap companies expected to grow earnings faster than average.",
+    "expense_ratio": 0.77,
+    "minimum": 2500,
+    "inception": 1992,
+    "best_for": "Investors who want an active mid-cap growth fund and plan to hold it for the long run",
+    "editorial": [
+      "RPMGX invests at least 80% of net assets in a diversified mix of mid-cap stocks whose earnings T. Rowe Price expects to grow faster than the average company's. The managers favor proven products, a record of above-average earnings growth and prices that appear to undervalue that growth. A small part of the fund can go into private companies.",
+      "The Investor Class costs 0.77% a year, about $77 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "The case against it is price. Fidelity Mid Cap Growth Index (FMDGX) costs 0.05% with no minimum, and Vanguard Mid-Cap Growth Index (VMGMX) costs 0.07% with a $3,000 minimum. T. Rowe Price also sells a more spread-out sibling, Diversified Mid-Cap Growth (PRDMX), but at 0.84% it costs more, not less."
+    ],
+    "alternatives": [
+      "FMDGX",
+      "VMGMX",
+      "FMCSX",
+      "PRDMX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/887147/000199937126004348/mcg-497k_030126.htm"
+  },
+  {
+    "ticker": "PRDMX",
+    "name": "T. Rowe Price Diversified Mid-Cap Growth Fund",
+    "family": "T. Rowe Price",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in a broadly diversified portfolio of mid-cap growth stocks, using both fundamental and quantitative research.",
+    "expense_ratio": 0.84,
+    "minimum": 2500,
+    "inception": 2003,
+    "best_for": "T. Rowe Price investors who want mid-cap growth spread across many holdings",
+    "editorial": [
+      "PRDMX invests at least 80% of net assets in mid-cap growth companies and spreads the money widely. The prospectus says the top 25 holdings are not expected to make up a large portion of assets, which should soften the effect of any one stock. Stock selection combines company research with quantitative models.",
+      "The Investor Class costs 0.84% a year, about $84 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Here is the awkward part. Broad diversification is what an index fund does, and index funds charge far less for it. Fidelity Mid Cap Growth Index (FMDGX) costs 0.05% with no minimum. If you want T. Rowe Price's managers making more distinct choices, Mid-Cap Growth (RPMGX) is cheaper too, at 0.77%."
+    ],
+    "alternatives": [
+      "FMDGX",
+      "VMGMX",
+      "FMCSX",
+      "RPMGX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1267862/000199937126004319/dmg-497k_030126.htm"
+  },
+  {
+    "ticker": "PRSVX",
+    "name": "T. Rowe Price Small-Cap Value Fund",
+    "family": "T. Rowe Price",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in companies within or below the Russell 2000 size range, chosen with a value approach.",
+    "expense_ratio": 0.79,
+    "minimum": 2500,
+    "inception": 1988,
+    "best_for": "Investors who want active small-cap value with a deep research team behind it",
+    "editorial": [
+      "PRSVX invests at least 80% of net assets in companies within or below the size range of the Russell 2000 Index. The team looks for stocks that appear undervalued, and may be temporarily out of favor, but have good prospects. It can also hold REITs, foreign stocks and private companies, and at times may lean heavily on one sector, such as financials.",
+      "The Investor Class costs 0.79% a year, about $79 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions. One change is coming: from March 1, 2027, the 80% rule will specifically require small-cap companies with value characteristics.",
+      "Small-cap value is easy to buy cheaply. Fidelity Small Cap Value Index (FISVX) costs 0.05% with no minimum, and Vanguard Small-Cap Value Index (VSIAX) costs 0.07% with a $3,000 minimum. Choose PRSVX only if you believe its stock pickers can overcome a gap of more than 0.70 percentage points every year."
+    ],
+    "alternatives": [
+      "FISVX",
+      "VSIAX",
+      "VSTCX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/834798/000199937126004328/scv_497k-030126.htm"
+  },
+  {
+    "ticker": "OTCFX",
+    "name": "T. Rowe Price Small-Cap Stock Fund",
+    "family": "T. Rowe Price",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in small companies, mixing growth and value stocks, widely diversified by industry and issuer.",
+    "expense_ratio": 0.92,
+    "minimum": 2500,
+    "inception": 1956,
+    "best_for": "Investors who want one active small-cap fund that blends growth and value",
+    "editorial": [
+      "OTCFX keeps at least 80% of net assets in stocks of small companies. It isn't tied to one style: the managers can buy growth or value stocks, and the prospectus says holdings will be widely diversified by industry and issuer. They look for capable management, attractive niches and a possible catalyst that could lift the price.",
+      "The Investor Class costs 0.92% a year, about $92 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "That is steep for broad small-cap exposure. Fidelity Small Cap Index (FSSNX) costs 0.025% with no minimum, and Schwab Small-Cap Index (SWSSX) costs 0.04%, also with no minimum. On $10,000, that is $2.50 or $4 a year instead of $92."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSMAX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/75170/000199937126004325/scs_497k-022626.htm"
+  },
+  {
+    "ticker": "PRITX",
+    "name": "T. Rowe Price International Stock Fund",
+    "family": "T. Rowe Price",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: mainly large-cap growth stocks outside the U.S., in both developed and emerging markets.",
+    "expense_ratio": 0.84,
+    "minimum": 2500,
+    "inception": 1980,
+    "best_for": "Investors who want an active, growth-leaning international fund",
+    "editorial": [
+      "PRITX invests mainly in stocks outside the U.S., across developed and emerging markets. It can buy companies of any size but typically focuses on large ones. The style is growth: analysts look for high-quality companies able to sustain above-average earnings growth, at prices that are reasonable for those prospects. Asia and developed Europe usually make up a significant share.",
+      "The Investor Class costs 0.84% a year, about $84 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "An index fund covers the same ground for much less. Fidelity Total International Index (FTIHX) costs 0.06% with no minimum, and Vanguard Total International (VTIAX) costs 0.09% with a $3,000 minimum. If you want active management, Fidelity Diversified International (FDIVX) charges 0.66%."
+    ],
+    "alternatives": [
+      "FTIHX",
+      "VTIAX",
+      "VWILX",
+      "FDIVX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937125021024/isf-497k_122325.htm"
+  },
+  {
+    "ticker": "PRIDX",
+    "name": "T. Rowe Price International Discovery Fund",
+    "family": "T. Rowe Price",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in non-U.S. stocks, focused on small and mid-cap growth companies across at least 10 countries.",
+    "expense_ratio": 1.24,
+    "minimum": 2500,
+    "inception": 1988,
+    "best_for": "Investors who want active stock picking among smaller foreign companies and accept a high fee",
+    "editorial": [
+      "PRIDX normally keeps at least 80% of net assets in non-U.S. stocks and typically focuses on small and mid-size companies with a growth style. The prospectus says the portfolio normally holds at least 100 companies in at least 10 countries, spread across developed and emerging markets.",
+      "The Investor Class costs 1.24% a year, about $124 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Smaller foreign companies are one of the harder areas to research, which is the usual argument for paying a manager. But you can get the exposure for a fraction of the price. Vanguard FTSE All-World ex-US Small-Cap Index (VFSAX) costs 0.16%, and the actively managed Vanguard International Explorer (VINEX) costs 0.46%. Both have $3,000 minimums."
+    ],
+    "alternatives": [
+      "VFSAX",
+      "VINEX",
+      "FIGRX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937125021021/idf-497k_010126.htm"
+  },
+  {
+    "ticker": "PRESX",
+    "name": "T. Rowe Price European Stock Fund",
+    "family": "T. Rowe Price",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in stocks of European companies, typically with substantial investments in the United Kingdom.",
+    "expense_ratio": 1.05,
+    "minimum": 2500,
+    "inception": 1990,
+    "best_for": "Investors who want an active bet on Europe alone",
+    "editorial": [
+      "PRESX invests at least 80% of net assets in European companies, normally across at least five countries, and typically has substantial investments in the United Kingdom. It can buy companies of any size and doesn't lean toward growth or value. The managers look for quality management and strong cash flows.",
+      "The Investor Class costs 1.05% a year, about $105 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Vanguard European Stock Index (VEUSX) covers the region for 0.08% with a $3,000 minimum. Also ask whether you need a Europe-only fund at all. A broad fund such as Fidelity Total International Index (FTIHX), at 0.06%, already holds European stocks alongside the rest of the world outside the U.S."
+    ],
+    "alternatives": [
+      "FTIHX",
+      "VEUSX",
+      "FOSFX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937125021050/esf-497k_010126.htm"
+  },
+  {
+    "ticker": "PRMSX",
+    "name": "T. Rowe Price Emerging Markets Stock Fund",
+    "family": "T. Rowe Price",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in emerging-market stocks, chosen with a growth style; may invest significantly in China; nondiversified.",
+    "expense_ratio": 1.23,
+    "minimum": 2500,
+    "inception": 1995,
+    "best_for": "Investors set on active, growth-style emerging-markets investing",
+    "editorial": [
+      "PRMSX invests at least 80% of net assets in emerging-market companies in Asia, Latin America, Europe, Africa and the Middle East. The style is growth, with analysts picking companies one at a time. The prospectus says the fund may at times invest significantly in Asia and specifically China, and may hold a large share in one sector, such as information technology.",
+      "The Investor Class costs 1.23% a year, about $123 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Risk went up a notch in 2026. Shareholders approved a change from diversified to nondiversified status, effective July 1, so the fund can now put more into fewer companies. For comparison, Fidelity Emerging Markets Index (FPADX) costs 0.075% with no minimum, and Vanguard Emerging Markets Stock Index (VEMAX) costs 0.13% with a $3,000 minimum."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX",
+      "FEMKX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937125021046/ems-497k_122325.htm"
+  },
+  {
+    "ticker": "PREIX",
+    "name": "T. Rowe Price Equity Index 500 Fund",
+    "family": "T. Rowe Price",
+    "category": "S&P 500 / Large Blend",
+    "type": "index",
+    "strategy": "Tracks the S&P 500 Index by holding all of its stocks in proportion to their index weights.",
+    "expense_ratio": 0.19,
+    "minimum": 2500,
+    "inception": 1990,
+    "best_for": "T. Rowe Price customers who want an S&P 500 fund without opening another account",
+    "editorial": [
+      "PREIX tracks the S&P 500 Index, which is made up mainly of large U.S. companies. It uses full replication, meaning it holds all the stocks in the index in proportion to their weights.",
+      "The Investor Class costs 0.19% a year, about $19 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "The trouble is that every S&P 500 index fund aims for the same result, so cost is most of the decision. Fidelity 500 Index (FXAIX) costs 0.015% and Schwab S&P 500 Index (SWPPX) costs 0.02%, and neither has a minimum. On $10,000 that is about $1.50 or $2 a year instead of $19. PREIX makes sense mainly if your money is already at T. Rowe Price and moving it isn't worth the trouble."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/858581/000199937126004359/exf-497k_030126.htm"
+  },
+  {
+    "ticker": "POMIX",
+    "name": "T. Rowe Price Total Equity Market Index Fund",
+    "family": "T. Rowe Price",
+    "category": "Total US Market",
+    "type": "index",
+    "strategy": "Tracks the S&P Total Market Index of large, mid, small and micro-cap U.S. stocks using a sampling strategy.",
+    "expense_ratio": 0.19,
+    "minimum": 2500,
+    "inception": 1998,
+    "best_for": "T. Rowe Price customers who want the whole U.S. stock market in one index fund",
+    "editorial": [
+      "POMIX tracks the S&P Total Market Index, which covers large, mid, small and micro-cap U.S. stocks. The index held 3,878 stocks at the end of 2025. The fund doesn't buy every one. It holds a representative sample designed to match the index's sectors and other traits.",
+      "It costs 0.19% a year, about $19 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "This is a sound, simple core holding at an uncompetitive price. Fidelity Total Market Index (FSKAX) costs 0.015% and Schwab Total Stock Market Index (SWTSX) costs 0.03%, both with no minimum. Vanguard's VTSAX costs 0.04% with a $3,000 minimum. If you are starting fresh, start with one of those."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "SWTSX",
+      "VTSAX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/858581/000199937126004362/tmx-497k_030126.htm"
+  },
+  {
+    "ticker": "PRCIX",
+    "name": "T. Rowe Price New Income Fund",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed core bond fund: at least 80% in income-producing securities, mostly investment grade.",
+    "expense_ratio": 0.44,
+    "minimum": 2500,
+    "inception": 1973,
+    "best_for": "T. Rowe Price investors who want an active core bond fund",
+    "editorial": [
+      "PRCIX invests at least 80% of net assets in income-producing securities, including Treasuries, mortgage-backed securities, corporate bonds and foreign bonds. Most of what it buys is investment grade, and exposure to bonds that every agency rates as junk is capped at 5% of net assets. There are no maturity limits, and the managers use derivatives to adjust interest-rate and credit exposure.",
+      "The Investor Class costs 0.44% a year, about $44 per $10,000, after a fee cap that runs through July 31, 2027. Before the cap it is 0.58%. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "With a core bond fund, cost comes straight out of your yield. Fidelity U.S. Bond Index (FXNAX) costs 0.025% and Schwab U.S. Aggregate Bond Index (SWAGX) costs 0.04%, both with no minimum. Turnover was also high, at 146.4% in the most recent fiscal year."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "SWAGX",
+      "VBTLX",
+      "FBNDX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/80249/000199937126016137/nif-497k_080126.htm"
+  },
+  {
+    "ticker": "PRULX",
+    "name": "T. Rowe Price U.S. Treasury Long-Term Index Fund",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Seeks to match or slightly exceed the Bloomberg U.S. Long Treasury Bond Index; at least 80% in U.S. Treasury securities.",
+    "expense_ratio": 0.29,
+    "minimum": 2500,
+    "inception": 1989,
+    "best_for": "T. Rowe Price customers who want long-term Treasuries and understand the rate risk",
+    "editorial": [
+      "PRULX aims to match or slightly exceed the Bloomberg U.S. Long Treasury Bond Index, which holds Treasury bonds with 10 or more years to maturity. At least 80% of net assets go into Treasury securities. It isn't a pure index fund: the managers can make small adjustments to try for a modest amount of extra return.",
+      "The Investor Class costs 0.29% a year, about $29 per $10,000, after a fee cap that runs through July 31, 2027. Before the cap it is 0.38%. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Treasuries carry very little default risk, but long ones carry a lot of interest-rate risk. The fund's weighted average maturity was 21.41 years as of May 31, 2026, so its price can fall sharply when rates rise. If you want that exposure, Fidelity Long-Term Treasury Bond Index (FNBGX) costs 0.03% with no minimum."
+    ],
+    "alternatives": [
+      "FNBGX",
+      "VLGSX",
+      "VBLAX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/853437/000199937126016125/usl-497k_080126.htm"
+  },
+  {
+    "ticker": "PRHYX",
+    "name": "T. Rowe Price High Yield Fund",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in high-yield (\"junk\") corporate bonds and similar securities, focused mainly on BB and B ratings.",
+    "expense_ratio": 0.7,
+    "minimum": 2500,
+    "inception": 1984,
+    "best_for": "Investors who want an active junk-bond fund without a $50,000 minimum",
+    "editorial": [
+      "PRHYX invests at least 80% of net assets in high-yield corporate bonds, often called junk bonds, plus convertibles and preferred stocks rated below investment grade. It focuses mainly on the higher-quality part of that market, meaning BB and B ratings, and can put up to 15% of total assets in bank loans.",
+      "The Investor Class costs 0.70% a year, about $70 per $10,000, after a fee cap that runs through July 31, 2027. Before the cap it is 0.82%. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Vanguard High-Yield Corporate (VWEAX) does a similar job for 0.12%, though it needs $50,000. Its lower-minimum Investor class costs 0.22% with $3,000. Whichever you pick, remember that junk bonds carry real default risk and can drop alongside stocks, so this isn't a substitute for a core bond fund."
+    ],
+    "alternatives": [
+      "VWEAX",
+      "FADMX",
+      "FAGIX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/754915/000199937126016162/hyf-497k_080126.htm"
+  },
+  {
+    "ticker": "RPSIX",
+    "name": "T. Rowe Price Spectrum Income Fund",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed fund of funds: a mix of T. Rowe Price bond funds covering U.S., international, high-yield and other income markets.",
+    "expense_ratio": 0.61,
+    "minimum": 2500,
+    "inception": 1990,
+    "best_for": "Investors who want one fund that spreads money across many kinds of bonds",
+    "editorial": [
+      "RPSIX is a fund of funds. It invests mainly in other T. Rowe Price bond funds and mixes high-quality U.S. and international bonds, junk bonds, mortgage-backed securities, inflation-linked bonds, bank loans and emerging-market bonds. The managers shift the mix based on valuations and their outlook for rates and the economy.",
+      "The Investor Class costs 0.61% a year after a waiver, about $61 per $10,000. The total is 0.69% before the waiver, including 0.08% for the underlying funds. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "It is a convenient package, but it takes on more credit risk than a plain bond index fund, so don't expect it to be as steady in a bad stock market. Fidelity U.S. Bond Index (FXNAX) costs 0.025% for core bonds. Among multi-sector funds, Fidelity Strategic Income (FADMX) is close in price at 0.64%, with no minimum."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "FADMX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/808303/000199937126004321/spi-497k_030126.htm"
+  },
+  {
+    "ticker": "PRFRX",
+    "name": "T. Rowe Price Floating Rate Fund",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in floating rate loans and debt securities, most rated below investment grade.",
+    "expense_ratio": 0.77,
+    "minimum": 2500,
+    "inception": 2011,
+    "best_for": "Investors who want bank-loan income and accept junk-level credit risk",
+    "editorial": [
+      "PRFRX invests at least 80% of net assets in floating rate loans and floating rate debt. These are loans that companies take out from banks and other lenders, with interest that resets as short-term rates move. Most or all of the loans it buys are rated below investment grade or not rated. It normally keeps the majority of assets in senior loans, which are typically repaid before other debts in a bankruptcy.",
+      "The Investor Class costs 0.77% a year, about $77 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "A floating rate protects you from rising interest rates. It does not protect you from borrowers who can't pay. The prospectus also warns that loans can take longer than seven days to settle. If what you want is low interest-rate risk with better credit quality, look at a short-term bond fund such as Fidelity Short-Term Bond Index (FNSOX), at 0.03% with no minimum."
+    ],
+    "alternatives": [
+      "FNSOX",
+      "VWEAX",
+      "FSHBX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1520245/000199937126016159/fri-497k_080126.htm"
+  },
+  {
+    "ticker": "PRTAX",
+    "name": "T. Rowe Price Core Municipal Bond Fund",
+    "family": "T. Rowe Price",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed national muni bond fund: at least 80% in federally tax-exempt bonds, typically investment grade and longer term. Formerly Tax-Free Income Fund.",
+    "expense_ratio": 0.41,
+    "minimum": 2500,
+    "inception": 1976,
+    "best_for": "Higher-bracket T. Rowe Price investors who want tax-exempt income",
+    "editorial": [
+      "PRTAX, formerly called T. Rowe Price Tax-Free Income Fund, invests at least 80% of net assets in municipal bonds whose income is exempt from regular federal income tax. It typically buys investment-grade bonds and leans toward longer-term ones. Up to 10% of total assets can go into junk-rated munis.",
+      "The Investor Class costs 0.41% a year, about $41 per $10,000, after a fee cap that runs through April 30, 2027. Before the cap it is 0.50%. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Read the fine print on taxes: the fund can invest without limit in bonds whose income is subject to the federal alternative minimum tax. Vanguard Tax-Exempt Bond Index (VTEAX) tracks an AMT-free index for 0.07% with a $3,000 minimum. Keep any muni fund in a taxable account, since an IRA wastes the exemption."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWLUX",
+      "FHIGX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/202927/000199937126016633/tfi-497k_080126.htm"
+  },
+  {
+    "ticker": "PRCOX",
+    "name": "T. Rowe Price U.S. Equity Research Fund",
+    "family": "T. Rowe Price",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: mirrors the S&P 500's sector weights while analysts over- and underweight individual stocks; nondiversified.",
+    "expense_ratio": 0.44,
+    "minimum": 2500,
+    "inception": 1994,
+    "best_for": "Investors who want a modest active tilt on the S&P 500 at a moderate fee",
+    "editorial": [
+      "PRCOX sits between an index fund and a stock picker's fund. It keeps each sector and industry at about the same weight as the S&P 500, then lets T. Rowe Price's analysts overweight the stocks they like and underweight or avoid the ones they don't. It generally stays fully invested, with less than 5% in cash.",
+      "The fee came down slightly this year. A November 2026 supplement cut the Investor Class to 0.44%, about $44 per $10,000, under a cap that runs through February 29, 2028. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "By active standards that is a moderate price. By S&P 500 standards it isn't: FXAIX costs 0.015% and SWPPX costs 0.02%, both with no minimum. Because the fund stays close to the index by design, the stock picks have to cover that gap on their own. It also became nondiversified on July 1, 2026, so it can hold bigger positions in single companies."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/931151/000207422526000028/c497k.htm"
+  },
+  {
+    "ticker": "TRVLX",
+    "name": "T. Rowe Price Value Fund",
+    "family": "T. Rowe Price",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in companies with value characteristics, typically focused on large-cap stocks.",
+    "expense_ratio": 0.71,
+    "minimum": 2500,
+    "inception": 1994,
+    "best_for": "Investors who want an active large-value fund from T. Rowe Price",
+    "editorial": [
+      "TRVLX invests at least 80% of net assets in companies with value characteristics, typically large ones. The managers look for stocks that appear undervalued, and may be temporarily out of favor, but have good prospects. They favor low prices relative to earnings, sales or cash flow, and sound balance sheets.",
+      "The Investor Class costs 0.71% a year, about $71 per $10,000, after a 0.01% waiver that runs through at least February 28, 2027. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Vanguard Value Index (VVIAX) covers large U.S. value stocks for 0.05% with a $3,000 minimum. If you want a human making the choices, Dodge & Cox Stock (DODGX) charges less, at 0.51%. T. Rowe Price's own Equity Income Fund (PRFDX), which focuses on dividend payers, costs 0.69%."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "DODGX",
+      "PRFDX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/927845/000199937126004312/val_497k-022626.htm"
+  },
+  {
+    "ticker": "PRNEX",
+    "name": "T. Rowe Price New Era Fund",
+    "family": "T. Rowe Price",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed: at least two-thirds in natural resource companies such as energy, metals, utilities and chemicals; up to 50% foreign.",
+    "expense_ratio": 0.79,
+    "minimum": 2500,
+    "inception": 1969,
+    "best_for": "Investors who want a natural-resources tilt as a possible inflation hedge",
+    "editorial": [
+      "PRNEX normally invests at least two-thirds of net assets in natural resource companies. That covers energy, metals, forest products, utilities, chemicals, real estate and other basic commodities. The prospectus says these companies may benefit from periods of accelerating inflation. The rest can go into other growth companies, and up to 50% of total assets can be foreign.",
+      "The Investor Class costs 0.79% a year, about $79 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Resource stocks can swing hard with commodity prices, and a possible inflation benefit isn't a guaranteed one. You already own many of these companies in a total-market index fund such as FSKAX, at 0.015%. If you want a deliberate bet on energy alone, Vanguard Energy Opportunities (VGENX) costs 0.45% with a $3,000 minimum."
+    ],
+    "alternatives": [
+      "VGENX",
+      "FSENX",
+      "FSDPX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/216907/000199937126004344/nef-497k_030126.htm"
+  },
+  {
+    "ticker": "TRRBX",
+    "name": "T. Rowe Price Retirement 2020 Fund",
+    "family": "T. Rowe Price",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "Actively managed target-date fund of T. Rowe Price funds for people who retired around 2020, still reducing its stock share each year.",
+    "expense_ratio": 0.51,
+    "minimum": 2500,
+    "inception": 2002,
+    "best_for": "Retirees already in this T. Rowe Price series who plan gradual withdrawals",
+    "editorial": [
+      "TRRBX is built for people who retired around 2020 and plan to draw down the account gradually. It invests in other T. Rowe Price stock and bond funds. The glide path is set to hold 55% in stocks at the target date and then keeps lowering that share until about 30 years later. This is a fund that expects you to stay invested through retirement.",
+      "The Investor Class costs 0.51% a year, about $51 per $10,000. The fee is a single management fee that declines over time under a set schedule. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "Check that the stock share suits you, because 55% at the retirement date is a lot for someone who wants safety first. Index-based choices cost much less: Vanguard Target Retirement Income (VTINX) charges 0.08% with a $1,000 minimum, and Fidelity Freedom Index Retirement (FIKFX) charges 0.12% with no minimum."
+    ],
+    "alternatives": [
+      "VTINX",
+      "FIKFX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016113/rpb-497k_080126.htm"
+  },
+  {
+    "ticker": "TRRHX",
+    "name": "T. Rowe Price Retirement 2025 Fund",
+    "family": "T. Rowe Price",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "Actively managed target-date fund of T. Rowe Price funds for people retiring around 2025, with stocks set at 55% at the target date.",
+    "expense_ratio": 0.53,
+    "minimum": 2500,
+    "inception": 2004,
+    "best_for": "Recent retirees in a T. Rowe Price plan who are comfortable with a higher stock share",
+    "editorial": [
+      "TRRHX is a one-fund portfolio for people who retired around 2025 and plan to withdraw gradually. It holds other T. Rowe Price stock and bond funds. Stocks are set at 55% at the target date and keep declining for about 30 years after that. Managers can move the stock and bond split up to 5 percentage points either way.",
+      "The Investor Class costs 0.53% a year, about $53 per $10,000. The fee is a single management fee that declines over time under a set schedule. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "The same job costs far less with index funds inside. Vanguard Target Retirement 2025 (VTTVX) charges 0.08% with a $1,000 minimum, and Fidelity Freedom Index 2025 (FQIFX) charges 0.12% with no minimum. On a $100,000 balance, that is $80 or $120 a year instead of $530. If TRRHX is your workplace plan's default, look for an index alternative on the menu."
+    ],
+    "alternatives": [
+      "VTTVX",
+      "FQIFX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016115/rph-497k_080126.htm"
+  },
+  {
+    "ticker": "TRRCX",
+    "name": "T. Rowe Price Retirement 2030 Fund",
+    "family": "T. Rowe Price",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "Actively managed target-date fund of T. Rowe Price funds, shifting toward bonds as 2030 approaches.",
+    "expense_ratio": 0.55,
+    "minimum": 2500,
+    "inception": 2002,
+    "best_for": "401(k) savers retiring around 2030 whose plan offers this series",
+    "editorial": [
+      "TRRCX is a one-fund portfolio for people planning to retire around 2030. It owns other T. Rowe Price stock and bond funds and shifts toward bonds on a set schedule. Stocks are due to reach 55% at the target date, then keep declining for about 30 years after it.",
+      "The Investor Class costs 0.55% a year, about $55 per $10,000. The fee is a single management fee that declines over time under a set schedule. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "That buys you active managers inside the package. Index versions of the same idea cost a fraction as much: Vanguard Target Retirement 2030 (VTHRX) and Schwab Target 2030 Index (SWYEX) both charge 0.08%, and Fidelity Freedom Index 2030 (FXIFX) charges 0.12%. If you are choosing for yourself in an IRA, start with those."
+    ],
+    "alternatives": [
+      "VTHRX",
+      "SWYEX",
+      "FXIFX"
+    ],
+    "added": "2026-12-17",
+    "verified": "2026-12-17",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016117/rpc-497k_080126.htm"
   }
 ]

@@ -935,158 +935,158 @@
   {
    "ticker": "PRSCX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/819930/000199937126004331/stf-497k_030126.htm"
   },
   {
    "ticker": "PRGTX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/1116626/000199937126004350/gtf-497k_030126.htm"
   },
   {
    "ticker": "TRMCX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/1012678/000199937126004346/mcv_497k-030126.htm"
   },
   {
    "ticker": "RPMGX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/887147/000199937126004348/mcg-497k_030126.htm"
   },
   {
    "ticker": "PRSVX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/834798/000199937126004328/scv_497k-030126.htm"
   },
   {
    "ticker": "OTCFX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/75170/000199937126004325/scs_497k-022626.htm"
   },
   {
    "ticker": "PRITX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/313212/000199937125021024/isf-497k_122325.htm"
   },
   {
    "ticker": "PRIDX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/313212/000199937125021021/idf-497k_010126.htm"
   },
   {
    "ticker": "PRESX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/313212/000199937125021050/esf-497k_010126.htm"
   },
   {
    "ticker": "PRMSX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/313212/000199937125021046/ems-497k_122325.htm"
   },
   {
    "ticker": "PREIX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/858581/000199937126004359/exf-497k_030126.htm"
   },
   {
    "ticker": "POMIX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/858581/000199937126004362/tmx-497k_030126.htm"
   },
   {
    "ticker": "PRCIX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/80249/000199937126016137/nif-497k_080126.htm"
   },
   {
    "ticker": "PRULX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/853437/000199937126016125/usl-497k_080126.htm"
   },
   {
    "ticker": "PRHYX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/754915/000199937126016162/hyf-497k_080126.htm"
   },
   {
    "ticker": "RPSIX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/808303/000199937126004321/spi-497k_030126.htm"
   },
   {
    "ticker": "PRFRX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/1520245/000199937126016159/fri-497k_080126.htm"
   },
   {
    "ticker": "PRTAX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/202927/000199937126016633/tfi-497k_080126.htm"
   },
   {
    "ticker": "PRDMX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/1267862/000199937126004319/dmg-497k_030126.htm"
   },
   {
    "ticker": "PRCOX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/931151/000207422526000028/c497k.htm"
   },
   {
    "ticker": "TRVLX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/927845/000199937126004312/val_497k-022626.htm"
   },
   {
    "ticker": "PRNEX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/216907/000199937126004344/nef-497k_030126.htm"
   },
   {
    "ticker": "PRREX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "2026-12-17: skipped; PRREX is not in the SEC's mutual fund ticker list. T. Rowe Price Real Estate Fund trades as TRREX, added to the queue as a new lead."
   },
   {
    "ticker": "TRRBX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/1177017/000199937126016113/rpb-497k_080126.htm"
   },
   {
    "ticker": "TRRHX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/1177017/000199937126016115/rph-497k_080126.htm"
   },
   {
    "ticker": "TRRCX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "2026-12-17: added; verified against https://www.sec.gov/Archives/edgar/data/1177017/000199937126016117/rpc-497k_080126.htm"
   },
   {
    "ticker": "TRRJX",
@@ -1505,6 +1505,12 @@
   {
    "ticker": "FCNVX",
    "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TRREX",
+   "family_hint": "T. Rowe Price",
    "status": "pending",
    "note": ""
   }
