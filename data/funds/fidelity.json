@@ -331,14 +331,14 @@
     "family": "Fidelity",
     "category": "Large Growth",
     "type": "active",
-    "strategy": "Active large-growth stock picking; Will Danoff has run the fund since 1990, favoring 'best of breed' companies with improving earnings.",
+    "strategy": "Active large-growth stock picking; Will Danoff, manager since 1990, is expected to retire on or about December 31, 2026, leaving co-managers Asher Anolic and Jason Weiner (both since 2025).",
     "expense_ratio": 0.74,
     "minimum": 0,
     "inception": 1967,
-    "best_for": "Believers in the rare manager with a genuine multi-decade record",
+    "best_for": "Existing holders with low cost basis who are comfortable with the new managers",
     "editorial": [
       "If active management has a strongest witness, it's Will Danoff: running Contrafund since 1990, compounding one of the largest funds on earth at a clip that beat the S&P 500 over his full tenure. That's not survivorship-bias trivia — it's one of the few multi-decade, single-manager records that survives scrutiny. The fee is adjusted with performance and lately sits around 0.74% — no longer the standout bargain for active management it was for years, and a real hurdle against an index fund at a fraction of the cost.",
-      "And yet the forward-looking case is harder than the backward-looking one. The fund's sheer size constrains it to mega caps, where its holdings increasingly resemble a growth index plus a fee; recent-decade results versus the Russell 1000 Growth have been mixed; and Danoff, who started in 1990, will not run it forever. Succession is the question every Contrafund owner is implicitly betting on.",
+      "And yet the forward-looking case is harder than the backward-looking one. The fund's sheer size constrains it to mega caps, where its holdings increasingly resemble a growth index plus a fee; recent-decade results versus the Russell 1000 Growth have been mixed; and the record belongs to a manager who is leaving. Fidelity's summary prospectus says Danoff is expected to retire on or about December 31, 2026. Asher Anolic and Jason Weiner, co-managers since 2025, remain on the fund. Anyone holding Contrafund past that date is betting on them, not on Danoff's history.",
       "A reasonable position: respect the record, hold it if you have it with low embedded cost basis, but recognize that FSPGX delivers the same neighborhood of exposure for a tenth of the fee with no key-person risk. New money has to believe something specific about the next manager to choose otherwise."
     ],
     "alternatives": [
@@ -347,7 +347,7 @@
       "FBGRX",
       "TRBCX"
     ],
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/24238/000002423826000030/filing10989.htm"
   },
   {
@@ -371,7 +371,7 @@
       "VIGAX",
       "TRBCX"
     ],
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000233/filing13117.htm"
   },
   {
@@ -418,7 +418,7 @@
       "VWELX",
       "PRWCX"
     ],
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/81205/000008120526000141/filing13337.htm"
   },
   {
@@ -487,7 +487,7 @@
       "SWYGX",
       "FXIFX"
     ],
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000441/filing12325.htm"
   },
   {
@@ -533,7 +533,7 @@
       "SWYNX",
       "FIPFX"
     ],
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000445/filing12325.htm"
   },
   {
@@ -850,7 +850,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000271/filing11573.htm"
   },
   {
@@ -874,7 +874,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000254/filing11573.htm"
   },
   {
@@ -898,7 +898,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000252/filing11573.htm"
   },
   {
@@ -922,7 +922,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000264/filing11573.htm"
   },
   {
@@ -946,7 +946,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000248/filing11573.htm"
   },
   {
@@ -970,7 +970,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000257/filing11573.htm"
   },
   {
@@ -1018,7 +1018,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000251/filing11573.htm"
   },
   {
@@ -1042,7 +1042,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000265/filing11573.htm"
   },
   {
@@ -1066,7 +1066,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000263/filing11573.htm"
   },
   {
@@ -1091,7 +1091,7 @@
       "VTIAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531525001303/filing10370.htm"
   },
   {
@@ -1140,7 +1140,7 @@
       "VSBSX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000787/filing13335.htm"
   },
   {
@@ -1164,7 +1164,7 @@
       "VLGSX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000233/filing11575.htm"
   },
   {
@@ -1188,7 +1188,7 @@
       "VTAPX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000094/filing10985.htm"
   },
   {
@@ -1237,7 +1237,7 @@
       "DODGX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000393/filing12077.htm"
   },
   {
@@ -1261,7 +1261,7 @@
       "VSGAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000498/filing12615.htm"
   },
   {
@@ -1285,7 +1285,7 @@
       "VSIAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000499/filing12615.htm"
   },
   {
@@ -1309,7 +1309,7 @@
       "VMGMX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000495/filing12615.htm"
   },
   {
@@ -1333,7 +1333,7 @@
       "VMVAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000496/filing12615.htm"
   },
   {
@@ -1357,7 +1357,7 @@
       "VIGAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000020/filing10692.htm"
   },
   {
@@ -1382,7 +1382,7 @@
       "VFIAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531525001315/filing10370.htm"
   },
   {
@@ -1407,7 +1407,7 @@
       "VTIAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531525001304/filing10370.htm"
   },
   {
@@ -1431,7 +1431,7 @@
       "FXIFX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-11",
+    "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000438/filing12325.htm"
   },
   {
