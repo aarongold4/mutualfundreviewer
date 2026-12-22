@@ -857,5 +857,129 @@
     "added": "2026-12-17",
     "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016117/rpc-497k_080126.htm"
+  },
+  {
+    "ticker": "TRRJX",
+    "name": "T. Rowe Price Retirement 2035 Fund",
+    "family": "T. Rowe Price",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "Actively managed target-date fund of T. Rowe Price funds, shifting toward bonds as 2035 approaches.",
+    "expense_ratio": 0.58,
+    "minimum": 2500,
+    "inception": 2004,
+    "best_for": "401(k) savers retiring around 2035 whose plan offers this series",
+    "editorial": [
+      "TRRJX is a one-fund portfolio for people planning to retire around 2035. It owns other T. Rowe Price stock and bond funds and shifts toward bonds on a set glide path. Stocks are due to reach a neutral 55% at the target date, then keep declining until about 30 years after it.",
+      "The Investor Class costs 0.58% a year, about $58 per $10,000. The fee is a single management fee that is scheduled to decline over time under a contract the board must approve to change. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "That buys you active managers inside the package. Index versions of the same idea cost a fraction as much: Vanguard Target Retirement 2035 (VTTHX) and Schwab Target 2035 Index (SWYFX) both charge 0.08%, and Fidelity Freedom Index 2035 (FIHFX) charges 0.12%. If you are choosing for yourself in an IRA, start with those."
+    ],
+    "alternatives": [
+      "VTTHX",
+      "SWYFX",
+      "FIHFX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016119/rpi-497k_080126.htm"
+  },
+  {
+    "ticker": "TRRKX",
+    "name": "T. Rowe Price Retirement 2045 Fund",
+    "family": "T. Rowe Price",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "Actively managed target-date fund of T. Rowe Price funds, shifting toward bonds as 2045 approaches.",
+    "expense_ratio": 0.6,
+    "minimum": 2500,
+    "inception": 2005,
+    "best_for": "401(k) savers retiring around 2045 whose plan offers this series",
+    "editorial": [
+      "TRRKX is a one-fund portfolio for people planning to retire around 2045. It owns other T. Rowe Price stock and bond funds and shifts toward bonds on a set glide path. Stocks are due to reach a neutral 55% at the target date, then keep declining until about 30 years after it.",
+      "The Investor Class costs 0.60% a year, about $60 per $10,000. The fee is a single management fee that is scheduled to decline over time under a contract the board must approve to change. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "That buys you active managers inside the package. Index versions of the same idea cost a fraction as much: Vanguard Target Retirement 2045 (VTIVX) and Schwab Target 2045 Index (SWYHX) both charge 0.08%, and Fidelity Freedom Index 2045 (FIOFX) charges 0.12%. If you are choosing for yourself in an IRA, start with those."
+    ],
+    "alternatives": [
+      "VTIVX",
+      "SWYHX",
+      "FIOFX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016122/rpk-497k_080126.htm"
+  },
+  {
+    "ticker": "TRRNX",
+    "name": "T. Rowe Price Retirement 2055 Fund",
+    "family": "T. Rowe Price",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "Actively managed target-date fund of T. Rowe Price funds, shifting toward bonds as 2055 approaches.",
+    "expense_ratio": 0.63,
+    "minimum": 2500,
+    "inception": 2006,
+    "best_for": "401(k) savers retiring around 2055 whose plan offers this series",
+    "editorial": [
+      "TRRNX is a one-fund portfolio for people planning to retire around 2055. It owns other T. Rowe Price stock and bond funds and shifts toward bonds on a set glide path. Stocks are due to reach a neutral 55% at the target date, then keep declining until about 30 years after it.",
+      "The Investor Class costs 0.63% a year, about $63 per $10,000. The fee is a single management fee that is scheduled to decline over time under a contract the board must approve to change. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "That buys you active managers inside the package. Index versions of the same idea cost a fraction as much: Vanguard Target Retirement 2055 (VFFVX) and Schwab Target 2055 Index (SWYJX) both charge 0.08%, and Fidelity Freedom Index 2055 (FDEWX) charges 0.12%. If you are choosing for yourself in an IRA, start with those."
+    ],
+    "alternatives": [
+      "VFFVX",
+      "SWYJX",
+      "FDEWX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016127/rpm-497k_080126.htm"
+  },
+  {
+    "ticker": "TRRLX",
+    "name": "T. Rowe Price Retirement 2060 Fund",
+    "family": "T. Rowe Price",
+    "category": "Target-Date",
+    "type": "target-date",
+    "strategy": "Actively managed target-date fund of T. Rowe Price funds, shifting toward bonds as 2060 approaches.",
+    "expense_ratio": 0.64,
+    "minimum": 2500,
+    "inception": 2014,
+    "best_for": "401(k) savers retiring around 2060 whose plan offers this series",
+    "editorial": [
+      "TRRLX is a one-fund portfolio for people planning to retire around 2060. It owns other T. Rowe Price stock and bond funds and shifts toward bonds on a set glide path. Stocks are due to reach a neutral 55% at the target date, then keep declining until about 30 years after it.",
+      "The Investor Class costs 0.64% a year, about $64 per $10,000. The fee is a single management fee that is scheduled to decline over time under a contract the board must approve to change. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "That buys you active managers inside the package. Index versions of the same idea cost a fraction as much: Vanguard Target Retirement 2060 (VTTSX) and Schwab Target 2060 Index (SWYNX) both charge 0.08%, and Fidelity Freedom Index 2060 (FDKLX) charges 0.12%. If you are choosing for yourself in an IRA, start with those."
+    ],
+    "alternatives": [
+      "VTTSX",
+      "SWYNX",
+      "FDKLX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016128/rpn-497k_080126.htm"
+  },
+  {
+    "ticker": "TRRIX",
+    "name": "T. Rowe Price Retirement Balanced Fund",
+    "family": "T. Rowe Price",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Fund of T. Rowe Price funds for people already retired, with neutral allocations of 40% stock funds and 60% bond funds that do not glide down over time.",
+    "expense_ratio": 0.49,
+    "minimum": 2500,
+    "inception": 2002,
+    "best_for": "Retirees who want a fixed 40/60 mix in one T. Rowe Price fund",
+    "editorial": [
+      "TRRIX is built for people who are already retired. It owns other T. Rowe Price funds, with neutral allocations of 40% stock funds and 60% bond funds, and T. Rowe Price may tilt that mix based on its market outlook. Unlike a target-date fund, it does not get more conservative as the years pass, so the prospectus suggests weighing your age and stage of retirement.",
+      "The Investor Class costs 0.49% a year, about $49 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "A fixed 40/60 mix is easy to buy for much less. Vanguard LifeStrategy 40/60 (VSCGX) holds index funds in roughly that proportion for 0.10%, and Vanguard Wellesley Income (VWINX) is an active, bond-heavy fund at 0.22%. TRRIX makes the most sense if you already keep your money at T. Rowe Price and want one fund there."
+    ],
+    "alternatives": [
+      "VSCGX",
+      "VWINX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016176/rpe-497k_080126.htm"
   }
 ]

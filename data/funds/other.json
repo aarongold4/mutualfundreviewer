@@ -418,5 +418,230 @@
     ],
     "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1089951/000119312526198032/d87911d497k.htm"
+  },
+  {
+    "ticker": "DODWX",
+    "name": "Dodge & Cox Global Stock Fund (Class I)",
+    "family": "Dodge & Cox",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Actively managed global stock fund: companies from at least three countries, at least 40% non-US, emerging markets allowed without limit.",
+    "expense_ratio": 0.62,
+    "minimum": 2500,
+    "inception": 2008,
+    "best_for": "Value-minded investors who want Dodge & Cox's style in a single global fund",
+    "editorial": [
+      "Global Stock applies the Dodge & Cox approach to the whole world. It holds stocks from at least three countries, keeps at least 40% in non-US companies and at least 80% of net assets in equities, and can invest in emerging markets without limit. It may use currency hedges, options and swaps.",
+      "Class I costs 0.62% a year, about $62 per $10,000, with no sales charge. The minimum is $2,500, or $1,000 for an IRA, and drops to $500 if you open directly with the fund and set up an automatic investment of at least $100 a month.",
+      "That is a fair price for active global management, but a total-world index fund is the benchmark to beat: Vanguard Total World Stock Index Admiral (VTWAX) charges 0.09%. Choose DODWX only if you want a deliberate value tilt and accept that it will look very different from the index for long stretches."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "CWGIX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197958/d110064d497k.htm"
+  },
+  {
+    "ticker": "DODLX",
+    "name": "Dodge & Cox Global Bond Fund (Class I)",
+    "family": "Dodge & Cox",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed global bond fund: issuers from at least three countries, at least 40% non-US, US-dollar and foreign-currency debt.",
+    "expense_ratio": 0.45,
+    "minimum": 2500,
+    "inception": 2014,
+    "best_for": "Investors who want active global bond diversification beyond US-only core funds",
+    "editorial": [
+      "Global Bond buys bonds from issuers in at least three countries, keeps at least 40% in non-US issuers and at least 80% of net assets in debt, and may invest in emerging markets without limit. It holds government, corporate, mortgage- and asset-backed and inflation-linked debt in both US dollars and other currencies.",
+      "Class I costs a net 0.45% a year, about $45 per $10,000, after Dodge & Cox waives 0.05% of the 0.50% gross cost under a contract that runs through April 30, 2029. The minimum is $2,500, or $1,000 for an IRA, and drops to $500 if you open directly with the fund and set up an automatic investment of at least $100 a month.",
+      "For core US bonds you can pay far less: Fidelity US Bond Index (FXNAX) charges 0.025% and Vanguard Total Bond Market Index Admiral (VBTLX) 0.04%. For international bonds, Vanguard Total International Bond Index Admiral (VTABX) charges 0.10% and is hedged to the dollar. DODLX's currency and emerging-market exposure makes it a more active, bumpier bet."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "VTABX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197959/d73209d497k.htm"
+  },
+  {
+    "ticker": "TWCGX",
+    "name": "American Century Growth Fund (Investor)",
+    "family": "American Century",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed large-company growth fund looking for businesses showing improvement, such as accelerating earnings or revenue growth.",
+    "expense_ratio": 0.83,
+    "minimum": 2500,
+    "inception": 1958,
+    "best_for": "Growth investors already at American Century who want a large-cap growth fund",
+    "editorial": [
+      "Growth Fund picks larger companies one at a time, looking for signs of business improvement such as accelerating earnings or revenue growth and rising cash flow. The managers believe stock prices follow earnings and cash-flow growth over the long term. The fund dates to 1958, though the current investment approach began in 1971.",
+      "The Investor Class costs 0.83% a year, about $83 per $10,000, with no sales charge. The minimum is $2,500 ($1,000 for IRAs), waived if you start with $500 and invest at least $100 a month. American Century may charge a $25 annual account maintenance fee on Investor Class shares held directly with it when your eligible balance is under $25,000.",
+      "Large-cap growth index funds do the same broad job for a sliver of the fee: Fidelity Large Cap Growth Index (FSPGX) charges 0.035% and Vanguard Morningstar Growth Index Admiral (VIGAX) 0.05%. American Century Ultra (TWCUX) is the in-house sibling at 0.87%."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX",
+      "TWCUX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/100334/000010033426000065/acmf08012615cgrowth497k.htm"
+  },
+  {
+    "ticker": "TWBIX",
+    "name": "American Century Balanced Fund (Investor)",
+    "family": "American Century",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed balanced fund holding roughly 60% stocks (mainly large caps chosen with a multi-factor model) and 40% bonds, mostly investment grade.",
+    "expense_ratio": 0.89,
+    "minimum": 2500,
+    "inception": 1988,
+    "best_for": "Investors who want a single 60/40 fund at American Century",
+    "editorial": [
+      "Balanced Fund keeps about 60% in stocks, with equities generally ranging from 55% to 65%, and the rest in bonds. The stock side mainly holds large companies picked with a quantitative model that weighs value, growth and price momentum. The bond side is mainly investment grade, but up to 35% of it may be in high-yield bonds.",
+      "The Investor Class costs 0.89% a year, about $89 per $10,000, with no sales charge. The minimum is $2,500 ($1,000 for IRAs), waived if you start with $500 and invest at least $100 a month. American Century may charge a $25 annual account maintenance fee on Investor Class shares held directly with it when your eligible balance is under $25,000.",
+      "A 60/40 mix is among the cheapest things to buy in index form: Vanguard Balanced Index Admiral (VBIAX) charges 0.07% and Vanguard LifeStrategy 60/40 (VSMGX) 0.10%. Even actively managed Vanguard Wellington (VWELX) charges 0.24%, well under TWBIX's 0.89%."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VSMGX",
+      "VWELX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/100334/000010033426000082/acmf082726balancedfundstra.htm"
+  },
+  {
+    "ticker": "TWEIX",
+    "name": "American Century Equity Income Fund (Investor)",
+    "family": "American Century",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed income fund buying undervalued companies with a record of paying, and prospects to keep raising, dividends.",
+    "expense_ratio": 0.95,
+    "minimum": 2500,
+    "inception": 1994,
+    "best_for": "Conservative stock investors who want an active dividend-focused fund",
+    "editorial": [
+      "Equity Income looks for companies with a good record of paying income that are likely to keep paying or raise it, and that the managers think are undervalued. At least 80% of net assets go into equity securities, and the fund may hold some foreign stocks.",
+      "The Investor Class costs 0.95% a year, about $95 per $10,000, with no sales charge. The minimum is $2,500 ($1,000 for IRAs), waived if you start with $500 and invest at least $100 a month. American Century may charge a $25 annual account maintenance fee on Investor Class shares held directly with it when your eligible balance is under $25,000.",
+      "At 0.95%, the fee eats a large share of the dividend yield you are buying the fund for. Vanguard Morningstar Value Index Admiral (VVIAX) charges 0.05% and Vanguard High Dividend Yield Index Admiral (VHYAX) 0.08%. T. Rowe Price Equity Income (PRFDX) is a comparable active fund at 0.69%."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "VHYAX",
+      "PRFDX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/908186/000090818626000030/equityincomefundsummary.htm"
+  },
+  {
+    "ticker": "TWHIX",
+    "name": "American Century Heritage Fund (Investor)",
+    "family": "American Century",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed mid-cap growth fund looking for durable franchises with attractive returns on capital and improving businesses.",
+    "expense_ratio": 1.0,
+    "minimum": 2500,
+    "inception": 1987,
+    "best_for": "Mid-cap growth investors willing to pay for active stock picking",
+    "editorial": [
+      "Heritage buys medium-sized companies the managers think will grow in value, favoring durable franchises in growing industries with attractive returns on invested capital and signs of business improvement. Picks are driven by company analysis, not economic forecasts.",
+      "The Investor Class costs 1.00% a year, about $100 per $10,000, with no sales charge. The minimum is $2,500 ($1,000 for IRAs), waived if you start with $500 and invest at least $100 a month. American Century may charge a $25 annual account maintenance fee on Investor Class shares held directly with it when your eligible balance is under $25,000.",
+      "A 1.00% fee is a steep hurdle. Fidelity Mid Cap Growth Index (FMDGX) charges 0.05% and Vanguard Morningstar Mid-Cap Growth Index Admiral (VMGMX) 0.07%. T. Rowe Price Mid-Cap Growth (RPMGX) is an active alternative at 0.77%."
+    ],
+    "alternatives": [
+      "FMDGX",
+      "VMGMX",
+      "RPMGX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/100334/000010033426000017/acmfheritage497k.htm"
+  },
+  {
+    "ticker": "ACMVX",
+    "name": "American Century Mid Cap Value Fund (Investor)",
+    "family": "American Century",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed mid-cap value fund; at least 80% in medium-size value companies, weighted capitalization within the Russell Midcap range.",
+    "expense_ratio": 0.98,
+    "minimum": 2500,
+    "inception": 2004,
+    "best_for": "Value investors who want active management in mid-size companies",
+    "editorial": [
+      "Mid Cap Value keeps at least 80% of net assets in medium-sized value companies. It defines medium-sized as the Russell 3000 minus its 100 largest companies, and aims to keep the portfolio's weighted size within the Russell Midcap range. Value is judged by measures such as price-to-book and price-to-cash-flow, or membership in a value index.",
+      "The Investor Class costs 0.98% a year, about $98 per $10,000, with no sales charge. The minimum is $2,500 ($1,000 for IRAs), waived if you start with $500 and invest at least $100 a month. American Century may charge a $25 annual account maintenance fee on Investor Class shares held directly with it when your eligible balance is under $25,000.",
+      "Index funds cover the same ground for much less: Fidelity Mid Cap Value Index (FIMVX) charges 0.05% and Vanguard Morningstar Mid-Cap Value Index Admiral (VMVAX) 0.07%. T. Rowe Price Mid-Cap Value (TRMCX) is an active peer at 0.87%."
+    ],
+    "alternatives": [
+      "FIMVX",
+      "VMVAX",
+      "TRMCX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/908186/000090818626000032/midcapvaluefundsummary.htm"
+  },
+  {
+    "ticker": "POGRX",
+    "name": "PRIMECAP Odyssey Growth Fund",
+    "family": "Primecap Odyssey",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed US growth fund run by PRIMECAP Management's multi-manager team; all sectors and sizes, may hold sizable foreign stakes.",
+    "expense_ratio": 0.66,
+    "minimum": 2000,
+    "inception": 2004,
+    "best_for": "Investors who want PRIMECAP's growth approach at a low minimum",
+    "editorial": [
+      "Odyssey Growth buys mainly US companies that PRIMECAP Management Company thinks have above-average earnings growth potential. It can own any sector or size and has historically leaned large and mid cap, but it has also held a significant amount of small companies. It may hold sector weights very different from the S&P 500 and own foreign stocks. Each manager runs his own portion of the fund.",
+      "It costs 0.66% a year, about $66 per $10,000. The minimum is $2,000 for regular accounts and $1,000 for retirement accounts, with no sales charge.",
+      "PRIMECAP also runs Vanguard PRIMECAP (VPMAX, 0.27%, $50,000 minimum) and Vanguard PRIMECAP Core (VPCCX, 0.37%, $3,000 minimum). If you just want large-company growth, Fidelity Large Cap Growth Index (FSPGX) charges 0.035% and Vanguard Morningstar Growth Index Admiral (VIGAX) 0.05%."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX",
+      "VPMAX",
+      "VPCCX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1293967/000089418926007127/primecapodysseygrowthfund-.htm"
+  },
+  {
+    "ticker": "POAGX",
+    "name": "PRIMECAP Odyssey Aggressive Growth Fund",
+    "family": "Primecap Odyssey",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed US fund seeking rapid earnings growth; historically heavy in mid- and small-cap stocks, run by PRIMECAP Management's multi-manager team.",
+    "expense_ratio": 0.66,
+    "minimum": 2000,
+    "inception": 2004,
+    "best_for": "Long-horizon investors who can ride out big swings in smaller growth stocks",
+    "editorial": [
+      "Odyssey Aggressive Growth is the most adventurous of PRIMECAP's Odyssey funds. It hunts for US companies with prospects for rapid earnings growth and has historically put significant parts of the portfolio in mid- and small-cap stocks. It can make big sector bets relative to the S&P 500 and own foreign stocks. Each manager runs his own portion.",
+      "It costs 0.66% a year, about $66 per $10,000. The minimum is $2,000 for regular accounts and $1,000 for retirement accounts, with no sales charge.",
+      "The cheapest way to own mid-size growth companies is an index fund: Fidelity Mid Cap Growth Index (FMDGX) charges 0.05% and Vanguard Morningstar Mid-Cap Growth Index Admiral (VMGMX) 0.07%. POAGX is a concentrated active bet that will look nothing like those funds in many years, for better and worse."
+    ],
+    "alternatives": [
+      "FMDGX",
+      "VMGMX",
+      "RPMGX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1293967/000089418926007128/primecapodysseyaggressiveg.htm"
   }
 ]

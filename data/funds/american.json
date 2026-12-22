@@ -182,5 +182,276 @@
     ],
     "verified": "2026-12-17",
     "source_url": "https://www.sec.gov/Archives/edgar/data/50013/000005193126000959/ifa497k.htm"
+  },
+  {
+    "ticker": "AMCPX",
+    "name": "American Funds AMCAP Fund (Class A)",
+    "family": "American Funds",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Multi-manager active growth investing in US companies with solid long-term growth records; limited foreign holdings.",
+    "expense_ratio": 0.64,
+    "minimum": 250,
+    "inception": 1967,
+    "best_for": "Advisor-channel investors who already hold American Funds and qualify for reduced sales charges",
+    "editorial": [
+      "AMCAP invests mainly in common stocks of US companies with solid long-term growth records and room to keep growing, with a limited amount outside the United States. Like the rest of American Funds, it is split into segments run by individual portfolio managers.",
+      "Class A shares cost 0.64% a year, about $64 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 5.75% on purchases, as much as $575 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "If you are buying on your own, the load is hard to justify. Fidelity Large Cap Growth Index (FSPGX) charges 0.035% and Vanguard Morningstar Growth Index Admiral (VIGAX) charges 0.05%, with no sales charge. Inside a 401(k) where the load is waived, AMCAP is a reasonable active growth option."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX",
+      "AGTHX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/4405/000005193126000547/amcap497k.htm"
+  },
+  {
+    "ticker": "ANWPX",
+    "name": "American Funds New Perspective Fund (Class A)",
+    "family": "American Funds",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Multi-manager active global growth investing, mainly in multinational companies with a meaningful share of sales outside their home countries.",
+    "expense_ratio": 0.7,
+    "minimum": 250,
+    "inception": 1973,
+    "best_for": "Advisor clients who want one active global stock fund and qualify for load breaks",
+    "editorial": [
+      "New Perspective invests in common stocks of companies around the world, mostly multinationals that the adviser believes have a meaningful share of their sales and operations outside their home countries and the potential to grow. The fund is split into segments run by individual portfolio managers.",
+      "Class A shares cost 0.70% a year, about $70 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 5.75% on purchases, as much as $575 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "The index route to a world portfolio is far cheaper: Vanguard Total World Stock Index Admiral (VTWAX) charges 0.09% with no load. American Funds' own Capital World Growth and Income (CWGIX) is the closest in-family alternative at 0.73% if you want a dividend tilt."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "CWGIX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/71516/000005193126001184/npf497k.htm"
+  },
+  {
+    "ticker": "NEWFX",
+    "name": "American Funds New World Fund (Class A)",
+    "family": "American Funds",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Multi-manager active stock fund focused on companies with significant exposure to developing countries, wherever they are based.",
+    "expense_ratio": 0.96,
+    "minimum": 250,
+    "inception": 1999,
+    "best_for": "Advisor clients who want emerging-markets growth without owning only emerging-market-listed stocks",
+    "editorial": [
+      "New World invests mainly in stocks of companies with significant exposure to developing countries. That can include companies based in developed countries if the adviser judges that a significant share of their assets or revenues, generally 20% or more, comes from developing countries. So it is a broader, blended emerging-markets bet than a pure index fund.",
+      "Class A shares cost 0.96% a year, about $96 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 5.75% on purchases, as much as $575 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "At 0.96% plus a possible load, it is one of the pricier funds on this list. Fidelity Emerging Markets Index (FPADX) charges 0.075% and Vanguard Emerging Markets Stock Index Admiral (VEMAX) charges 0.13%, though both hold only emerging-market companies and will behave differently from New World."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1073330/000005193125001495/nwf497k.htm"
+  },
+  {
+    "ticker": "ANEFX",
+    "name": "American Funds The New Economy Fund (Class A)",
+    "family": "American Funds",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Multi-manager active growth fund buying companies that benefit from innovation and new technologies; up to 50% outside the US.",
+    "expense_ratio": 0.72,
+    "minimum": 250,
+    "inception": 1983,
+    "best_for": "Advisor clients who want an innovation-themed growth fund and qualify for load breaks",
+    "editorial": [
+      "New Economy looks for companies that can benefit from innovation, exploit new technologies or meet the demands of a changing global economy. It may put up to 50% of its assets outside the United States, including developing countries, and may own smaller companies. Income is not a goal.",
+      "Class A shares cost 0.72% a year, about $72 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 5.75% on purchases, as much as $575 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "Bought without a load waiver, you are paying a lot for a growth tilt you can get cheaply: Fidelity Large Cap Growth Index (FSPGX) charges 0.035% and Vanguard Morningstar Growth Index Admiral (VIGAX) 0.05%, though both are US-only. The Growth Fund of America (AGTHX) is the in-family alternative at 0.58%."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX",
+      "AGTHX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/719608/000005193126000089/nef497k.htm"
+  },
+  {
+    "ticker": "SMCWX",
+    "name": "American Funds SMALLCAP World Fund (Class A)",
+    "family": "American Funds",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Multi-manager active fund putting at least 80% of net assets in small-company stocks in the US and abroad.",
+    "expense_ratio": 1.01,
+    "minimum": 250,
+    "inception": 1990,
+    "best_for": "Advisor clients who want global small-cap exposure in one actively managed fund",
+    "editorial": [
+      "SMALLCAP World normally keeps at least 80% of its net assets in stocks of small companies, defined by reference to the size ranges of the MSCI All Country World Small Cap and Russell 2000 indexes. It buys in the United States and abroad, and the portfolio is split among individual managers.",
+      "Class A shares cost 1.01% a year, about $101 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 5.75% on purchases, as much as $575 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "This is the most expensive American Funds share class in this batch at 1.01% before any load. You can build global small-cap exposure from two index funds instead: Vanguard Morningstar Small-Cap Index Admiral (VSMAX) at 0.05% for US small companies and Vanguard FTSE All-World ex-US Small-Cap Index Admiral (VFSAX) at 0.16% for the rest of the world. Vanguard Total World Stock Index (VTWAX) at 0.09% covers global stocks of all sizes."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "CWGIX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/858744/000005193126001192/scwf497k.htm"
+  },
+  {
+    "ticker": "CAIBX",
+    "name": "American Funds Capital Income Builder (Class A)",
+    "family": "American Funds",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Multi-manager income fund keeping at least 90% in income-producing securities, at least half in stocks, US and foreign.",
+    "expense_ratio": 0.58,
+    "minimum": 250,
+    "inception": 1987,
+    "best_for": "Income-focused advisor clients who want a stock-heavy, dividend-paying mix",
+    "editorial": [
+      "Capital Income Builder normally keeps at least 90% of its assets in income-producing securities, with at least half in stocks, and aims for current income above the average yield of S&P 500 stocks. It can invest significantly outside the United States, and the portfolio is split among individual managers.",
+      "Class A shares cost 0.58% a year, about $58 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 5.75% on purchases, as much as $575 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "If you just want a balanced mix without the load, Vanguard LifeStrategy 60/40 (VSMGX) holds index funds at 0.10%, and Vanguard Wellesley Income (VWINX) is an active income fund at 0.22%. American Funds' Income Fund of America (AMECX) is a close in-family cousin at 0.56%."
+    ],
+    "alternatives": [
+      "VSMGX",
+      "VWINX",
+      "AMECX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/811968/000005193125001533/cib497k.htm"
+  },
+  {
+    "ticker": "AMRMX",
+    "name": "American Funds American Mutual Fund (Class A)",
+    "family": "American Funds",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Multi-manager dividend-focused fund limited to an eligible list of companies with strong balance sheets and sustainable dividends.",
+    "expense_ratio": 0.57,
+    "minimum": 250,
+    "inception": 1950,
+    "best_for": "Conservative advisor clients who want a dividend-focused, balance-sheet-screened stock fund",
+    "editorial": [
+      "American Mutual buys mainly stocks of US and Canadian companies whose dividends look sustainable. It can only buy stocks on its eligible list, which screens for strong balance sheets and dividend prospects, and it may also hold investment-grade bonds. It focuses on medium and larger companies.",
+      "Class A shares cost 0.57% a year, about $57 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 5.75% on purchases, as much as $575 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "For a dividend tilt at index prices, Vanguard Morningstar Value Index Admiral (VVIAX) charges 0.05% and Vanguard High Dividend Yield Index Admiral (VHYAX) 0.08%. Washington Mutual Investors (AWSHX) is the similar in-family choice at 0.55%."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "VHYAX",
+      "AWSHX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/5506/000005193125001505/amf497k.htm"
+  },
+  {
+    "ticker": "ABNDX",
+    "name": "American Funds The Bond Fund of America (Class A)",
+    "family": "American Funds",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed core bond fund; at least 80% in bonds, at least 60% rated A or better or government-backed.",
+    "expense_ratio": 0.59,
+    "minimum": 250,
+    "inception": 1974,
+    "best_for": "Advisor clients who want an active core bond fund and qualify for load breaks",
+    "editorial": [
+      "The Bond Fund of America aims for current income while preserving capital. At least 80% of its assets go into bonds and other debt, and at least 60% into debt rated A or better, U.S. government securities, or cash and equivalents. It can also own mortgage-backed securities and inflation-linked bonds.",
+      "Class A shares cost 0.59% a year, about $59 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 3.75% on purchases, as much as $375 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "Core bonds are where low costs matter most, because the return gap between managers is small. Fidelity US Bond Index (FXNAX) charges 0.025%, Schwab US Aggregate Bond Index (SWAGX) 0.04% and Vanguard Total Bond Market Index Admiral (VBTLX) 0.04%, none with a sales charge."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "SWAGX",
+      "VBTLX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/13075/000005193126000259/bfa497k.htm"
+  },
+  {
+    "ticker": "AMUSX",
+    "name": "American Funds U.S. Government Securities Fund (Class A)",
+    "family": "American Funds",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed fund with at least 80% in U.S. government and agency securities, including agency mortgage-backed bonds.",
+    "expense_ratio": 0.64,
+    "minimum": 250,
+    "inception": 1985,
+    "best_for": "Advisor clients who want a government-only bond fund inside an American Funds account",
+    "editorial": [
+      "U.S. Government Securities Fund keeps at least 80% of its assets in securities guaranteed or sponsored by the U.S. government and its agencies. That includes mortgage-backed securities from federal agencies that are not backed by the full faith and credit of the U.S. government, and it may hold inflation-linked bonds.",
+      "Class A shares cost 0.64% a year, about $64 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 3.75% on purchases, as much as $375 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "You can own Treasury bonds directly through an index fund for a sliver of the cost: Fidelity Intermediate Treasury Bond Index (FUAMX) charges 0.03% and Vanguard Intermediate-Term Treasury Index Admiral (VSIGX) 0.06%. Fidelity Government Income (FGOVX) is an active government fund with no load at 0.45%."
+    ],
+    "alternatives": [
+      "FUAMX",
+      "VSIGX",
+      "FGOVX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/770161/000005193126001104/gvt497k.htm"
+  },
+  {
+    "ticker": "AHITX",
+    "name": "American Funds American High-Income Trust (Class A)",
+    "family": "American Funds",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed high-yield (junk) bond fund, including corporate loans and some non-US issuers.",
+    "expense_ratio": 0.74,
+    "minimum": 250,
+    "inception": 1988,
+    "best_for": "Advisor clients seeking high current income who can stomach credit risk",
+    "editorial": [
+      "American High-Income Trust invests mainly in higher-yielding, lower-quality debt rated BB+/Ba1 or below, which the prospectus plainly calls junk bonds, including corporate loans. It may also use futures and swaps and hold some foreign debt. The fund is designed for investors who can tolerate more credit risk and price swings than higher-quality bond funds carry.",
+      "Class A shares cost 0.74% a year, about $74 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 3.75% on purchases, as much as $375 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "Vanguard High-Yield Corporate Admiral (VWEAX) is also actively managed and charges 0.12%, though its minimum is $50,000. T. Rowe Price High Yield (PRHYX) charges 0.70% with no load. In a high-yield fund the fee comes straight out of the extra income you are being paid for taking the risk."
+    ],
+    "alternatives": [
+      "VWEAX",
+      "PRHYX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/823620/000005193126001186/ahit497k.htm"
+  },
+  {
+    "ticker": "AFTEX",
+    "name": "American Funds The Tax-Exempt Bond Fund of America (Class A)",
+    "family": "American Funds",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed national municipal bond fund; at least 80% federally tax-exempt, avoids AMT private activity bonds, at least 65% rated A- or better.",
+    "expense_ratio": 0.56,
+    "minimum": 250,
+    "inception": 1979,
+    "best_for": "Higher-bracket taxable investors who want an active national muni fund through an advisor",
+    "editorial": [
+      "The Tax-Exempt Bond Fund of America keeps at least 80% of its assets in, or gets at least 80% of its income from, bonds that are exempt from regular federal income tax. It avoids private activity bonds subject to the alternative minimum tax, and at least 65% of the portfolio is rated A- or better.",
+      "Class A shares cost 0.56% a year, about $56 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 3.75% on purchases, as much as $375 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "Municipal index and low-cost active funds are much cheaper: Vanguard Tax-Exempt Bond Index Admiral (VTEAX) charges 0.07%, Vanguard Intermediate-Term Tax-Exempt Admiral (VWIUX) 0.09% with a $50,000 minimum, and T. Rowe Price Core Municipal Bond (PRTAX) 0.41%. On tax-free income, a 3.75% load can take years of yield to earn back."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWIUX",
+      "PRTAX"
+    ],
+    "added": "2026-12-22",
+    "verified": "2026-12-22",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/50142/000005193126000971/tebf497k.htm"
   }
 ]
