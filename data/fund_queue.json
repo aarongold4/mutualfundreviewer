@@ -1241,152 +1241,152 @@
   {
    "ticker": "POSKX",
    "family_hint": "Primecap Odyssey",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "MPGFX",
    "family_hint": "Mairs & Power",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "MAPOX",
    "family_hint": "Mairs & Power",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "OAKIX",
    "family_hint": "Oakmark",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "OAKLX",
    "family_hint": "Oakmark",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "OAKBX",
    "family_hint": "Oakmark",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "OAKGX",
    "family_hint": "Oakmark",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "ARTKX",
    "family_hint": "Artisan",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "Skipped 2026-12-23: Artisan International Value summary prospectus (1 Feb 2026) says the fund is closed to most new investors."
   },
   {
    "ticker": "ARTMX",
    "family_hint": "Artisan",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "MAPIX",
    "family_hint": "Matthews",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "MACSX",
    "family_hint": "Matthews",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "Skipped 2026-12-23: no current prospectus on EDGAR (latest 497K is Aug 2024); issuer posted a Dec 2024 proxy statement/prospectus to reorganize the fund. Not an open standalone fund."
   },
   {
    "ticker": "PARMX",
    "family_hint": "Parnassus",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "PRPFX",
    "family_hint": "Permanent Portfolio",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "POLRX",
    "family_hint": "Polen",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "BAGIX",
    "family_hint": "Baird",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "BCOSX",
    "family_hint": "Baird",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "BSBIX",
    "family_hint": "Baird",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "DBLTX",
    "family_hint": "DoubleLine",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "LSBRX",
    "family_hint": "Loomis Sayles",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "AKREX",
    "family_hint": "Akre",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "Skipped 2026-12-23: ticker not in SEC mutual-fund ticker list; Akre Focus Fund converted to an ETF in Oct 2025 (SEC 497/425 filings)."
   },
   {
    "ticker": "TISPX",
    "family_hint": "TIAA-CREF",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "TIEIX",
    "family_hint": "TIAA-CREF",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "TBIIX",
    "family_hint": "TIAA-CREF",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "TCIEX",
    "family_hint": "TIAA-CREF",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-23 from issuer filing."
   },
   {
    "ticker": "NOSIX",
    "family_hint": "Northern",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "Skipped 2026-12-23: Northern Funds 497 dated 2026-12-21 (and 2026-09-25 supplement) \u2014 Stock Index Fund is being reorganized into Northern Trust MSCI US 500 ETF (NTLC)."
   },
   {
    "ticker": "JAENX",
@@ -1511,6 +1511,42 @@
   {
    "ticker": "TRREX",
    "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VHCAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VDEQX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FSCRX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "TGCNX",
+   "family_hint": "TCW",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "VWIGX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "ticker": "FDEGX",
+   "family_hint": "Fidelity",
    "status": "pending",
    "note": ""
   }

@@ -643,5 +643,530 @@
     "added": "2026-12-22",
     "verified": "2026-12-22",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1293967/000089418926007128/primecapodysseyaggressiveg.htm"
+  },
+  {
+    "ticker": "POSKX",
+    "name": "PRIMECAP Odyssey Stock Fund",
+    "family": "Primecap Odyssey",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed US stock fund (at least 80% in stocks) run by PRIMECAP Management's team; historically mostly large- and mid-cap companies with attractive growth at reasonable valuations.",
+    "expense_ratio": 0.67,
+    "minimum": 2000,
+    "inception": 2004,
+    "best_for": "Patient investors who want PRIMECAP's stock-picking at a sub-0.70% fee and can live with big sector bets",
+    "editorial": [
+      "Odyssey Stock is the steadiest of PRIMECAP's three Odyssey funds. It invests at least 80% in stocks, mainly US common stocks, and has historically owned mostly large- and mid-cap companies. Stock-by-stock research decides the portfolio, so it can be heavily overweight or underweight a sector versus the S&P 500, and it may hold substantial foreign stocks. Several managers each run their own portion of the money.",
+      "The expense ratio is 0.67%, about $67 a year per $10,000 invested. The minimum is $2,000 for regular accounts and $1,000 for retirement accounts, and there is no sales load.",
+      "The honest comparison is an S&P 500 index fund: Fidelity 500 Index (FXAIX) costs 0.015% and Vanguard 500 Index Admiral (VFIAX) 0.04%. POSKX costs many times more and will often look very different from the index. Buy it only if you want PRIMECAP's judgment and will hold through the stretches when its sector bets lag."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1293967/000089418926007126/primecapodysseystockfund-4.htm"
+  },
+  {
+    "ticker": "MPGFX",
+    "name": "Mairs & Power Fund",
+    "family": "Mairs & Power",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Long-term, low-turnover US stock picking across small, mid and large companies, with some preference for Minnesota and Upper Midwest firms; up to 25% in US-listed foreign stocks.",
+    "expense_ratio": 0.62,
+    "minimum": 2500,
+    "inception": 1958,
+    "best_for": "Buy-and-hold investors who like a quiet, Midwest-tilted stock picker",
+    "editorial": [
+      "The Mairs & Power Fund, formerly the Mairs & Power Growth Fund, buys US stocks for the long haul. The adviser looks for companies with above-average growth potential, durable competitive advantages and good returns on capital, bought at reasonable prices. It owns small, mid and large companies and gives some preference to firms in Minnesota and the Upper Midwest. It can put up to 25% of assets in foreign companies listed on a US exchange or held as ADRs.",
+      "It costs 0.62% a year, about $62 per $10,000. The minimum is $2,500 for a regular account and $1,000 for an IRA, with no sales load. The current fund took over its predecessor in a 2022 reorganization; the adviser dates the strategy to 1958.",
+      "The regional tilt is the whole point and the main risk: the portfolio will not look like the S&P 500. An index fund such as Fidelity 500 Index (FXAIX, 0.015%) or Vanguard 500 Index Admiral (VFIAX, 0.04%) owns the broad market for a small fraction of the fee."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141819/000089418926013957/mairspowerfundsummaryprosp.htm"
+  },
+  {
+    "ticker": "MAPOX",
+    "name": "Mairs & Power Balanced Fund",
+    "family": "Mairs & Power",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Mix of US stocks (picked with the same long-term, Upper Midwest-leaning approach as the Mairs & Power Fund) and higher-rated investment-grade bonds such as corporate bonds and US government securities.",
+    "expense_ratio": 0.72,
+    "minimum": 2500,
+    "inception": 1961,
+    "best_for": "Conservative investors who want one simple stock-and-bond fund from a low-turnover shop",
+    "editorial": [
+      "Mairs & Power Balanced holds US stocks and bonds in one fund. The stock side uses the same approach as the firm's flagship fund: long-term, bottom-up picks of companies with durable advantages and good returns on capital, with some preference for Minnesota and the Upper Midwest. The bond side favors higher-rated investment-grade securities such as corporate bonds and US government debt.",
+      "It costs 0.72% a year, about $72 per $10,000. The minimum is $2,500 for a regular account and $1,000 for an IRA, with no sales load. The adviser dates the fund to 1961; the current fund took over its predecessor in a 2022 reorganization.",
+      "On cost alone, Vanguard Balanced Index Admiral (VBIAX) does the stock-and-bond job for 0.07%, and Vanguard Wellington (VWELX) offers active management for 0.24%. MAPOX makes sense only if you specifically want Mairs & Power's stock picking in a balanced wrapper."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWELX",
+      "FBALX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141819/000089418926014055/mairspowerbalancedfundsumm.htm"
+  },
+  {
+    "ticker": "OAKIX",
+    "name": "Oakmark International Fund (Investor)",
+    "family": "Oakmark",
+    "category": "International",
+    "type": "active",
+    "strategy": "Value-oriented portfolio of non-US stocks in at least five countries, including emerging markets, bought below the adviser's estimate of intrinsic value.",
+    "expense_ratio": 1.06,
+    "minimum": 0,
+    "inception": 1992,
+    "best_for": "Value investors who want a concentrated contrarian take on foreign stocks",
+    "editorial": [
+      "Oakmark International invests mainly in common stocks of companies outside the US, in at least five countries, and can own emerging-market stocks. It applies Harris Associates' value approach: buy businesses for less than the managers' estimate of what they are worth. The result tends to look very different from a broad international index.",
+      "The Investor class costs 1.06% a year, about $106 per $10,000; that includes a 0.22% shareholder service fee paid to intermediaries. Oakmark sets no initial minimum for Investor shares, though your brokerage may set its own. Institutional shares (OANIX) cost 0.82% if you can meet the $250,000 minimum.",
+      "That fee is high next to index funds that own thousands of foreign stocks: Fidelity Total International Index (FTIHX) charges 0.06% and Vanguard Total International Stock Index Admiral (VTIAX) 0.09%. Oakmark International is a deliberate value bet that can trail for years; only buy it if you share the philosophy."
+    ],
+    "alternatives": [
+      "FTIHX",
+      "VTIAX",
+      "DODFX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/872323/000110465926038916/tm269735d13_497k.htm"
+  },
+  {
+    "ticker": "OAKLX",
+    "name": "Oakmark Select Fund (Investor)",
+    "family": "Oakmark",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Non-diversified, concentrated value fund that typically owns 20 to 30 mostly large- and mid-cap US stocks bought below the adviser's estimate of intrinsic value.",
+    "expense_ratio": 1.0,
+    "minimum": 0,
+    "inception": 1996,
+    "best_for": "Investors who want a truly concentrated value portfolio and can tolerate big swings",
+    "editorial": [
+      "Oakmark Select is the concentrated version of the Oakmark Fund. It is non-diversified and typically owns just 20 to 30 companies, mostly large- and mid-cap US stocks, so a few holdings or one sector can drive results. The managers buy when a stock trades well below their estimate of the company's intrinsic value.",
+      "Investor shares cost 1.00% a year, about $100 per $10,000, including a 0.19% shareholder service fee. Oakmark sets no initial minimum for Investor shares; brokers may set their own. Institutional shares (OANLX) cost 0.76% with a $250,000 minimum.",
+      "With so few holdings, expect long stretches of looking nothing like the market. The plain-vanilla way to own large value stocks is Vanguard Value Index Admiral (VVIAX) at 0.05%. If you want Oakmark's approach with more diversification and a lower fee, the Oakmark Fund (OAKMX) charges 0.89%."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "DODGX",
+      "OAKMX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/872323/000110465926038909/tm269735d7_497k.htm"
+  },
+  {
+    "ticker": "OAKBX",
+    "name": "Oakmark Equity and Income Fund (Investor)",
+    "family": "Oakmark",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Balanced fund holding roughly 40-75% in stocks and up to 60% in bonds (up to 20% of the bond sleeve in junk bonds), mostly US, with up to 35% outside the US.",
+    "expense_ratio": 0.85,
+    "minimum": 0,
+    "inception": 1995,
+    "best_for": "Investors who want a value-minded one-fund mix of stocks and bonds",
+    "editorial": [
+      "Oakmark Equity and Income aims for a balance between growth and income. It normally keeps about 40-75% of assets in stocks (including convertibles) and up to 60% in bonds, from US Treasuries and agency mortgages to corporate debt. Up to 20% of the bond portion can be below investment grade, and up to 35% of the whole fund can be outside the US.",
+      "Investor shares cost 0.85% a year, about $85 per $10,000, including a 0.22% shareholder service fee. There is no initial minimum for Investor shares at Oakmark; Institutional shares (OANBX) cost 0.59% with a $250,000 minimum.",
+      "Balanced funds are where low costs matter most, because the bond half earns less. Vanguard Balanced Index Admiral (VBIAX) charges 0.07%, and Vanguard Wellington (VWELX), an actively managed balanced fund, charges 0.24%. OAKBX is for those who specifically want Oakmark's value stock picking inside a balanced fund."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWELX",
+      "PRWCX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/872323/000110465926038921/tm269735d17_497k.htm"
+  },
+  {
+    "ticker": "OAKGX",
+    "name": "Oakmark Global Fund (Investor)",
+    "family": "Oakmark",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Value-oriented global stock fund that typically keeps 25-75% in US companies and 25-75% outside the US, in at least three countries, including emerging markets.",
+    "expense_ratio": 1.11,
+    "minimum": 0,
+    "inception": 1999,
+    "best_for": "Value investors who want one fund that picks stocks in the US and abroad",
+    "editorial": [
+      "Oakmark Global owns US and foreign stocks in one portfolio. It invests in at least three countries and typically holds 25-75% in US companies and 25-75% in non-US companies, developed or emerging. Stocks are chosen with Harris Associates' value approach of buying below estimated intrinsic value.",
+      "Investor shares cost 1.11% a year, about $111 per $10,000, including a 0.18% shareholder service fee. Oakmark sets no initial minimum for Investor shares; Institutional shares (OANGX) cost 0.88% with a $250,000 minimum.",
+      "A whole-world index fund does the same geographic job for far less: Vanguard Total World Stock Index Admiral (VTWAX) charges 0.09%. Among active global funds on this site, Dodge & Cox Global Stock (DODWX) charges 0.62%. OAKGX's higher fee is the price of Oakmark's concentrated value calls."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "DODWX",
+      "CWGIX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/872323/000110465926038912/tm269735d9_497k.htm"
+  },
+  {
+    "ticker": "ARTMX",
+    "name": "Artisan Mid Cap Fund (Investor)",
+    "family": "Artisan",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Diversified portfolio of US mid-cap growth companies with franchise characteristics and accelerating profit cycles, bought below the team's estimate of private market value.",
+    "expense_ratio": 1.21,
+    "minimum": 1000,
+    "inception": 1997,
+    "best_for": "Growth investors willing to pay up for an experienced mid-cap growth team",
+    "editorial": [
+      "Artisan Mid Cap is run by Artisan's Growth Team. It builds a diversified portfolio of US mid-cap growth companies that the team believes have franchise traits (such as low-cost production, a proprietary asset or a strong brand), are in an accelerating profit cycle, and trade below their estimated private market value.",
+      "Investor shares cost 1.21% a year, about $121 per $10,000. The minimum to open an account is $1,000, with no minimum for additional purchases. Institutional shares (APHMX) cost 0.98% but require $1,000,000. Artisan has said one of the portfolio managers, Matt Kamm, steps down at the end of December 2026.",
+      "This is one of the pricier funds on the site. Fidelity Mid Cap Growth Index (FMDGX) charges 0.05% and Vanguard Mid-Cap Growth Index Admiral (VMGMX) 0.07%. To justify 1.21%, the managers must beat those index funds by more than a full percentage point a year."
+    ],
+    "alternatives": [
+      "FMDGX",
+      "VMGMX",
+      "RPMGX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/935015/000119312526032205/d21987d497k.htm"
+  },
+  {
+    "ticker": "MAPIX",
+    "name": "Matthews Asia Dividend Fund (Investor)",
+    "family": "Matthews",
+    "category": "International",
+    "type": "active",
+    "strategy": "At least 80% in dividend-paying stocks of Asian companies, across developed, emerging and frontier markets; may also hold convertibles, including below-investment-grade ones.",
+    "expense_ratio": 1.21,
+    "minimum": 2500,
+    "inception": 2006,
+    "best_for": "Investors who want a dedicated, income-minded Asia stock fund",
+    "editorial": [
+      "Matthews Asia Dividend puts at least 80% of its net assets in dividend-paying stocks of companies located in Asia, a region the prospectus defines to include developed, emerging and frontier markets. It can also own convertible securities of any quality, including junk-rated ones.",
+      "Investor shares cost 1.21% a year, about $121 per $10,000. The minimum is $2,500 for regular accounts and $500 for retirement and Coverdell accounts. Institutional shares (MIPIX) cost 1.10% with a $100,000 minimum.",
+      "This is a regional fund, so it belongs in the satellite part of a portfolio, not the core. Broad international index funds already hold Asian stocks cheaply: Fidelity Total International Index (FTIHX) costs 0.06% and Vanguard Pacific Stock Index Admiral (VPADX) 0.09%."
+    ],
+    "alternatives": [
+      "FTIHX",
+      "VPADX",
+      "VTIAX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/923184/000119312526197700/d58697d497k.htm"
+  },
+  {
+    "ticker": "PARMX",
+    "name": "Parnassus Mid Cap Fund (Investor)",
+    "family": "Parnassus",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "At least 80% in mid-sized US companies (Russell Midcap range) bought below estimated intrinsic value, with sustainability considerations built into the research.",
+    "expense_ratio": 0.95,
+    "minimum": 2000,
+    "inception": 2005,
+    "best_for": "Investors who want a values-screened, quality-focused mid-cap fund",
+    "editorial": [
+      "Parnassus Mid Cap normally keeps at least 80% of its net assets in mid-sized companies, defined by the market-cap range of the Russell Midcap Index, and up to 20% in smaller or larger firms. The adviser looks for companies with lasting competitive advantages and good management, buys below its estimate of intrinsic value, and weighs sustainability factors in its research.",
+      "Investor shares cost 0.95% a year after an expense reimbursement (1.03% before it), about $95 per $10,000. Parnassus has contractually agreed to the cap through at least May 1, 2027. The minimum is $2,000, or $500 for certain custodial accounts and IRAs. Institutional shares (PFPMX) cost 0.75% with a $100,000 minimum.",
+      "A plain mid-cap index fund costs far less: Fidelity Mid Cap Index (FSMDX) charges 0.025% and Vanguard Mid-Cap Index Admiral (VIMAX) 0.05%. PARMX is for people who specifically want its responsible-investing approach and accept paying for it."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "VIMAX",
+      "FMCSX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/747546/000119312526272202/d149651d497k.htm"
+  },
+  {
+    "ticker": "PRPFX",
+    "name": "Permanent Portfolio (Class I)",
+    "family": "Permanent Portfolio",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Fixed target mix: 20% gold, 5% silver, 10% Swiss franc assets, 15% real estate and natural resource stocks, 15% aggressive growth stocks and 35% dollar assets, rebalanced when a category drifts.",
+    "expense_ratio": 0.79,
+    "minimum": 1000,
+    "inception": 1982,
+    "best_for": "Investors who want an all-weather mix with a large gold stake in one fund",
+    "editorial": [
+      "The Permanent Portfolio follows a fixed recipe set out in its prospectus: 20% gold, 5% silver, 10% Swiss franc assets, 15% real estate and natural resource stocks, 15% aggressive growth stocks and 35% dollar assets. These targets are fundamental, so they can't change without a shareholder vote. When a category drifts more than a quarter away from its target, the fund trades to pull it back.",
+      "Class I shares, the original class, cost 0.79% a year, about $79 per $10,000, with no sales charge. Opening an account directly costs $1,000 (including retirement accounts), or $100 with an automatic investment plan. Class A and C shares cost more and carry sales charges, so buy Class I.",
+      "A quarter of the fund is in precious metals, so it behaves very differently from a stock-and-bond balanced fund like Vanguard Balanced Index Admiral (VBIAX, 0.07%). That is the point: it is built to hold up in inflation and currency stress. Over long stock bull markets it can trail badly."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWELX",
+      "FPACX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/357298/000119312526252972/d111237d497k.htm"
+  },
+  {
+    "ticker": "POLRX",
+    "name": "Polen Growth Fund (Investor)",
+    "family": "Polen",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Focused portfolio of large-cap growth companies (market caps above $10 billion at purchase) that the adviser believes have a sustainable competitive advantage.",
+    "expense_ratio": 1.24,
+    "minimum": 3000,
+    "inception": 2010,
+    "best_for": "Growth investors who want a concentrated quality-growth manager",
+    "editorial": [
+      "Polen Growth owns a focused portfolio of large companies, with market caps above $10 billion when bought, that the adviser believes have a sustainable competitive advantage. A company must pass Polen's growth screen, based on growth indexes or its own growth-versus-value scoring, to qualify.",
+      "Investor shares cost 1.24% a year, about $124 per $10,000, including a 0.25% 12b-1 distribution fee. The minimum is $3,000 for regular accounts and $2,000 for IRAs and automatic investment plans. Institutional shares (POLIX) cost 0.99% but need $100,000.",
+      "That fee is steep for large-cap US growth stocks, which are cheap to index: Fidelity Large Cap Growth Index (FSPGX) charges 0.035% and Vanguard Growth Index Admiral (VIGAX) 0.05%. A focused portfolio also means results will depart sharply from the index, in both directions."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX",
+      "JENSX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1388485/000182912626009601/fundvantage_497k.htm"
+  },
+  {
+    "ticker": "BAGIX",
+    "name": "Baird Aggregate Bond Fund (Institutional)",
+    "family": "Baird",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Investment-grade US dollar bonds (government, mortgage- and asset-backed, corporate), with duration kept close to the Bloomberg U.S. Aggregate Index.",
+    "expense_ratio": 0.3,
+    "minimum": 10000,
+    "inception": 2000,
+    "best_for": "Investors who want a disciplined active core bond fund at a modest fee",
+    "editorial": [
+      "Baird Aggregate Bond is an active core bond fund that stays close to its benchmark's shape. It invests at least 80% in US dollar bonds: government and public-sector debt, mortgage- and asset-backed securities and corporate bonds. It buys only investment-grade bonds and keeps the portfolio's duration roughly equal to the Bloomberg U.S. Aggregate Index.",
+      "Institutional shares cost 0.30% a year, about $30 per $10,000, with no 12b-1 fee. The minimum is $10,000. Investor shares (BAGSX) add a 0.25% 12b-1 fee for 0.55%, so the Institutional class is the one to own if you can reach it; many brokerages sell it too.",
+      "Baird adds value through security selection, not big interest-rate bets, so it is a sensible active alternative to an index fund. Still, Fidelity U.S. Bond Index (FXNAX) costs 0.025% and Vanguard Total Bond Market Index Admiral (VBTLX) 0.04%."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "DODIX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1282693/000089418926014227/bairdaggregatebondfund497k.htm"
+  },
+  {
+    "ticker": "BCOSX",
+    "name": "Baird Core Plus Bond Fund (Investor)",
+    "family": "Baird",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Mostly investment-grade US dollar bonds with up to 20% in high-yield, with duration kept close to the Bloomberg U.S. Universal Index.",
+    "expense_ratio": 0.55,
+    "minimum": 2500,
+    "inception": 2000,
+    "best_for": "Retail investors who want Baird's core-plus approach without the Institutional minimum",
+    "editorial": [
+      "Baird Core Plus Bond invests at least 80% in US dollar bonds: government, mortgage- and asset-backed, and corporate debt. Most of it is investment grade, but up to 20% of net assets can be in high-yield (junk) bonds, the 'plus' in core plus. Baird keeps the duration roughly in line with the Bloomberg U.S. Universal Index rather than betting on rates.",
+      "Investor shares cost 0.55% a year, about $55 per $10,000, which includes a 0.25% 12b-1 fee. The minimum is $2,500, or $1,000 for an IRA. The same fund's Institutional shares (BCOIX) cost 0.30% with a $10,000 minimum, so check whether your broker offers that class first.",
+      "Paying 0.55% for a bond fund is a big drag on modest yields. Fidelity U.S. Bond Index (FXNAX, 0.025%) and Vanguard Total Bond Market Index Admiral (VBTLX, 0.04%) cover the core for far less, without the junk-bond sleeve."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "DODIX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1282693/000089418926014226/bairdcoreplusbondfund497k.htm"
+  },
+  {
+    "ticker": "BSBIX",
+    "name": "Baird Short-Term Bond Fund (Institutional)",
+    "family": "Baird",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Investment-grade short-term US dollar bonds (government, mortgage- and asset-backed, corporate) with limited sensitivity to interest-rate changes.",
+    "expense_ratio": 0.3,
+    "minimum": 10000,
+    "inception": 2004,
+    "best_for": "Savers parking money for a few years who want a bit more yield than cash",
+    "editorial": [
+      "Baird Short-Term Bond holds investment-grade US dollar bonds, mainly short-term ones whose prices move less when interest rates change. Like Baird's other bond funds it mixes government, mortgage- and asset-backed and corporate debt and avoids big interest-rate bets.",
+      "Institutional shares cost 0.30% a year, about $30 per $10,000, with a $10,000 minimum. Investor shares (BSBSX) cost 0.55% because of a 0.25% 12b-1 fee.",
+      "For a short-term bond fund every basis point of cost comes straight out of a small yield. Vanguard Short-Term Bond Index Admiral (VBIRX) costs 0.06% and Vanguard Short-Term Investment-Grade Admiral (VFSUX) 0.09%. BSBIX is reasonable for an active fund, but those are cheaper."
+    ],
+    "alternatives": [
+      "VBIRX",
+      "VFSUX",
+      "FSHBX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1282693/000089418926014224/bairdshort-termbondfund497k.htm"
+  },
+  {
+    "ticker": "DBLTX",
+    "name": "DoubleLine Total Return Bond Fund (Class I)",
+    "family": "DoubleLine",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "More than half in residential and commercial mortgage-backed securities and US Treasuries rated AA-/Aa3 or higher; the rest in other bonds, with the fund primarily invested in mortgage-backed securities since inception.",
+    "expense_ratio": 0.5,
+    "minimum": 100000,
+    "inception": 2010,
+    "best_for": "Investors who want a mortgage-heavy active bond fund and can meet the Class I minimum",
+    "editorial": [
+      "DoubleLine Total Return Bond is built around mortgages. Under normal conditions more than half of its net assets are in residential and commercial mortgage-backed securities and US Treasuries rated AA-/Aa3 or better, and the prospectus notes that it has invested primarily in mortgage-backed securities since it started. That includes privately issued mortgage bonds, not just government-backed ones.",
+      "Class I costs 0.50% a year, about $50 per $10,000, including 0.01% of acquired-fund fees. The minimum is $100,000 for regular accounts and $5,000 for IRAs and HSAs. Class N (DLTNX) has a $2,000 minimum but costs 0.75%.",
+      "Because it leans so heavily on mortgages, DBLTX is not a full substitute for a total bond index fund such as Fidelity U.S. Bond Index (FXNAX, 0.025%) or Vanguard Total Bond Market Index Admiral (VBTLX, 0.04%). Treat it as a mortgage-specialist complement."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "MWTRX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1480207/000119312526323811/d116533d497k.htm"
+  },
+  {
+    "ticker": "LSBRX",
+    "name": "Loomis Sayles Income Fund (Retail)",
+    "family": "Loomis Sayles",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Flexible bond fund: at least 55% investment grade, up to 35% in junk bonds, drawing on Loomis Sayles' broad fixed-income research. Formerly the Loomis Sayles Bond Fund.",
+    "expense_ratio": 0.89,
+    "minimum": 2500,
+    "inception": 1996,
+    "best_for": "Investors who want a flexible, credit-heavy bond manager and accept a higher fee",
+    "editorial": [
+      "Loomis Sayles Income Fund was called the Loomis Sayles Bond Fund until December 31, 2025. It invests at least 80% in fixed-income securities, with at least 55% investment grade and up to 35% in below-investment-grade (junk) bonds. That gives the managers far more room to hunt for credit opportunities than a core bond fund has.",
+      "Retail shares cost 0.89% a year after a contractual fee waiver (0.96% before it), about $89 per $10,000; that includes a 0.25% 12b-1 fee. The minimum is $2,500, or $1,000 for IRAs and the automatic investment plan. Institutional shares (LSBDX) cost 0.64%.",
+      "With up to a third in junk bonds, this fund carries more credit risk than core bond funds and can fall alongside stocks. For a plain bond core, Vanguard Total Bond Market Index Admiral (VBTLX) costs 0.04%."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "DODIX",
+      "PIMIX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/917469/000119312526291042/d834809d497k.htm"
+  },
+  {
+    "ticker": "TISPX",
+    "name": "Nuveen S&P 500 Index Fund (Class R6)",
+    "family": "Nuveen",
+    "category": "S&P 500 / Large Blend",
+    "type": "index",
+    "strategy": "Tracks the S&P 500 Index, holding most but not necessarily all of its stocks (at least 80% of assets in index securities).",
+    "expense_ratio": 0.05,
+    "minimum": 1000000,
+    "inception": 2002,
+    "best_for": "Workplace-plan and advisory-account investors who have it on their menu",
+    "editorial": [
+      "This is a straightforward S&P 500 index fund from Nuveen, the former TIAA-CREF fund lineup. It keeps at least 80% of assets in the index's stocks and holds most but not necessarily all of the 500, trying to match the index's overall characteristics.",
+      "Class R6 costs 0.05% a year, about $5 per $10,000. The catch is access: R6 shares are for certain eligible investors and fee-based programs. The stated minimum is $1 million, reduced to $1,000 for clients of fee-charging financial intermediaries. Retirement plans often offer it.",
+      "If it is in your plan, it is a fine choice. Individual investors can buy the same index for a similar or lower price: Fidelity 500 Index (FXAIX) costs 0.015%, Schwab S&P 500 Index (SWPPX) 0.02% and Vanguard 500 Index Admiral (VFIAX) 0.04%, all with small or no minimums."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1084380/000093041326002301/c116936_497k.htm"
+  },
+  {
+    "ticker": "TIEIX",
+    "name": "Nuveen Equity Index Fund (Class R6)",
+    "family": "Nuveen",
+    "category": "Total US Market",
+    "type": "index",
+    "strategy": "Tracks the Russell 3000 Index, the largest 3,000 US companies (about 96% of the investable US market), holding most but not all of its stocks.",
+    "expense_ratio": 0.04,
+    "minimum": 1000000,
+    "inception": 1999,
+    "best_for": "Retirement-plan investors who want the whole US stock market for almost nothing",
+    "editorial": [
+      "Nuveen Equity Index tracks the Russell 3000, which covers the largest 3,000 US companies and about 96% of the investable US stock market. It holds most but not all of the index's stocks, with at least 80% of assets in index securities. In practice it is a total US stock market fund.",
+      "Class R6 costs 0.04% a year, about $4 per $10,000. R6 shares are for certain eligible investors and fee-based programs, with a stated $1 million minimum that drops to $1,000 for clients of fee-charging financial intermediaries. They are common in workplace plans.",
+      "If your plan offers it, this is about as cheap as total-market investing gets. Outside a plan, Fidelity Total Market Index (FSKAX, 0.015%), Schwab Total Stock Market Index (SWTSX, 0.03%) and Vanguard Total Stock Market Index Admiral (VTSAX, 0.04%) give the same exposure with easy access."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "SWTSX",
+      "VTSAX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1084380/000093041326002295/c116929_497k.htm"
+  },
+  {
+    "ticker": "TBIIX",
+    "name": "Nuveen Bond Index Fund (Class R6)",
+    "family": "Nuveen",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Tracks the Bloomberg U.S. Aggregate Bond Index using a sampling approach across investment-grade taxable US dollar bonds.",
+    "expense_ratio": 0.07,
+    "minimum": 1000000,
+    "inception": 2009,
+    "best_for": "Retirement-plan investors who need a cheap core bond index fund",
+    "editorial": [
+      "Nuveen Bond Index tracks the Bloomberg U.S. Aggregate Bond Index, the standard benchmark for investment-grade US bonds. Rather than buying every bond, it samples the index to match its duration, sector mix and credit quality. It holds government, mortgage-backed and corporate debt.",
+      "Class R6 costs 0.07% a year, about $7 per $10,000. Access is limited to eligible investors and fee-based programs, with a stated $1 million minimum that drops to $1,000 for clients of fee-charging financial intermediaries. Workplace plans are the usual route.",
+      "It is a solid core bond holding, but individual investors can do slightly better: Fidelity U.S. Bond Index (FXNAX) costs 0.025%, and Schwab U.S. Aggregate Bond Index (SWAGX) and Vanguard Total Bond Market Index Admiral (VBTLX) each cost 0.04%."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "SWAGX",
+      "VBTLX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1084380/000093041326002313/c116879_497k.htm"
+  },
+  {
+    "ticker": "TCIEX",
+    "name": "Nuveen International Equity Index Fund (Class R6)",
+    "family": "Nuveen",
+    "category": "International",
+    "type": "index",
+    "strategy": "Tracks the MSCI EAFE Index of developed-market stocks outside the US and Canada, holding most but not all of its stocks.",
+    "expense_ratio": 0.05,
+    "minimum": 1000000,
+    "inception": 2002,
+    "best_for": "Retirement-plan investors who want cheap developed-market foreign stocks",
+    "editorial": [
+      "Nuveen International Equity Index tracks the MSCI EAFE Index: developed-market stocks in Europe, Australasia and the Far East, excluding the US and Canada. It holds most but not all of the index's stocks, with at least 80% of assets in index securities. It does not own emerging markets or Canada.",
+      "Class R6 costs 0.05% a year, about $5 per $10,000. R6 is for eligible investors and fee-based programs, with a stated $1 million minimum that drops to $1,000 for clients of fee-charging financial intermediaries.",
+      "Inside a plan it is a cheap foreign-stock option. On your own, Fidelity International Index (FSPSX, 0.035%) tracks a similar developed-market index for less. A total international fund such as FTIHX adds emerging markets and Canada for broader coverage."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "VTMGX",
+      "SWISX"
+    ],
+    "added": "2026-12-23",
+    "verified": "2026-12-23",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1084380/000093041326002297/c116931_497k.htm"
   }
 ]
