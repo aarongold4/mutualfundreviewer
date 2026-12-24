@@ -981,5 +981,29 @@
     "added": "2026-12-22",
     "verified": "2026-12-22",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016176/rpe-497k_080126.htm"
+  },
+  {
+    "ticker": "TRREX",
+    "name": "T. Rowe Price Real Estate Fund",
+    "family": "T. Rowe Price",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% of net assets in stocks of real estate companies, mostly equity REITs, chosen by bottom-up fundamental analysis; nondiversified.",
+    "expense_ratio": 0.92,
+    "minimum": 2500,
+    "inception": 1997,
+    "best_for": "Investors who want an actively picked REIT and real estate stock fund and accept a much higher fee than an index",
+    "editorial": [
+      "T. Rowe Price Real Estate Fund puts at least 80% of net assets into the stocks of real estate companies, defined broadly as any company that gets at least half its revenue or profit from real estate or commits at least half its assets to it. In practice it keeps a large share in REITs, mostly equity REITs that own properties. It does not own buildings directly, and up to 20% of assets can go outside real estate. The fund is nondiversified, so it can hold bigger positions in single companies than a diversified fund.",
+      "The Investor Class costs 0.92% a year, about $92 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee on some accounts, subject to exceptions and account minimums. The I Class (TIRRX) costs 0.63% after a fee waiver but needs $500,000.",
+      "This is a narrow, single-sector holding, not a core fund. If you want REIT exposure, index funds already on the site cost far less: Fidelity Real Estate Index (FSRNX) at 0.07% and Vanguard Real Estate Index Admiral (VGSLX) at 0.13%. The extra 0.79 to 0.85 percentage points here pays for stock picking, and that may or may not pay off."
+    ],
+    "alternatives": [
+      "FSRNX",
+      "VGSLX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1046404/000199937126004339/ref_497k-030126.htm"
   }
 ]

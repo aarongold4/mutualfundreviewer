@@ -1391,152 +1391,152 @@
   {
    "ticker": "JAENX",
    "family_hint": "Janus Henderson",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "JABAX",
    "family_hint": "Janus Henderson",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "JAGTX",
    "family_hint": "Janus Henderson",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "PRRIX",
    "family_hint": "PIMCO",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "MWTIX",
    "family_hint": "Metropolitan West",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "HAINX",
    "family_hint": "Harbor",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "RYPNX",
    "family_hint": "Royce",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "NYVTX",
    "family_hint": "Davis",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "LLPFX",
    "family_hint": "Longleaf Partners",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "TBGVX",
    "family_hint": "Tweedy, Browne",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "AMAGX",
    "family_hint": "Amana",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "AMANX",
    "family_hint": "Amana",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "AVEMX",
    "family_hint": "Ave Maria",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "NICSX",
    "family_hint": "Nicholas",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "Skipped 2026-12-24: Pending merger. An Oct 19, 2026 supplement says Nicholas Fund's board approved on Oct 13, 2026 reorganizing it into the newly created Janus Henderson U.S. Research Core Fund, subject to a shareholder vote. Nicholas Company is leaving the mutual fund advisory business. https://www.sec.gov/Archives/edgar/data/71958/000119312526424661/d145903d497k.htm"
   },
   {
    "ticker": "PEOPX",
    "family_hint": "BNY Mellon",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "USSPX",
    "family_hint": "USAA",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "BCSIX",
    "family_hint": "Brown Capital",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "WAAEX",
    "family_hint": "Wasatch",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "FICQX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "FCNVX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "TRREX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "VHCAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "skipped",
+   "note": "Skipped 2026-12-24: Closed to new investors. The issuer's summary prospectus dated January 28, 2026 (https://www.sec.gov/Archives/edgar/data/932471/000119312526024969/f43845d1.htm) says on its cover: 'Vanguard Capital Opportunity Fund Admiral Shares (VHCAX)* *The Fund is closed to new investors as described within this prospectus.' The Purchase and Sale section says: 'The Fund is closed to new accounts for investors not enrolled in certain Vanguard advice programs or Vanguard Flagship Services.' Only advice-program clients and Flagship clients (who are capped at $25,000 per year per account) can open accounts. Ticker and name confirmed: Vanguard Capital Opportunity Fund Admiral Shares."
   },
   {
    "ticker": "VDEQX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "FSCRX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "TGCNX",
    "family_hint": "TCW",
-   "status": "pending",
-   "note": ""
+   "status": "added",
+   "note": "Added 2026-12-24"
   },
   {
    "ticker": "VWIGX",
@@ -1549,6 +1549,174 @@
    "family_hint": "Fidelity",
    "status": "pending",
    "note": ""
+  },
+  {
+   "ticker": "VMRGX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "VEVFX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "VHGEX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "VGPMX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "VFMFX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "VWALX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "VICSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FBCVX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FLVEX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FLGEX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FEQTX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FMEIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FSDIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FLTMX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FTHRX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FGMNX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "PRWAX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "PRDSX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "PRASX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "PREMX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "PRFHX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "TRBUX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "SWLVX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "SWSBX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "DODEX",
+   "family_hint": "Dodge & Cox",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "FMIJX",
+   "family_hint": "FMI",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "HLIEX",
+   "family_hint": "JPMorgan",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
+  },
+  {
+   "ticker": "GLRBX",
+   "family_hint": "James",
+   "status": "pending",
+   "note": "lead added 2026-12-24"
   }
  ]
 }

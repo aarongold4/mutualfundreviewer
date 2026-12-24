@@ -1168,5 +1168,458 @@
     "added": "2026-12-23",
     "verified": "2026-12-23",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1084380/000093041326002297/c116931_497k.htm"
+  },
+  {
+    "ticker": "JAENX",
+    "name": "Janus Henderson Enterprise Fund (Class T)",
+    "family": "Janus Henderson",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: primarily common stocks, normally at least 50% of equity assets in medium-sized companies within the Russell Midcap Growth Index's market-cap range, picked company by company.",
+    "expense_ratio": 0.91,
+    "minimum": 2500,
+    "inception": 1992,
+    "best_for": "Investors who specifically want an active manager for mid-cap growth stocks",
+    "editorial": [
+      "Janus Henderson Enterprise is an actively managed mid-cap growth fund. It invests mainly in common stocks and normally keeps at least 50% of its equity assets in medium-sized companies whose market value falls within the range of the Russell Midcap Growth Index. The managers pick stocks one company at a time. They look at growth potential, return on invested capital, valuation, management quality and competitive position, and they will consider selling a stock once it grows past the top of the mid-cap range. The fund can also own foreign stocks.",
+      "Class T shares cost 0.91% a year with no sales load and no 12b-1 fee, about $91 per $10,000. The stated minimum is $2,500 for a regular account and $500 for certain tax-advantaged and UTMA accounts, though the prospectus says some supermarket and self-directed brokerage accounts may not apply it. You generally buy Class T through a brokerage or other intermediary, not directly from the fund.",
+      "It suits someone who wants a hands-on manager in mid-cap growth and accepts the cost of one. The honest comparison is price. Fidelity Mid Cap Growth Index (FMDGX, 0.05%) tracks the same Russell Midcap Growth Index this fund uses as its additional benchmark, for about $5 per $10,000. Choose the active fund only if you're comfortable paying about $86 more per $10,000 each year for the manager's judgment."
+    ],
+    "alternatives": [
+      "FMDGX",
+      "VMGMX",
+      "RPMGX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526025079/d810239d497k.htm"
+  },
+  {
+    "ticker": "JABAX",
+    "name": "Janus Henderson Balanced Fund (Class T)",
+    "family": "Janus Henderson",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed: normally 35-70% in stocks and the rest in bonds and cash equivalents, with at least 25% in fixed-income senior securities.",
+    "expense_ratio": 0.82,
+    "minimum": 2500,
+    "inception": 1992,
+    "best_for": "Investors who want one fund with a manager adjusting the stock/bond mix within a set range",
+    "editorial": [
+      "Janus Henderson Balanced is an actively managed stock-and-bond fund. It normally keeps 35% to 70% of assets in stocks and the rest in bonds and cash equivalents, with at least 25% in fixed-income senior securities. The bond side can include government, corporate, mortgage-backed and asset-backed debt. High-yield bonds are capped at 35% of the fixed-income portion, and the fund can use derivatives.",
+      "Class T shares cost 0.82% a year with no sales load and no 12b-1 fee, about $82 per $10,000. The stated minimum is $2,500 for a regular account and $500 for certain tax-advantaged and UTMA accounts. You generally buy it through a brokerage or other intermediary.",
+      "It fits someone who wants a single fund where a manager moves the stock/bond split within a range. If you're happy with a fixed mix, Vanguard Balanced Index (VBIAX, 0.07%) holds 60% US stocks and 40% US bonds for about $7 per $10,000. Fidelity Balanced (FBALX, 0.44%) is a cheaper actively managed option."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "FBALX",
+      "ABALX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526025075/d810227d497k.htm"
+  },
+  {
+    "ticker": "JAGTX",
+    "name": "Janus Henderson Global Technology and Innovation Fund (Class T)",
+    "family": "Janus Henderson",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed, nondiversified: at least 80% in companies expected to benefit from technology advances, 25%+ in IT-sector industries, typically 40%+ outside the US.",
+    "expense_ratio": 0.93,
+    "minimum": 2500,
+    "inception": 1998,
+    "best_for": "Investors who want a small, actively managed global tech slice and accept sector concentration",
+    "editorial": [
+      "Janus Henderson Global Technology and Innovation is an actively managed, nondiversified tech fund. At least 80% of net assets go to companies the managers believe will benefit significantly from advances in technology, both those developing new technology and those that rely heavily on it. It has a fundamental policy of keeping 25% or more of total assets in information-technology industries. It typically holds at least 40% of net assets in companies tied to countries outside the US and can own emerging-market stocks. A November 27, 2026 supplement rewords the 80% policy to 'securities of technology companies', effective on or about January 28, 2027. The fund says this won't change how it is managed.",
+      "Class T shares cost 0.93% a year with no sales load and no 12b-1 fee, about $93 per $10,000. The stated minimum is $2,500 for a regular account and $500 for certain tax-advantaged and UTMA accounts. You generally buy it through a brokerage or other intermediary.",
+      "This is a concentrated bet on one sector, and as a nondiversified fund it can hold larger positions in fewer companies. Keep it to a small slice. Fidelity Select Technology (FSPTX, 0.61%) costs about $61 per $10,000 against $93 here. T. Rowe Price Global Technology (PRGTX) charges the same 0.93% for a similar worldwide approach."
+    ],
+    "alternatives": [
+      "FSPTX",
+      "PRGTX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526025073/d819955d497k.htm"
+  },
+  {
+    "ticker": "PRRIX",
+    "name": "PIMCO Real Return Fund (Institutional)",
+    "family": "PIMCO",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in inflation-indexed bonds of US and non-US governments, agencies and corporations, with duration kept within three years of the Bloomberg U.S. TIPS Index.",
+    "expense_ratio": 0.62,
+    "minimum": 1000000,
+    "inception": 1997,
+    "best_for": "Plan or advisory-platform investors who want an active manager for inflation-protected bonds",
+    "editorial": [
+      "PIMCO Real Return is an actively managed inflation-protected bond fund. At least 80% of net assets go to inflation-indexed bonds of US and foreign governments, their agencies and corporations. It can hold these directly or through derivatives such as futures, options and swaps. Duration normally stays within three years, either way, of the Bloomberg U.S. TIPS Index, which PIMCO put at 6.57 years as of May 31, 2026. The fund invests mainly in investment-grade debt but can put up to 10% of total assets in high-yield bonds rated B or higher.",
+      "Institutional Class shares cost 0.62% a year, about $62 per $10,000. That includes 0.17% of interest expense, which the fund pays separately from PIMCO's management fees. The prospectus says the cost is 0.45% without interest expense. The minimum initial investment is $1 million, though it may be modified for financial firms that place orders for their customers.",
+      "An index fund does the core TIPS job for less. Fidelity Inflation-Protected Bond Index (FIPDX, 0.05%) tracks the Bloomberg U.S. TIPS Index for about $5 per $10,000 and has no minimum. Vanguard Short-Term Inflation-Protected Securities Index (VTAPX, 0.06%) is the choice if you want less interest-rate sensitivity. PRRIX makes most sense when it's already on your plan or advisory menu and you want an active manager for TIPS."
+    ],
+    "alternatives": [
+      "FIPDX",
+      "VTAPX",
+      "VAIPX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526321588/d165781d497k.htm"
+  },
+  {
+    "ticker": "MWTIX",
+    "name": "TCW MetWest Total Return Bond Fund (Class I)",
+    "family": "Metropolitan West",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed core-plus bonds: at least 80% investment grade, up to 20% below investment grade, duration normally two to eight years, tilted toward sectors the adviser judges undervalued.",
+    "expense_ratio": 0.43,
+    "minimum": 3000000,
+    "inception": 2000,
+    "best_for": "Retirement-plan and institutional investors who want MetWest's active core-plus bond approach in its cheaper share class",
+    "editorial": [
+      "TCW MetWest Total Return Bond is an actively managed core-plus bond fund. At least 80% of net assets go to investment-grade bonds or unrated equivalents, and up to 20% can go to below-investment-grade debt. Portfolio duration normally runs two to eight years. It can hold up to 25% of assets in dollar-denominated foreign securities, up to 15% in non-dollar securities and up to 10% in emerging markets. The adviser focuses on parts of the bond market it believes are relatively undervalued.",
+      "Class I costs 0.43% a year after a fee waiver, about $43 per $10,000 (0.45% before the waiver). The waiver contract runs through July 31, 2027. The minimum initial investment for a regular account is $3 million. The prospectus says minimums may be reduced or waived in some cases and that intermediaries may combine accounts to meet them.",
+      "It's the same fund as the M shares (MWTRX, 0.68%) already on this site, for $25 less per $10,000 each year. For a plain core bond holding, though, index funds cost far less. Fidelity US Bond Index (FXNAX, 0.025%) costs about $2.50 per $10,000 and Vanguard Total Bond Market Index (VBTLX, 0.04%) about $4."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "DODIX",
+      "MWTRX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1028621/000119312526323210/d111195d497k.htm"
+  },
+  {
+    "ticker": "HAINX",
+    "name": "Harbor International Fund (Institutional Class)",
+    "family": "Harbor",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed developed-market foreign stock fund, subadvised by Marathon-London, that uses a 'capital cycle' approach and typically holds 200 to 300 companies.",
+    "expense_ratio": 0.8,
+    "minimum": 50000,
+    "inception": 1987,
+    "best_for": "Investors with $50,000 who want a broadly diversified, actively managed developed-market foreign stock fund",
+    "editorial": [
+      "Harbor International Fund puts at least 65% of its assets in stocks of foreign companies, mostly in developed markets across Europe and Asia Pacific, with a modest stake in emerging markets. Subadvisor Marathon-London uses a 'capital cycle' approach: it looks for industries where competition and new capital are being driven out, and for companies whose high returns are protected from competitors. Separate managers run the Europe, Japan, Pacific and emerging-markets pieces, and the combined portfolio usually holds 200 to 300 companies.",
+      "The Institutional Class costs 0.80% a year after an expense reimbursement, about $80 per $10,000. Before the reimbursement the total is 0.89%, and the cap runs through February 28, 2027. The minimum for a regular account is $50,000. The Investor Class (HIINX) has a $2,500 minimum but costs 1.14%.",
+      "This is a broad, active foreign fund, not a concentrated bet. The trade-off is price: Fidelity International Index (FSPSX, 0.035%) and Vanguard Developed Markets Index (VTMGX, 0.05%) give you similar developed-market exposure for a small fraction of the fee. Buy HAINX only if you specifically want Marathon's active process and are willing to pay about $76 more per $10,000 a year for it."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "VTMGX",
+      "SWISX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/793769/000119312526072303/d87967d485bpos.htm"
+  },
+  {
+    "ticker": "RYPNX",
+    "name": "Royce Small-Cap Opportunity Fund (Investment Class)",
+    "family": "Royce",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed small-cap fund that buys what Royce sees as opportunistic, undervalued situations such as turnarounds, companies with unrecognized asset values and growth companies with interrupted earnings.",
+    "expense_ratio": 1.24,
+    "minimum": 2000,
+    "inception": 1996,
+    "best_for": "Investors who want an active, opportunistic small-cap value manager and accept a fee above 1%",
+    "editorial": [
+      "Royce Small-Cap Opportunity puts at least 80% of its assets in small-cap stocks. In this fund, that means companies no bigger than the largest company in the Russell 2000 Index. Royce looks for 'opportunistic situations': turnarounds, growth companies whose earnings have stumbled, companies with unrecognized asset values, and undervalued growth companies. It is mostly US companies but can put up to 10% in foreign stocks. The prospectus says the fund can lean heavily on a few sectors, Industrials and Information Technology as of December 31, 2025, and it had 51% portfolio turnover last fiscal year.",
+      "The Investment Class costs 1.24% a year, about $124 per $10,000, with no sales load and no 12b-1 fee. Bought directly from Royce, the minimum is $2,000 for a regular account and $1,000 for an IRA.",
+      "This is a high-conviction, deep-value style of small-cap investing, and the prospectus warns that small-cap stocks are generally more volatile and harder to sell than larger ones. You pay heavily for it. Fidelity Small Cap Index (FSSNX, 0.025%) owns the whole small-cap market for about $2.50 per $10,000, and Fidelity Small Cap Value Index (FISVX, 0.05%) or Vanguard Small-Cap Value Index (VSIAX, 0.07%) give you a cheap small-value tilt. Pick RYPNX only if you specifically want Royce's opportunistic approach."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "FISVX",
+      "VSIAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/709364/000094937726000042/g116515b_rof-isi.htm"
+  },
+  {
+    "ticker": "NYVTX",
+    "name": "Davis New York Venture Fund (Class A)",
+    "family": "Davis",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed fund that buys large companies (market caps of at least $10 billion) that Davis Advisors judges to be durable businesses trading below intrinsic value, historically with sizable financial-services and foreign stakes.",
+    "expense_ratio": 0.9,
+    "minimum": 1000,
+    "inception": 1969,
+    "best_for": "Investors working with an advisor who want Davis's long-term, value-minded large-company stock picking and can get the sales load waived or reduced",
+    "editorial": [
+      "Davis New York Venture Fund invests mainly in common stocks of large companies with market values of at least $10 billion. It can also own mid- and small-cap stocks and holds some foreign companies through depositary receipts. Davis looks for businesses with proven management, durable franchises and lasting competitive advantages, and tries to buy them below its estimate of intrinsic value with a goal of holding five years or longer. The prospectus notes that the fund has historically put a significant share of its assets in financial-services and foreign companies.",
+      "Class A costs 0.90% a year, about $90 per $10,000, and that includes a 0.23% 12b-1 fee. The bigger hit is up front: a sales charge of up to 4.75% of the offering price, about $475 on a $10,000 purchase. Discounts start if you and your family invest, or agree to invest, at least $100,000 in Davis Funds. The minimum initial investment is $1,000. Class Y costs 0.67% with no load, but its minimum is $5,000,000.",
+      "Between the load and the ongoing fee, this is an expensive way to own large US stocks. Fidelity 500 Index (FXAIX, 0.015%) costs about $1.50 per $10,000 a year with no load. Buy NYVTX only if you specifically want Davis's research-driven, financials-heavy style and can get the sales charge waived through your platform or advisor."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/71701/000007170126000107/f05dnyvfsummary_html.htm"
+  },
+  {
+    "ticker": "LLPFX",
+    "name": "Longleaf Partners Fund",
+    "family": "Longleaf",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Concentrated, non-diversified value fund that usually holds 15 to 25 mid- and large-cap US companies bought at roughly 60% or less of Southeastern's appraisal of their worth, with up to 30% abroad.",
+    "expense_ratio": 0.79,
+    "minimum": 10000,
+    "inception": 1987,
+    "best_for": "Patient investors who want a concentrated, deep-value portfolio of 15–25 US companies and can handle big swings",
+    "editorial": [
+      "Longleaf Partners Fund, run by Southeastern Asset Management, is a concentrated value fund. It usually owns just 15 to 25 mid- and large-cap US companies. Southeastern looks for strong, financially sound businesses with capable, shareholder-oriented management, and it aims to pay about 60% or less of its own conservative appraisal of their value. It sells when a stock nears that appraisal. Up to 30% can be in non-US stocks, including emerging markets. The fund is legally non-diversified, and portfolio turnover was 65% last fiscal year.",
+      "It costs 0.79% a year after an expense reimbursement, about $79 per $10,000, with no sales load or 12b-1 fee. Before the reimbursement the total is 0.93%, and Southeastern's cap runs through at least April 30, 2027. The minimum initial investment is $10,000, with no minimum for additional purchases.",
+      "With so few holdings, one bad stock can move the whole fund, so treat it as a satellite rather than your core. For broad large-value exposure, Fidelity Large Cap Value Index (FLCOX, 0.035%) and Vanguard Value Index (VVIAX, 0.05%) cost a fraction as much and hold hundreds of stocks. Dodge & Cox Stock (DODGX, 0.51%) is a cheaper active value option with a much wider portfolio."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "DODGX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/806636/000158064226002839/longleafpartnersfund497k.htm"
+  },
+  {
+    "ticker": "TBGVX",
+    "name": "Tweedy, Browne International Value Fund",
+    "family": "Tweedy, Browne",
+    "category": "International",
+    "type": "active",
+    "strategy": "Benjamin Graham–style value fund that buys undervalued foreign stocks across at least five countries (with limited US holdings) and generally hedges its foreign-currency exposure back into US dollars.",
+    "expense_ratio": 1.45,
+    "minimum": 2500,
+    "inception": 1993,
+    "best_for": "Value investors who want a currency-hedged foreign stock fund and accept a high fee",
+    "editorial": [
+      "Tweedy, Browne International Value follows the value-investing approach of Benjamin Graham. At least 80% of its assets go into companies with value traits such as low price-to-earnings, price-to-book or price-to-cash-flow ratios, low debt, insider buying or company buybacks. It invests mainly in foreign stocks, mostly in developed markets, with some emerging-market and limited US exposure, and it holds companies in at least five countries. Where practical it hedges its foreign-currency exposure back into US dollars, so your return depends mostly on the stocks rather than on exchange rates.",
+      "It costs 1.45% a year, about $145 per $10,000, with no sales load and no 12b-1 fee. That total includes 0.01% of acquired-fund fees. The minimum is $2,500 for a regular account and $500 for an IRA or other retirement account.",
+      "That fee is steep. Fidelity International Index (FSPSX, 0.035%) and Vanguard Developed Markets Index (VTMGX, 0.05%) cover developed foreign markets for about $3.50 to $5 per $10,000 a year, though they don't hedge currency. Pay for TBGVX only if you specifically want Tweedy's patient value approach and the dollar hedge."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "VTMGX",
+      "SWISX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/896975/000121390026082762/ea0297823-02_485bpos.htm"
+  },
+  {
+    "ticker": "AMAGX",
+    "name": "Amana Growth Fund (Investor Shares)",
+    "family": "Amana",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively picks mostly large-cap growth stocks, including some foreign stocks and ADRs, screened to follow Islamic principles and the adviser's sustainability ratings, with no interest-paying investments.",
+    "expense_ratio": 0.86,
+    "minimum": 100,
+    "inception": 1994,
+    "best_for": "Investors who want a Shariah-screened large-growth stock fund with a $100 minimum",
+    "editorial": [
+      "Amana Growth Fund keeps at least 80% of its assets in stocks the adviser, Saturna Capital, sees as having growth characteristics. It mainly follows a large-cap growth style but can own smaller companies and foreign stocks. Every pick has to fit Islamic principles: no interest-based banks, insurers, alcohol, tobacco, pork, pornography, weapons or gambling. The fund owns nothing that pays interest, so its cash earns no interest. The adviser also screens out fossil-fuel exploration, production and refining companies.",
+      "Investor Shares cost 0.86% a year, about $86 per $10,000. That includes a 0.25% 12b-1 distribution fee. You can open an account with $100, and there are no sales loads. Institutional Shares drop the 12b-1 fee and cost 0.61%, but they need $100,000. IRAs held with Saturna Trust Company can buy Institutional Shares with no minimum. Amana also runs a separate Amana Growth ETF (AMGR) at 0.61%.",
+      "If faith-based screening is the reason you're here, this is a straightforward, low-minimum way to get it. If it isn't, the fee is hard to justify. Schwab U.S. Large-Cap Growth Index (SWLGX) and Fidelity Large Cap Growth Index (FSPGX) each charge 0.035%, about $3.50 per $10,000. Neither is screened for Islamic principles."
+    ],
+    "alternatives": [
+      "SWLGX",
+      "FSPGX",
+      "VIGAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/766285/000121390026103989/ea0306029-04_497k.htm"
+  },
+  {
+    "ticker": "AMANX",
+    "name": "Amana Income Fund (Investor Shares)",
+    "family": "Amana",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively picks dividend-paying stocks in a large-cap value style, including some foreign stocks and ADRs, screened to follow Islamic principles and the adviser's sustainability ratings, with no interest-paying investments.",
+    "expense_ratio": 0.99,
+    "minimum": 100,
+    "inception": 1986,
+    "best_for": "Investors who want a Shariah-screened dividend-stock fund with a $100 minimum",
+    "editorial": [
+      "Amana Income Fund keeps at least 80% of its assets in income-producing securities, mainly dividend-paying common stocks. It follows a large-cap value style and buys only companies that pay dividends. Like the rest of the Amana line, it follows Islamic principles. That rules out interest-based banks, insurers, alcohol, tobacco, pork, pornography, weapons and gambling, and the fund owns nothing that pays interest. The adviser, Saturna Capital, also screens out fossil-fuel exploration, production and refining companies.",
+      "Investor Shares cost 0.99% a year, about $99 per $10,000. That includes a 0.25% 12b-1 distribution fee. The minimum is $100, and there are no sales loads. Institutional Shares cost 0.75% with a $100,000 minimum. IRAs held with Saturna Trust Company can buy Institutional Shares with no minimum. Amana also runs a separate Amana Equity Income ETF (AMEI) at 0.76%.",
+      "This is one of the costlier value funds on the site. Buy it for the screening, not as a cheap way to own value stocks. If you don't need Islamic screening, Fidelity Large Cap Value Index (FLCOX, 0.035%) or Vanguard Value Index Admiral (VVIAX, 0.05%) costs a few dollars per $10,000. Vanguard High Dividend Yield Index (VHYAX, 0.08%) is a low-cost dividend-focused option."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VDADX",
+      "VHYAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/766285/000121390026103982/ea0306029-03_497k.htm"
+  },
+  {
+    "ticker": "AVEMX",
+    "name": "Ave Maria Value Fund",
+    "family": "Ave Maria",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively picks stocks of established companies of any size that the adviser believes trade below their true value, screened by a Catholic Advisory Board against companies tied to abortion, pornography or embryonic stem cell research.",
+    "expense_ratio": 0.92,
+    "minimum": 2500,
+    "inception": 2001,
+    "best_for": "Catholic investors who want a values-screened, concentrated value stock fund",
+    "editorial": [
+      "Ave Maria Value Fund buys stocks the adviser, Schwartz Investment Counsel, thinks are priced below their true value. It judges value on price relative to cash flow, earnings, dividends, book value and assets. It can own established companies of any size and some foreign stocks, and its prospectus uses the S&P MidCap 400 as an additional comparison index. All of its stock investments must pass screens set by a Catholic Advisory Board. Those screens exclude companies involved in abortion, those judged anti-family such as distributors of pornography, and those that support embryonic stem cell research.",
+      "It costs 0.92% a year, about $92 per $10,000. That figure includes 0.01% of acquired-fund fees. There's no sales load, and the usual minimum to start is $2,500.",
+      "The caveat is concentration. As of September 30, 2026, the fund held 34 stocks, and its top 10 made up 56.2% of assets. Texas Pacific Land alone was 13.1%. That's a lot of single-stock risk for a core holding. Without the moral screen, Fidelity Mid Cap Index (FSMDX, 0.025%) or Schwab U.S. Mid-Cap Index (SWMCX, 0.04%) gives you hundreds of mid-size companies for a few dollars per $10,000."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "SWMCX",
+      "VIMAX",
+      "VMVAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/891160/000158064226002774/schwartz_485b.htm"
+  },
+  {
+    "ticker": "PEOPX",
+    "name": "BNY Mellon S&P 500 Index Fund",
+    "family": "BNY Mellon",
+    "category": "S&P 500 / Large Blend",
+    "type": "index",
+    "strategy": "Tracks the S&P 500 Index by generally owning all 500 stocks in proportion to their index weights, plus index futures.",
+    "expense_ratio": 0.5,
+    "minimum": 2500,
+    "inception": 1990,
+    "best_for": "Existing BNY account holders who want an S&P 500 fund in the same family",
+    "editorial": [
+      "BNY Mellon S&P 500 Index Fund tries to match the S&P 500, the 500 large US companies most people mean by 'the market.' It generally owns all of the index's stocks in their index weights, uses index futures to stay fully invested, and aims for a correlation of at least 0.95 with the index before fees.",
+      "The problem is the price. After a 0.01% fee waiver, it costs 0.50% a year, or $50 per $10,000. That includes a 0.25% shareholder services fee. The minimum is $2,500.",
+      "Every S&P 500 fund holds the same stocks, so cost is almost the only difference. Fidelity 500 Index (FXAIX) charges 0.015%, about $1.50 per $10,000, with no minimum. Schwab S&P 500 Index (SWPPX, 0.02%) and Vanguard 500 Index Admiral (VFIAX, 0.04%) are close behind. Unless you're tied to a BNY account, one of those keeps about $45 to $48 more per $10,000 in your pocket each year."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/857114/000003014626000085/c497k.htm"
+  },
+  {
+    "ticker": "USSPX",
+    "name": "Victory 500 Index Fund (Member Shares)",
+    "family": "Victory Capital",
+    "category": "S&P 500 / Large Blend",
+    "type": "index",
+    "strategy": "Tracks the Victory US Large Cap 500 Index, a market-cap-weighted index of the 500 largest companies in the VettaFi US Equity 3000 Index, with at least 80% of assets in index stocks.",
+    "expense_ratio": 0.22,
+    "minimum": 3000,
+    "inception": 1996,
+    "best_for": "Existing former-USAA shareholders who want to keep a plain large-cap index fund at Victory",
+    "editorial": [
+      "Victory 500 Index Fund is the old USAA S&P 500 Index Fund under a new name. Victory Capital's parent bought USAA's fund business in 2019, and the fund now tracks the Victory US Large Cap 500 Index instead of the S&P 500. That index is the 500 largest companies in the VettaFi US Equity 3000 Index, weighted by market value. It is close to the S&P 500 but not the same, and the prospectus says the fund leans toward technology stocks, just as the index does. A September 2026 supplement adds that the fund could become non-diversified if a few giant stocks grow large enough in the index.",
+      "Member Shares cost 0.22% a year, about $22 per $10,000. Accounts under $10,000 that are held directly with the fund also pay a $10 yearly account maintenance fee, taken as $2.50 a quarter. On a $3,000 opening balance that fee is another 0.33% a year. The minimum is $3,000. Reward Shares cost 0.15% but need $100,000.",
+      "If you already own it, it's a sound index fund. If you're starting fresh, the price is hard to justify. Fidelity 500 Index (FXAIX, 0.015%), Schwab S&P 500 Index (SWPPX, 0.02%) and Vanguard 500 Index Admiral (VFIAX, 0.04%) track the real S&P 500 for a fraction of the cost. In a taxable account, compare the capital-gains tax you'd owe on selling with the fee you'd save before you move."
+    ],
+    "alternatives": [
+      "FNILX",
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/908695/000119312526376838/f45952d1.htm"
+  },
+  {
+    "ticker": "BCSIX",
+    "name": "Brown Capital Management Small Company Fund (Investor Shares)",
+    "family": "Brown Capital Management",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Holds 40 to 65 growth stocks of companies with $500 million or less in annual revenue when first bought, picking by revenue size rather than market cap and ignoring benchmark weights.",
+    "expense_ratio": 1.44,
+    "minimum": 5000,
+    "inception": 1992,
+    "best_for": "Patient investors who want a concentrated, low-turnover bet on small, fast-growing companies and accept a high fee",
+    "editorial": [
+      "Brown Capital Management Small Company Fund defines small by revenue, not stock-market value. It puts at least 80% of assets in companies with $500 million or less in yearly operating revenue when first bought, and it usually holds just 40 to 65 of them. The managers ignore index weights, so the fund can end up heavy in a few sectors, and the prospectus lists micro-cap risk. They buy to hold: turnover was 13% in the latest fiscal year.",
+      "Investor Shares cost 1.44% a year, about $144 per $10,000, and 0.20% of that is a 12b-1 marketing fee. The minimum is $5,000, or $2,000 for IRAs. There's no sales load or redemption fee.",
+      "This is a high-conviction, high-cost fund for investors who want this exact approach and are comfortable owning a few dozen small companies at once. For plain small-cap exposure, Fidelity Small Cap Index (FSSNX, 0.025%), Schwab Small-Cap Index (SWSSX, 0.04%) or Vanguard Small-Cap Growth Index Admiral (VSGAX, 0.07%) cost a small fraction as much."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSGAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/869351/000199937126016976/bcsix-497k_072926.htm"
+  },
+  {
+    "ticker": "WAAEX",
+    "name": "Wasatch Small Cap Growth Fund (Investor Class)",
+    "family": "Wasatch",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Invests at least 80% in small US growth companies, mixing steady long-term compounders with faster-growing firms, with up to 20% allowed in foreign companies.",
+    "expense_ratio": 1.14,
+    "minimum": 2000,
+    "inception": 1986,
+    "best_for": "Investors who want a hands-on small-cap growth manager and will hold for years",
+    "editorial": [
+      "Wasatch Small Cap Growth puts at least 80% of assets in small companies. For this fund that means a market value under $3 billion, or under the largest stock in the Russell 2000, whichever is bigger, at the time of purchase. Up to 20% can go into foreign companies. The managers mix steady long-term growers with faster-growing businesses and can put more than 5% of assets each into a few sectors. The prospectus names information technology, industrials, health care, consumer discretionary, financials and consumer staples. Turnover was 39% in the latest fiscal year.",
+      "Investor Class costs 1.14% a year, about $114 per $10,000. The minimum is $2,000, or $1,000 with an automatic investment plan, and $2,000 for an IRA. There's no load, but selling shares within 60 days of buying costs a 2% redemption fee. The Institutional Class (WIAEX) costs 1.05% but needs $100,000.",
+      "Wasatch's own fund page lists the fund as open to all investors. It's a reasonable pick if you want active small-growth management and accept the fee. If you just want small-company growth stocks, Vanguard Small-Cap Growth Index Admiral (VSGAX, 0.07%) costs about $7 per $10,000. Fidelity Small Cap Index (FSSNX, 0.025%) and Schwab Small-Cap Index (SWSSX, 0.04%) cover the whole small-cap market for even less."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSGAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/806633/000119312526031284/d61102d497k.htm"
+  },
+  {
+    "ticker": "TGCNX",
+    "name": "TCW Concentrated Large Cap Growth Fund (Class N)",
+    "family": "TCW",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed, concentrated portfolio: at least 80% of net assets in large-cap stocks (Russell 1000 Growth size range) of companies with durable business models; non-diversified since December 2026.",
+    "expense_ratio": 0.9,
+    "minimum": 2000,
+    "inception": 1999,
+    "best_for": "Investors who want a focused, high-conviction large-growth stock fund and accept a fee well above an index",
+    "editorial": [
+      "TCW Concentrated Large Cap Growth was called TCW Select Equities until February 2025, when it took its current name and strategy. It holds a concentrated portfolio, with at least 80% of net assets in large companies within the Russell 1000 Growth Index's size range, plus some mid-caps. The managers look for companies they believe have strong, lasting business models and advantages over competitors. Shareholders voted on December 9, 2026 to make the fund non-diversified, so it can put a large share of assets into one or a few companies.",
+      "Class N costs 0.90% a year after a fee waiver, about $90 per $10,000. Without the waiver it would be 1.06%, and the waiver is only promised through March 1, 2027. That figure includes a 0.25% 12b-1 distribution fee. The minimum is $2,000 for a regular account and $500 for an IRA. Class I (TGCEX) has the same minimums, no 12b-1 fee and a 0.77% net cost.",
+      "This is a high-conviction bet on a short list of growth stocks, and non-diversification makes single-stock risk real. Broad large-growth index funds on the site cost far less: Schwab U.S. Large-Cap Growth Index (SWLGX) and Fidelity Large Cap Growth Index (FSPGX) at 0.035%, or Vanguard Morningstar Growth Index Admiral (VIGAX) at 0.05%. If you want this fund anyway, check whether you can buy Class I, which costs less for the same minimum."
+    ],
+    "alternatives": [
+      "SWLGX",
+      "FSPGX",
+      "VIGAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/892071/000119312526081626/d96536d497k.htm"
   }
 ]

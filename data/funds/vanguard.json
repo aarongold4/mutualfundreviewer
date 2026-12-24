@@ -2298,5 +2298,31 @@
     "added": "2026-12-10",
     "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/836906/000119312526024987/f43876d1.htm"
+  },
+  {
+    "ticker": "VDEQX",
+    "name": "Vanguard Diversified Equity Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Total US Market",
+    "type": "active",
+    "strategy": "Fund of funds: holds a mix of actively managed Vanguard US stock funds, indirectly putting at least 80% of net assets in equities across large, mid and small companies.",
+    "expense_ratio": 0.35,
+    "minimum": 3000,
+    "inception": 2005,
+    "best_for": "Investors who want a one-fund mix of Vanguard's active US stock funds and accept a higher fee than a total-market index",
+    "editorial": [
+      "Vanguard Diversified Equity Fund doesn't buy stocks itself. It's a fund of funds: it holds Investor Shares of several actively managed Vanguard stock funds. The prospectus names Vanguard Growth and Income, Windsor, Windsor II, Explorer, U.S. Growth and Mid-Cap Growth. Together they hold mostly US large- and mid-cap stocks, with some small-cap through Explorer, and at least 80% of net assets ends up in equities.",
+      "The whole fee comes from the underlying funds: the fund charges no management fee of its own, and acquired fund fees bring the total to 0.35% a year, about $35 per $10,000. The minimum is $3,000. The fee table also lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "What you get is a blend of Vanguard's active managers in one ticker. If you just want the whole US market, a total-market index fund does it for far less: FZROX at 0.00%, FSKAX at 0.015%, SWTSX at 0.03% or VTSAX at 0.04%. Picking this fund is a bet that the underlying managers, taken together, beat the market by more than the extra cost."
+    ],
+    "alternatives": [
+      "FZROX",
+      "FSKAX",
+      "SWTSX",
+      "VTSAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313850/000119312526077522/f44055d1.htm"
   }
 ]

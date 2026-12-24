@@ -2238,5 +2238,80 @@
     "added": "2026-12-16",
     "verified": "2026-12-16",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35402/000003540226001362/filing10984.htm"
+  },
+  {
+    "ticker": "FICQX",
+    "name": "Fidelity International Capital Appreciation Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Picks stocks outside the US, including emerging markets, using fundamental research and spreading money across countries and regions.",
+    "expense_ratio": 0.83,
+    "minimum": 0,
+    "inception": 2025,
+    "best_for": "Fidelity customers who want an actively managed foreign-stock fund with no minimum or sales load",
+    "editorial": [
+      "Fidelity International Capital Appreciation is the no-load retail share class of Fidelity Advisor International Capital Appreciation Fund. The fund's other share classes are sold through financial advisors, some of them with sales loads. The fund buys mostly common stocks outside the US, emerging markets included, and spreads them across countries and regions using company-by-company research. The prospectus says a meaningful share of assets sits in Asia and in Europe. Turnover was 96% in the latest fiscal year, which is high.",
+      "This class costs 0.83% a year, about $83 per $10,000, with no minimum and no sales charge. The management fee moves up or down by as much as 0.20% depending on how the fund does against the MSCI ACWI ex USA Index, so the cost can change from year to year. The class started on July 17, 2025, so it has no record of its own yet. The prospectus shows the older Class I history instead.",
+      "If you want active foreign-stock management inside a Fidelity account, this is the simplest way in. For broad foreign exposure that includes emerging markets, Fidelity ZERO International Index (FZILX, 0%), Fidelity Total International Index (FTIHX, 0.06%) and Vanguard Total International Stock Index Admiral (VTIAX, 0.09%) cost far less."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FTIHX",
+      "VTIAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/729218/000072921825000117/filing10381.htm"
+  },
+  {
+    "ticker": "FCNVX",
+    "name": "Fidelity Conservative Income Bond Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Holds money market securities and high-quality investment-grade bonds with an average maturity of one year or less, managed to interest-rate risk similar to 3-6 month Treasury bills.",
+    "expense_ratio": 0.25,
+    "minimum": 0,
+    "inception": 2011,
+    "best_for": "Cash you want to earn a bit more than a money market fund on, if a small price swing is fine",
+    "editorial": [
+      "Fidelity Conservative Income Bond is an ultra-short bond fund, not a money market fund. It puts at least 80% of assets in US-dollar money market securities and high-quality investment-grade debt: corporate bonds, Treasurys, bank CDs, commercial paper, repurchase agreements, and mortgage- and asset-backed securities. It aims for interest-rate risk close to the Bloomberg U.S. 3-6 Month Treasury Bill Index, keeps the average maturity at one year or less, and holds nothing longer than four years. More than 25% of assets go to financial-services issuers.",
+      "The fund costs 0.25% a year, about $25 per $10,000, after Fidelity pays back 0.05% of the 0.30% gross cost. That cap runs through December 31, 2027. There's no minimum, no load and no 12b-1 fee. The share price moves, so you can lose money, and it isn't FDIC-insured.",
+      "It's a tidy parking spot for cash already at Fidelity. Still, Vanguard Ultra-Short-Term Bond Admiral (VUSFX, 0.09%) does a similar job for less. If you want a steady $1 share price, Vanguard Federal Money Market (VMFXX, 0.11%) also costs less than this fund."
+    ],
+    "alternatives": [
+      "VBIRX",
+      "VUSFX",
+      "VFSUX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000773/filing13335.htm"
+  },
+  {
+    "ticker": "FSCRX",
+    "name": "Fidelity Small Cap Discovery Fund",
+    "family": "Fidelity",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% of assets in small-cap stocks (Russell 2000 / S&P SmallCap 600 size range), US and foreign, growth or value, chosen by fundamental analysis.",
+    "expense_ratio": 0.66,
+    "minimum": 0,
+    "inception": 2000,
+    "best_for": "Fidelity investors who want an actively managed small-cap fund with no minimum",
+    "editorial": [
+      "Fidelity Small Cap Discovery normally puts at least 80% of assets into small companies, meaning companies in the size range of the Russell 2000 or S&P SmallCap 600. The manager can buy US and foreign stocks and either growth or value names, picked by fundamental analysis of each company's finances and industry position. It is not tied to a style box, so its mix can shift.",
+      "Total annual operating expenses are 0.66%, about $66 per $10,000, and there is no purchase minimum. The fee is not fixed: the management fee moves up or down by as much as 0.20% depending on how the fund does against the Russell 2000. Turnover was 64% in the latest fiscal year, and that trading cost is not counted in the expense ratio.",
+      "As active small-cap funds go, it is cheaper than Fidelity's own Small Cap Stock (FSLCX, 0.86%). But a small-cap index fund costs a fraction of that: Fidelity Small Cap Index (FSSNX) at 0.025%, Schwab Small-Cap Index (SWSSX) at 0.04%, or Vanguard Morningstar Small-Cap Index Admiral (VSMAX) at 0.05%."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSMAX"
+    ],
+    "added": "2026-12-24",
+    "verified": "2026-12-24",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000151/filing12076.htm"
   }
 ]
