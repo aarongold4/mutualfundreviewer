@@ -2324,5 +2324,180 @@
     "added": "2026-12-24",
     "verified": "2026-12-24",
     "source_url": "https://www.sec.gov/Archives/edgar/data/313850/000119312526077522/f44055d1.htm"
+  },
+  {
+    "ticker": "VWIGX",
+    "name": "Vanguard International Growth Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed by multiple advisors, investing mainly in growth stocks of companies outside the US (at least 80% of net assets in growth stocks), across developed and emerging markets and all company sizes.",
+    "expense_ratio": 0.36,
+    "minimum": 3000,
+    "inception": 1981,
+    "best_for": "Investors who want an actively managed international growth fund with a $3,000 entry point and accept a higher fee than an international index fund",
+    "editorial": [
+      "Vanguard International Growth Fund invests mainly in stocks of companies outside the United States, and at least 80% of net assets goes into growth stocks. The prospectus says it diversifies across developed and emerging markets, and its advisors pick large-, mid- and small-cap companies they consider to have above-average earnings growth potential. It has multiple advisors, each running its own portfolio of common stocks. In December 2026 the fund switched its performance benchmark to the MSCI ACWI ex USA Growth Index.",
+      "The Investor Shares charge 0.36% a year, about $36 per $10,000, with no sales load, no 12b-1 fee and no redemption fee. The minimum to open an account is $3,000. The fee table also lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "This is the same fund as VWILX, the Admiral Shares already on this site, which cost 0.24% but need a $50,000 minimum. If you can reach that minimum, the Admiral Shares are the cheaper way to own the same portfolio. If you just want broad international exposure, index funds do it for much less: FZILX at 0.00%, FSPSX at 0.035% or VTIAX at 0.09%. Picking this fund is a bet that its active growth managers earn back the extra cost."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FSPSX",
+      "VTIAX",
+      "VWILX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000119312526502533/f46988d1.htm"
+  },
+  {
+    "ticker": "VEVFX",
+    "name": "Vanguard Explorer Value Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed by multiple advisors, investing mainly in small and mid-size US companies considered undervalued, with at least 80% of net assets in value stocks.",
+    "expense_ratio": 0.49,
+    "minimum": 3000,
+    "inception": 2010,
+    "best_for": "Investors who want actively managed small- and mid-cap value exposure and accept paying several times what a small-cap value index fund costs",
+    "editorial": [
+      "Vanguard Explorer Value Fund invests mainly in stocks of small and mid-size US companies that an advisor considers undervalued: out of favor with investors and trading at prices below average relative to measures like cash flow and book value. At least 80% of net assets goes into value stocks. The fund has multiple advisors, each of which picks and runs its own portfolio of common stocks.",
+      "The fee is 0.49% a year, about $49 per $10,000, with no sales load, no 12b-1 fee and no redemption fee. The minimum is $3,000. The fee table also lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "If you want small-cap value at index prices, this site already covers FISVX at 0.05% and VSIAX at 0.07%. Even VSTCX, an actively managed Vanguard small-cap fund on this site, costs 0.21%. Explorer Value costs several times more than the index options, so owning it is a bet that its managers make up the difference after fees."
+    ],
+    "alternatives": [
+      "FISVX",
+      "VSIAX",
+      "VSTCX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1021882/000119312526502484/f46864d1.htm"
+  },
+  {
+    "ticker": "VHGEX",
+    "name": "Vanguard Global Equity Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Actively managed by multiple advisors, investing at least 80% of net assets in US and foreign equity securities across industries, value and growth styles, developed and emerging markets and all company sizes.",
+    "expense_ratio": 0.38,
+    "minimum": 3000,
+    "inception": 1995,
+    "best_for": "Investors who want one actively managed global stock fund covering the US and abroad and accept a higher fee than a world index fund",
+    "editorial": [
+      "Vanguard Global Equity Fund buys stocks in the US and abroad. Under normal circumstances at least 80% of net assets is in equity securities, and the prospectus says holdings are expected to mix value and growth stocks, developed and emerging markets, and companies of every size across a wide range of industries. The fund has multiple advisors, each of which picks and runs its own portfolio of common stocks.",
+      "The fee is 0.38% a year, about $38 per $10,000, with no sales load, no 12b-1 fee and no redemption fee. The minimum is $3,000. The fee table also lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "If you want one fund that owns the whole world's stock market, VTWAX does it as an index fund for 0.09%, the same $3,000 minimum and less than a quarter of the fee. Global Equity makes sense only if you specifically want active managers choosing your global stocks and believe they will beat the market by more than the extra cost."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "VMNVX",
+      "DODWX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/932471/000119312526024971/f43847d1.htm"
+  },
+  {
+    "ticker": "VGPMX",
+    "name": "Vanguard Global Capital Cycles Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed, nondiversified global stock fund that buys companies and industries where capital spending is declining, with a fundamental policy of concentrating 25% or more of net assets in the precious metals and mining industry.",
+    "expense_ratio": 0.42,
+    "minimum": 3000,
+    "inception": 1984,
+    "best_for": "Investors who want a deliberate, concentrated tilt toward precious metals and mining inside a global stock fund, as a small satellite holding",
+    "editorial": [
+      "Vanguard Global Capital Cycles Fund buys US and foreign stocks in companies and industries where capital spending is declining, and tries to avoid companies, assets and business models that can be easily replicated. The key fact is in its fundamental policy: the fund concentrates its investments, holding 25% or more of net assets, in issuers whose principal business is precious metals and mining. It is also nondiversified, so it can put more of its money into fewer companies than a diversified fund.",
+      "The fee is 0.42% a year, about $42 per $10,000, with no sales load, no 12b-1 fee and no redemption fee. The minimum is $3,000. The fee table also lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "For an active fund the fee is modest, but the concentration is the real story: a large share of the fund rides on one industry, and the prospectus warns it is more susceptible to events affecting precious metals and mining. That makes it a satellite position, not a core holding. On this site the closest comparison is FSAGX, Fidelity Select Gold Portfolio, at 0.64%. For broad global stock exposure, VTWAX at 0.09% is the cheaper core."
+    ],
+    "alternatives": [
+      "VGENX",
+      "FSAGX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/734383/000073438326000134/f45297d1.htm"
+  },
+  {
+    "ticker": "VFMFX",
+    "name": "Vanguard U.S. Multifactor Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Total US Market",
+    "type": "active",
+    "strategy": "Actively managed with a quantitative model that selects US large-, mid- and small-cap stocks with strong recent performance, strong fundamentals and low prices relative to fundamentals, with at least 80% of net assets in US companies.",
+    "expense_ratio": 0.18,
+    "minimum": 50000,
+    "inception": 2018,
+    "best_for": "Investors with $50,000 or more who want a low-cost, rules-based factor tilt (momentum, quality, value) across the US market",
+    "editorial": [
+      "Vanguard U.S. Multifactor Fund is actively managed, but by a quantitative model rather than a stock picker's judgment. The model scores every stock in a universe of US large-, mid- and small-cap companies and builds a portfolio tilted toward stocks with relatively strong recent performance, strong fundamentals and low prices relative to fundamentals, with a rules-based screen meant to promote diversification and limit exposure to less liquid, more volatile names. At least 80% of net assets is in US companies.",
+      "The fee is 0.18% a year, about $18 per $10,000, with no sales load, no 12b-1 fee and no redemption fee. That's cheap for an active fund. The catch is the minimum: Admiral Shares require $50,000 to open an account. The fee table also lists a $25 annual account service fee for certain fund account balances below $5,000,000. Portfolio turnover was 87% in the most recent fiscal year, which the prospectus notes can mean higher transaction costs and taxes in a taxable account.",
+      "A plain total-market index fund is still cheaper and has no such minimum: FSKAX at 0.015% and SWTSX at 0.03%, or VTSAX at 0.04% with a $3,000 minimum. This fund is for investors who specifically want a factor tilt and accept that it can trail the broad market for long stretches."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "SWTSX",
+      "VTSAX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/105563/000010556326000108/f44490d1.htm"
+  },
+  {
+    "ticker": "VWALX",
+    "name": "Vanguard High-Yield Tax-Exempt Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed national muni fund: at least 80% of net assets in securities whose income is exempt from federal income tax, mainly investment-grade state and local bonds, with up to 20% allowed below investment grade.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Taxable investors with $50,000 to put in who want federally tax-exempt income and accept a slice of below-investment-grade munis",
+    "editorial": [
+      "Despite the name, Vanguard High-Yield Tax-Exempt Fund is mostly an investment-grade muni fund. The prospectus says it primarily buys state and local municipal bonds rated investment grade (Baa or higher by Moody's, or the advisor's equivalent for unrated bonds) but may put up to 20% of assets in bonds rated below investment grade. As a fundamental policy, at least 80% of net assets goes into securities whose income is exempt from federal income tax. It's actively managed and expects a dollar-weighted average maturity of 10 to 25 years, so it is a longer-maturity fund with more interest-rate sensitivity than a short-term muni fund.",
+      "Admiral Shares cost 0.09% a year, about $9 per $10,000, with no loads, no purchase or redemption fees and no 12b-1 fee. The catch is the entry ticket: the minimum to open an Admiral account is generally $50,000. The Investor Shares (VWAHX) open at $3,000 but cost 0.17%. The fee table also lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "This fits someone in a high tax bracket who holds bonds in a taxable account and wants a bit more income than a plain muni index fund, in exchange for some credit risk from the below-investment-grade sleeve. If you just want broad tax-exempt exposure, VTEAX does it for 0.07%, and Vanguard's actively managed Long-Term (VWLUX) and Intermediate-Term (VWIUX) Tax-Exempt funds charge the same 0.09%. Holding munis in an IRA wastes the tax break."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWLUX",
+      "VWIUX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077580/f44106d1.htm"
+  },
+  {
+    "ticker": "VICSX",
+    "name": "Vanguard Intermediate-Term Corporate Bond Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Index fund that samples the Bloomberg U.S. 5-10 Year Corporate Bond Index: investment-grade, fixed-rate, US-dollar corporate bonds from industrial, utility and financial issuers maturing in 5 to 10 years.",
+    "expense_ratio": 0.06,
+    "minimum": 3000,
+    "inception": 2010,
+    "best_for": "Bond investors who want cheap, index-based exposure to intermediate investment-grade corporate bonds rather than a full core bond fund",
+    "editorial": [
+      "Vanguard Intermediate-Term Corporate Bond Index Fund tracks the Bloomberg U.S. 5-10 Year Corporate Bond Index: US-dollar, investment-grade, fixed-rate taxable bonds issued by US and non-US industrial, utility and financial companies, all maturing in 5 to 10 years. It holds a representative sample rather than every bond and keeps at least 80% of net assets in bonds from the index. The prospectus puts the index's dollar-weighted average maturity at 7.5 years as of August 31, 2026.",
+      "Admiral Shares cost 0.06% a year, about $6 per $10,000, with no loads, no 12b-1 fee and no purchase or redemption fee. The minimum to open an account is generally $3,000. The fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "This is a corporate-only fund, so you take on more credit risk than with a total bond market fund that also holds Treasuries and mortgage bonds. It works as a credit tilt next to a core holding, not as a replacement for one. If you want one bond fund for everything, FXNAX at 0.025% and VBTLX at 0.04% cover the whole investment-grade market for less, and VBILX gives intermediate-term exposure across government and corporate bonds at the same 0.06%."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "VBILX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1021882/000119312526502573/f46887d1.htm"
   }
 ]

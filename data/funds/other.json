@@ -1621,5 +1621,82 @@
     "added": "2026-12-24",
     "verified": "2026-12-24",
     "source_url": "https://www.sec.gov/Archives/edgar/data/892071/000119312526081626/d96536d497k.htm"
+  },
+  {
+    "ticker": "DODEX",
+    "name": "Dodge & Cox Emerging Markets Stock Fund",
+    "family": "Dodge & Cox",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Actively managed value-oriented fund investing at least 80% of net assets in equity securities of emerging market issuers of any size, across at least three countries.",
+    "expense_ratio": 0.7,
+    "minimum": 2500,
+    "inception": 2021,
+    "best_for": "Investors who want Dodge & Cox's value-style stock picking in emerging markets at a mid-range active fee",
+    "editorial": [
+      "Dodge & Cox Emerging Markets Stock Fund puts at least 80% of net assets in stocks of emerging market issuers, spread across at least three countries. That includes companies with significant economic exposure to emerging markets, wherever they're based. Dodge & Cox counts every country outside the MSCI Developed Market Indexes as emerging, frontier markets included. The fund can own companies of any size and looks for ones that, in Dodge & Cox's view, appear temporarily undervalued but have a good outlook for long-term profit growth.",
+      "Net expenses are 0.70% a year, about $70 per $10,000. That's after Dodge & Cox waives part of its fee. Without the waiver, total expenses are 0.82%, and the waiver is contracted through April 30, 2029. There's no sales load, redemption fee or 12b-1 fee. The minimum is $2,500, or $1,000 for an IRA, and it drops to $500 if you open an account directly with the fund and set up an automatic investment plan of at least $100 a month.",
+      "That's a reasonable fee for an active emerging-markets fund. On the site, FEMKX costs 0.86% and PRMSX 1.23%. Index funds are much cheaper: FPADX at 0.075% and VEMAX at 0.13%. Choose this fund only if you specifically want a value manager making country and stock bets in emerging markets. It's also a young fund, launched in May 2021, so it has a short record."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX",
+      "FEMKX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197962/d110108d497k.htm"
+  },
+  {
+    "ticker": "FMIJX",
+    "name": "FMI International Fund (Investor Class)",
+    "family": "FMI",
+    "category": "International",
+    "type": "active",
+    "strategy": "Concentrated, actively managed fund of large-cap (over $5 billion at purchase) foreign value stocks, at least 65% of total assets in non-U.S. companies, that generally hedges a significant portion of its currency exposure.",
+    "expense_ratio": 0.95,
+    "minimum": 2500,
+    "inception": 2010,
+    "best_for": "Investors who want a concentrated, currency-hedged foreign large-cap value fund and accept a fee near 1%",
+    "editorial": [
+      "FMI International Fund holds a limited number of large foreign value stocks: companies worth more than $5 billion when the fund first buys them. At least 65% of total assets goes to non-U.S. companies, often through ADRs, and most of the holdings are companies with global operations, not businesses tied to a single country. Emerging markets aren't a principal strategy. FMI's fact sheet says the fund has generally hedged a significant portion of its currency exposure since inception.",
+      "The Investor Class costs 0.95% a year, about $95 per $10,000, according to the January 31, 2026 prospectus fee table. That figure includes a 0.15% shareholder servicing fee. A November 2026 supplement says FMI lowered its advisory fee schedule effective October 1, 2026, but the fee table hasn't been restated, so 0.95% is the latest prospectus number. There's no sales load or 12b-1 fee, but the transfer agent charges $15 for each wire redemption. The minimum is $2,500. The Institutional Class costs 0.80% but needs $100,000.",
+      "Owning only a limited number of stocks means the fund's country and industry weights can look very different from the popular international benchmarks. That's the point of the fund, and also its risk. If you just want broad foreign stock exposure, the index funds on the site cost a fraction as much: FSPSX at 0.035%, VTMGX at 0.05%, SWISX at 0.06% and VTIAX at 0.09%. This fund fits someone who specifically wants hedged, concentrated value exposure abroad."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "VTMGX",
+      "SWISX",
+      "VTIAX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1023391/000089418926003130/fmiintlsummary.htm"
+  },
+  {
+    "ticker": "HLIEX",
+    "name": "JPMorgan Equity Income Fund (Class I)",
+    "family": "JPMorgan",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed fund with at least 80% of assets in equity securities of corporations that regularly pay dividends, primarily large caps, mainly common stocks and REITs.",
+    "expense_ratio": 0.69,
+    "minimum": 1000000,
+    "inception": 1987,
+    "best_for": "Investors who meet the $1,000,000 Class I minimum and want an active, no-load dividend-stock fund",
+    "editorial": [
+      "JPMorgan Equity Income Fund puts at least 80% of its assets in the stocks of companies that regularly pay dividends. That includes convertible debt and preferred securities, and the fund mainly holds common stocks and REITs. It's mostly large companies, but the fund can go across all market sizes and sometimes holds stocks that don't currently pay a dividend. Yield is a key test in picking stocks, so the fund may buy companies that are out of favor and trading below what the adviser thinks they're worth over the long run.",
+      "Class I costs 0.69% a year, about $69 per $10,000. There's no sales load and no 12b-1 fee, but that 0.69% includes a 0.25% service fee. The catch is the minimum: $1,000,000 to open a Class I account. The Class A shares of the same fund have a $1,000 minimum but a sales charge of up to 5.25% and a higher 0.95% expense ratio.",
+      "If you can get Class I, it's a mainstream active dividend fund at a middling fee. If you just want large-cap value or dividend stocks, the index funds on the site cost far less: FLCOX at 0.035%, VVIAX at 0.05% and VHYAX at 0.08%. Among active funds, FEQIX costs 0.52% with no minimum."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VHYAX",
+      "FEQIX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000119312526434475/d130361d497k.htm"
   }
 ]

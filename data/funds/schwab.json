@@ -666,5 +666,54 @@
     "added": "2026-12-16",
     "verified": "2026-12-24",
     "source_url": "https://www.sec.gov/Archives/edgar/data/869365/000088454626000289/c497k.htm"
+  },
+  {
+    "ticker": "SWLVX",
+    "name": "Schwab U.S. Large-Cap Value Index Fund",
+    "family": "Schwab",
+    "category": "Large Value",
+    "type": "index",
+    "strategy": "Index fund that attempts to replicate the Russell 1000 Value Index, investing at least 90% of net assets in securities included in the index.",
+    "expense_ratio": 0.035,
+    "minimum": 0,
+    "inception": 2017,
+    "best_for": "Cost-conscious investors who want a near-free large-cap value index fund with no minimum",
+    "editorial": [
+      "Schwab U.S. Large-Cap Value Index Fund tracks the Russell 1000 Value Index, the value half of the large-cap US market. The prospectus says it attempts to replicate the index and, under normal circumstances, keeps at least 90% of net assets in the index's securities, weighting each stock the way the index does. It will concentrate in an industry or sector only to the extent the index does.",
+      "Total annual fund operating expenses are 0.035%, about $3.50 a year per $10,000. There is no sales load, no 12b-1 fee and no minimum initial investment. That makes it one of the cheapest ways to own large-cap value stocks.",
+      "The main competitor is Fidelity's FLCOX at the same 0.035%, with Vanguard's VVIAX at 0.05%. At these prices the choice mostly comes down to which brokerage you use. One change to know: a December 2026 supplement says that from about January 15, 2027 the fund may become non-diversified if index weights shift, so it will keep tracking the index even if a few big holdings come to dominate it. The bigger caveat is the strategy itself. A value-only fund leaves out the growth half of the market, so many investors are better served by a total-market fund unless they deliberately want a value tilt."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/904333/000088454626000051/c497k.htm"
+  },
+  {
+    "ticker": "SWSBX",
+    "name": "Schwab Short-Term Bond Index Fund",
+    "family": "Schwab",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Index fund tracking the Bloomberg US Government/Credit 1-5 Year Index (Treasury, government-related and investment-grade corporate bonds maturing in one to five years), with at least 90% of net assets in index securities.",
+    "expense_ratio": 0.06,
+    "minimum": 0,
+    "inception": 2017,
+    "best_for": "Schwab customers who want a cheap, no-minimum short-term government and corporate bond index fund",
+    "editorial": [
+      "Schwab Short-Term Bond Index Fund tracks the Bloomberg US Government/Credit 1-5 Year Index. That index holds U.S. Treasury bonds, government-related bonds and investment-grade U.S. corporate bonds with one to five years left to maturity. It leaves out municipal bonds, inflation-linked bonds and floating-rate bonds. The fund keeps at least 90% of net assets in index securities and uses sampling, so it holds fewer bonds than the index does. As of August 31, 2026 the index's duration was about 2.53 years.",
+      "The fee is 0.06% a year, about $6 per $10,000. The fee table shows no shareholder fees: no load, no redemption fee, no 12b-1 fee. There's no minimum initial investment. You can only buy it through an account at Charles Schwab & Co. or another financial intermediary.",
+      "For a Schwab customer, this is a simple, cheap short-term bond core with no minimum to worry about. It isn't the cheapest option on the site, though. FNSOX costs 0.03%, and VBIRX and VSBSX match it at 0.06% but have a $3,000 minimum. Short-term bonds move less than longer bonds when rates change, but they still move. This is not a cash substitute."
+    ],
+    "alternatives": [
+      "FNSOX",
+      "VBIRX",
+      "VSBSX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/869365/000088454626000525/c497k.htm"
   }
 ]

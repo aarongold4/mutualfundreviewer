@@ -1005,5 +1005,154 @@
     "added": "2026-12-24",
     "verified": "2026-12-24",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1046404/000199937126004339/ref_497k-030126.htm"
+  },
+  {
+    "ticker": "PRWAX",
+    "name": "T. Rowe Price All-Cap Opportunities Fund",
+    "family": "T. Rowe Price",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed US growth fund: at least 65% of total assets in common stocks of US companies in the sectors the adviser sees as fastest growing, of any market capitalization, with room to buy value-style stocks opportunistically.",
+    "expense_ratio": 0.8,
+    "minimum": 2500,
+    "inception": 1985,
+    "best_for": "Investors who want an actively managed, go-anywhere-by-size US growth fund and accept a fee well above a growth index fund",
+    "editorial": [
+      "T. Rowe Price All-Cap Opportunities Fund (named New America Growth Fund until March 2021) puts at least 65% of total assets in common stocks of US companies in the parts of the economy the adviser sees as fastest growing or with the most growth potential. It can buy companies of any size, generally takes a growth approach, and may opportunistically own stocks with value characteristics. Stock picks typically look for earnings growth above the average Russell 3000 company, strong fundamentals and reasonable valuations. At times a large share of the fund can sit in one sector, such as information technology, and it may hold some foreign stocks.",
+      "The Investor Class costs 0.80% a year, about $80 per $10,000, with no sales load and no 12b-1 fee. The minimum is $2,500 ($1,000 for an IRA or a custodial account for a minor). T. Rowe Price also charges an annual $20 account fee, subject to certain exceptions and account minimums.",
+      "This is a bet on active stock picking across the whole growth spectrum. If you simply want growth-stock exposure, an index fund does it for a fraction of the cost: FSPGX at 0.035%, SWLGX at 0.035% or VIGAX at 0.05%. Those stick to large-cap growth, while this fund can range into mid and small companies, but at 0.80% the manager has to earn back roughly $75 a year per $10,000 over those index funds before you come out ahead."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "SWLGX",
+      "VIGAX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/773485/000199937126004308/nag-497k_030126.htm"
+  },
+  {
+    "ticker": "PRDSX",
+    "name": "T. Rowe Price Integrated U.S. Small-Cap Growth Equity Fund",
+    "family": "T. Rowe Price",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed small-cap growth fund: at least 80% of net assets in small-cap US growth companies, picked with an integrated approach that combines fundamental analysis and quantitative models.",
+    "expense_ratio": 0.8,
+    "minimum": 2500,
+    "inception": 1997,
+    "best_for": "Investors who want an actively managed, model-assisted small-cap growth fund and accept paying far more than a small-cap growth index",
+    "editorial": [
+      "T. Rowe Price Integrated U.S. Small-Cap Growth Equity Fund (renamed from QM U.S. Small-Cap Growth Equity Fund in April 2023) normally keeps at least 80% of net assets in stocks of small-cap US growth companies. It defines small-cap by the top of the range of the Russell 2000, MSCI USA Small Cap or MSCI World Small Cap indexes; as of December 31, 2025 the largest company across them, after removing outliers, was $30 billion. Its integrated approach combines fundamental analysis with quantitative models that score stocks on valuation, profitability, stability, earnings quality, management capital allocation and signs of near-term appreciation potential.",
+      "The Investor Class costs 0.80% a year, about $80 per $10,000, with no sales load and no 12b-1 fee. The minimum is $2,500 ($1,000 for an IRA or a custodial account for a minor), and T. Rowe Price charges an annual $20 account fee, subject to certain exceptions and account minimums.",
+      "The honest comparison is a small-cap growth index fund: FECGX at 0.05% or VSGAX at 0.07%, or the broader FSSNX at 0.025%. Against VSGAX the gap is 0.73%, about $73 a year per $10,000, which the quant-plus-analyst process has to beat every year just to break even. This fund suits investors who specifically want an active small-cap growth sleeve; for plain exposure, the index funds are the cheaper route."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "FECGX",
+      "VSGAX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1038469/000199937126004369/dsg-497k_030126.htm"
+  },
+  {
+    "ticker": "PRASX",
+    "name": "T. Rowe Price New Asia Fund",
+    "family": "T. Rowe Price",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Actively managed, nondiversified Asia ex-Japan stock fund: at least 80% of net assets in Asian companies outside Japan, chosen bottom-up with a growth style.",
+    "expense_ratio": 1.01,
+    "minimum": 2500,
+    "inception": 1990,
+    "best_for": "Investors who want a concentrated, actively managed bet on Asia outside Japan and accept a fee near 1%",
+    "editorial": [
+      "T. Rowe Price New Asia Fund normally invests at least 80% of net assets in Asian companies outside Japan. Its primary emphasis is China, Hong Kong, India, Indonesia, Malaysia, the Philippines, Singapore, South Korea, Taiwan and Thailand, with Pakistan, Sri Lanka and Vietnam also possible. Stock picking is bottom-up with a growth style, and country weights mostly fall out of those picks. The fund is nondiversified, so it can hold bigger positions in fewer companies, and it may lean heavily on one sector, such as information technology.",
+      "The Investor Class costs 1.01% a year, about $101 per $10,000, with no sales load and no 12b-1 fee. The minimum is $2,500 ($1,000 for an IRA or a custodial account for a minor), and T. Rowe Price charges an annual $20 account fee, subject to certain exceptions and account minimums.",
+      "That is a lot to pay for a single-region fund. A broad emerging-markets index fund gives you most of the same Asian markets plus the rest of the developing world for far less: FPADX at 0.075% or VEMAX at 0.13%. Those aren't Asia-only, so they're not a perfect swap, but the roughly $88 to $93 a year per $10,000 you save is real. New Asia fits investors who deliberately want a concentrated Asia ex-Japan position and are comfortable with the extra volatility of one region."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028387/nas-497k_122326.htm"
+  },
+  {
+    "ticker": "PREMX",
+    "name": "T. Rowe Price Emerging Markets Bond Fund",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed emerging-markets debt fund: at least 80% of net assets in sovereign and corporate bonds of emerging-market issuers, in dollars or local currencies, with no limit on below-investment-grade holdings.",
+    "expense_ratio": 0.95,
+    "minimum": 2500,
+    "inception": 1994,
+    "best_for": "Investors who want an actively managed, high-yield-heavy emerging-markets bond sleeve and accept a fee near 1%",
+    "editorial": [
+      "T. Rowe Price Emerging Markets Bond Fund normally keeps at least 80% of net assets in debt of emerging-market governments or companies, a mix of sovereign and corporate bonds, and invests in at least three countries. Holdings can be in US dollars or local currencies. There's no overall limit on junk bonds: it can own the lowest-rated debt, including bonds in default. It aims for an intermediate- to long-term average maturity and uses interest rate futures and currency forwards to manage duration and currency exposure.",
+      "The Investor Class costs 0.95% a year, about $95 per $10,000, with no sales load and no 12b-1 fee. The minimum is $2,500 ($1,000 for an IRA or a custodial account for a minor), and T. Rowe Price charges an annual $20 account fee, subject to certain exceptions and account minimums.",
+      "This is a satellite holding, not a core bond fund: credit risk, currency swings and country risk all come with it. If you want emerging-markets debt, VEMBX does the same job for 0.50%, about $45 a year less per $10,000. And if you just want bonds that steady a portfolio, a core index fund like VBTLX at 0.04% is a different, much cheaper tool."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "VEMBX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126004361/emb-497k_030126.htm"
+  },
+  {
+    "ticker": "PRFHX",
+    "name": "T. Rowe Price High Yield Municipal Bond Fund",
+    "family": "T. Rowe Price",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed high-yield muni fund: at least 80% of net assets in municipal bonds whose income is exempt from regular federal income tax, generally seeking higher-yielding and below-investment-grade bonds with a longer-term tilt.",
+    "expense_ratio": 0.64,
+    "minimum": 2500,
+    "inception": 1985,
+    "best_for": "Higher-bracket taxable investors who want extra muni yield from lower-rated bonds and accept credit risk and a mid-range fee",
+    "editorial": [
+      "T. Rowe Price High Yield Municipal Bond Fund was called Tax-Free High Yield Fund until August 1, 2026; the ticker stayed the same. It normally keeps at least 80% of net assets in municipal bonds whose income is exempt from regular federal income tax, generally seeking higher-yielding bonds, including ones rated below investment grade. It can buy private activity bonds and may invest without limit in bonds whose income is subject to the federal alternative minimum tax. There's no overall maturity limit, but it normally favors longer-term bonds.",
+      "The Investor Class costs 0.64% a year, about $64 per $10,000, with no sales load and no 12b-1 fee. The minimum is $2,500 ($1,000 for an IRA or a custodial account for a minor), and T. Rowe Price charges an annual $20 account fee, subject to certain exceptions and account minimums.",
+      "Two caveats. First, the extra yield comes from extra credit risk, so this behaves differently from a high-quality muni fund. Second, the AMT exposure matters if you pay AMT. If you just want broad tax-exempt income, VTEAX at 0.07% or VWLUX at 0.09% cost far less, and T. Rowe Price's own PRTAX runs 0.41%. This fund makes most sense in a taxable account for someone in a high bracket who knowingly wants the lower-rated end of the muni market."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWLUX",
+      "PRTAX",
+      "FHIGX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/758003/000199937126016629/tfh-497k_080126.htm"
+  },
+  {
+    "ticker": "TRBUX",
+    "name": "T. Rowe Price Ultra Short-Term Bond Fund",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed ultra-short bond fund: at least 80% of net assets in bonds, all investment grade at purchase, with a dollar-weighted average effective maturity of 1.5 years or less.",
+    "expense_ratio": 0.31,
+    "minimum": 2500,
+    "inception": 2012,
+    "best_for": "Savers who want a cash-like step up from a money market fund and are fine with a small fee and a T. Rowe Price account",
+    "editorial": [
+      "T. Rowe Price Ultra Short-Term Bond Fund is a parking spot for money you might need soon. It keeps at least 80% of net assets in bonds and buys only investment-grade securities: corporate, government, mortgage- and asset-backed, municipal and money market securities, bank obligations and some foreign issuers. It can buy a single security with an effective maturity of up to five years, but the portfolio's dollar-weighted average effective maturity stays at 1.5 years or less. The prospectus says the fund also uses futures, options, swaps and currency forwards to hedge and manage interest-rate and credit exposure.",
+      "The Investor Class costs 0.31% a year, about $31 per $10,000, after a contractual fee waiver that runs through July 31, 2027. Before that waiver the class costs 0.33%. The minimum is $2,500, or $1,000 for an IRA, a custodial account for a minor or a small business retirement plan. There's no sales load, but the fee table lists a $20 annual account fee, charged subject to certain exceptions and account minimums.",
+      "This is an active fund, so the manager chooses the maturities based on where they think rates are heading. If you just want very short, high-quality bonds for the least money, other options on the site cost less: VUSFX at 0.09% (with a $50,000 minimum), FCNVX at 0.25% and FSHBX at 0.30%. The fund fits investors who already keep their accounts at T. Rowe Price and want something a little longer than a money market fund. Don't treat it as cash. It can lose value when rates rise or when credit markets get rough."
+    ],
+    "alternatives": [
+      "VUSFX",
+      "FCNVX",
+      "FSHBX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/731890/000199937126016110/sbf-497k_080126.htm"
   }
 ]

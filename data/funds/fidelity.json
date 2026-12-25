@@ -2313,5 +2313,179 @@
     "added": "2026-12-24",
     "verified": "2026-12-24",
     "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000151/filing12076.htm"
+  },
+  {
+    "ticker": "FDEGX",
+    "name": "Fidelity Growth Strategies Fund",
+    "family": "Fidelity",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed growth fund: at least 80% of assets in growth companies, mostly common stocks, focused on medium-sized companies but free to invest substantially in larger or smaller ones, US and foreign.",
+    "expense_ratio": 0.69,
+    "minimum": 0,
+    "inception": 1990,
+    "best_for": "Fidelity investors who want an actively managed mid-cap growth fund with no minimum and accept a fee well above a mid-cap index",
+    "editorial": [
+      "Fidelity Growth Strategies Fund is an actively managed growth fund that focuses on medium-sized companies, though the prospectus lets it invest substantially in larger or smaller ones and in foreign issuers. At least 80% of assets goes into growth companies, which Fidelity defines loosely: a stock qualifies if it sits in a third-party growth benchmark or has above-median earnings, sales or free-cash-flow growth, among other tests. Stocks are picked by fundamental analysis.",
+      "Total annual operating expenses are 0.69%, about $69 a year per $10,000, with no loads, no 12b-1 fee and no purchase minimum. The fee isn't fixed: the management fee moves up or down by as much as 0.20% depending on how the fund does against the Russell Midcap Growth Index. Strong results make it more expensive, and weak results make it cheaper.",
+      "This suits someone who wants a manager hunting for mid-cap growth stocks and is willing to pay for it. The cost gap is wide. Mid-cap index funds on the site include FSMDX at 0.025% and VIMAX at 0.05%, and VMGMX holds mid-cap growth stocks specifically for 0.07%. At 0.69% the manager needs to beat the index by roughly six-tenths of a point a year just to match those funds."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "VIMAX",
+      "VMGMX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/707823/000070782326000027/filing10689.htm"
+  },
+  {
+    "ticker": "FBCVX",
+    "name": "Fidelity Blue Chip Value Fund",
+    "family": "Fidelity",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% of assets in blue chip value companies (larger than the smallest company in the S&P 500, Russell 1000 or Dow Jones Industrial Average, and judged undervalued), mainly common stocks, US and foreign.",
+    "expense_ratio": 0.49,
+    "minimum": 0,
+    "inception": 2003,
+    "best_for": "Fidelity investors who want an active large-value stock picker with no minimum and accept a fee many times a value index fund's",
+    "editorial": [
+      "Fidelity Blue Chip Value Fund puts at least 80% of assets in what it calls blue chip value companies. Blue chip here means bigger than the smallest company in the S&P 500, the Russell 1000 or the Dow Jones Industrial Average. Value means the manager thinks the stock is cheap, judged by tests like free cash flow yield, enterprise value to earnings, or price-to-book and projected P/E below the market median. It holds mainly common stocks, can own foreign issuers, and lists mid-cap investing among its principal risks.",
+      "Total annual operating expenses are 0.49%, about $49 a year per $10,000, with no loads, no 12b-1 fee and no purchase minimum. The management fee moves up or down by up to 0.20% depending on results against the Russell 1000 Value Index. The prospectus also reports portfolio turnover of 97% in the last fiscal year. Trading costs from that turnover aren't in the expense ratio, and in a taxable account it can bring capital gains distributions.",
+      "This is a bet on active stock picking in large value. Index funds cover the same ground for far less: FLCOX at 0.035%, VVIAX at 0.05% and VHYAX at 0.08%. If you want a value tilt without paying a manager, those are the cheaper way to get it."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VHYAX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000235/filing13117.htm"
+  },
+  {
+    "ticker": "FEQTX",
+    "name": "Fidelity Equity Dividend Income Fund",
+    "family": "Fidelity",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed income fund: at least 80% of assets in income-producing equity securities that pay current dividends, with room for other stocks and debt including junk bonds, US and foreign.",
+    "expense_ratio": 0.53,
+    "minimum": 0,
+    "inception": 1990,
+    "best_for": "Fidelity investors who want an actively managed dividend-stock fund with no minimum and accept a fee well above a dividend index fund's",
+    "editorial": [
+      "Fidelity Equity Dividend Income Fund aims for a dividend and interest yield above the composite yield of the S&P 500, with capital appreciation as a secondary goal. At least 80% of assets goes into income-producing equity securities that pay current dividends. That category is broader than common stock: it includes preferred stock, convertibles and hybrid securities. The fund may also hold other stocks and debt, including lower-quality junk bonds, and can buy foreign issuers. Holdings are picked by fundamental analysis, and the prospectus lists value investing among its principal risks.",
+      "Total annual operating expenses are 0.53%, about $53 a year per $10,000, with no loads, no 12b-1 fee and no purchase minimum. Unlike some Fidelity stock funds, the fee table shows a flat 0.52% management fee with no performance adjustment.",
+      "This fits someone who wants a manager picking dividend payers. Index funds deliver the same kind of exposure far more cheaply: VHYAX tracks high-dividend stocks for 0.08%, and VVIAX (0.05%) and FLCOX (0.035%) cover large value broadly. Fidelity's own Equity-Income Fund (FEQIX) is on the site at 0.52%, about the same price."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VHYAX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/708191/000070819126000021/filing10695.htm"
+  },
+  {
+    "ticker": "FSDIX",
+    "name": "Fidelity Strategic Dividend & Income Fund",
+    "family": "Fidelity",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Invests at least 80% of assets in dividend-paying and income-producing equity securities, using a neutral mix of about 50% common stocks, 15% REITs and other real estate investments, 15% convertible securities and 20% preferred stocks.",
+    "expense_ratio": 0.62,
+    "minimum": 0,
+    "inception": 2003,
+    "best_for": "Income-focused investors who want one fund spread across dividend stocks, REITs, convertibles and preferreds and accept an active-management fee",
+    "editorial": [
+      "Fidelity Strategic Dividend & Income Fund is an income fund built from four parts. The prospectus says it normally puts at least 80% of assets in equity securities that pay current dividends or produce income, and splits the money among common stocks, REITs and other real estate investments, convertible securities and preferred stocks. Its neutral mix is about 50% common stocks, 15% REITs, 15% convertibles and 20% preferreds. The stock side leans toward value stocks, and the fund can also hold foreign issuers and some lower-quality (junk) debt.",
+      "Total annual operating expenses are 0.62%, about $62 a year per $10,000 invested. The fee table shows no sales load and no 12b-1 fee for these shares, and Fidelity sets no purchase minimum, so you can start with any amount.",
+      "The fee is the trade-off. A broad dividend index fund like VHYAX costs 0.08%, and a simple stock-and-bond index blend like VBIAX costs 0.07%. You pay more here for an active mix of REITs, convertibles and preferreds that those funds don't hold in the same way. That mix also carries real-estate and interest-rate risk, so it is not a bond substitute. Buy it only if you want that particular blend and accept paying several times the cost of an index fund for it."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "FBALX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000025/filing10688.htm"
+  },
+  {
+    "ticker": "FLTMX",
+    "name": "Fidelity Intermediate Municipal Income Fund",
+    "family": "Fidelity",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Invests at least 80% of assets in investment-grade municipal securities whose interest is exempt from federal income tax, keeping a dollar-weighted average maturity of three to 10 years.",
+    "expense_ratio": 0.37,
+    "minimum": 0,
+    "inception": 1977,
+    "best_for": "Taxable-account investors who want an actively managed, investment-grade intermediate muni fund with no minimum",
+    "editorial": [
+      "Fidelity Intermediate Municipal Income Fund buys bonds issued by states, cities and other public entities. The prospectus says it normally puts at least 80% of assets in municipal securities whose interest is exempt from federal income tax, and keeps them investment-grade, rated at least BBB- or the equivalent. It keeps a dollar-weighted average maturity between three and 10 years, and it may put more than 25% of total assets in munis that finance similar types of projects. The income can still be subject to state or local tax, and part of it may be subject to the federal alternative minimum tax.",
+      "The fee table shows total annual operating expenses of 0.39%. Fidelity contractually reimburses expenses above 0.37% through April 30, 2027, so you pay 0.37%, about $37 a year per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum. Since June 2026 the fund has also offered an ETF share class alongside the mutual fund shares, and the mutual fund shares stay open.",
+      "This is a sensible core muni holding for someone in a higher tax bracket with money in a taxable account. Cost is the catch: Vanguard's VTEAX tax-exempt bond index costs 0.07%, and its intermediate-term tax-exempt fund VWIUX costs 0.09%. Picking this fund is a bet that Fidelity's credit research earns back the difference of roughly $28 to $30 a year per $10,000. Munis rarely make sense inside an IRA or 401(k), where the tax break is wasted."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWIUX",
+      "FTABX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/215829/000021582926000017/filing10988.htm"
+  },
+  {
+    "ticker": "FTHRX",
+    "name": "Fidelity Intermediate Bond Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Invests at least 80% of assets in investment-grade debt securities of all types, managed to have interest-rate risk similar to the Bloomberg U.S. Intermediate Government/Credit Bond Index, with a dollar-weighted average maturity of three to 10 years.",
+    "expense_ratio": 0.45,
+    "minimum": 0,
+    "inception": 1975,
+    "best_for": "Investors who want an actively managed intermediate-term investment-grade bond fund at Fidelity with no minimum",
+    "editorial": [
+      "Fidelity Intermediate Bond Fund is a plain-vanilla intermediate bond fund with an active manager. The prospectus says it normally puts at least 80% of assets in investment-grade debt securities of all types: corporate bonds, Treasury and other government securities, mortgage and other asset-backed securities, and more. It is managed to have interest-rate risk similar to the Bloomberg U.S. Intermediate Government/Credit Bond Index, and it keeps a dollar-weighted average maturity between three and 10 years. It can also hold foreign issuers, some lower-quality (junk) debt and collateralized loan obligations, and it uses derivatives that have a leveraging effect.",
+      "Total annual operating expenses are 0.45%, about $45 a year per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum.",
+      "The honest comparison is with an index fund. Fidelity's own FXNAX costs 0.025%, and Vanguard's intermediate-term bond index VBILX costs 0.06%. VFIDX, Vanguard's actively managed intermediate-term investment-grade fund, costs 0.09%. Here you pay roughly $36 to $42 more per $10,000 each year than those options, and in a bond fund that gap eats a meaningful share of the yield. Unless you specifically want Fidelity's active bond team, the cheaper funds do the same job."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBILX",
+      "VFIDX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000777/filing13335.htm"
+  },
+  {
+    "ticker": "FGMNX",
+    "name": "Fidelity GNMA Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Invests at least 80% of assets in Ginnie Maes (government-guaranteed mortgage pools) and related repurchase agreements, managed to have interest-rate risk similar to the Bloomberg GNMA Index.",
+    "expense_ratio": 0.45,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who want a government-guaranteed mortgage-bond fund and accept active trading and a higher fee than a broad bond index",
+    "editorial": [
+      "Fidelity GNMA Fund is a single-sector bond fund. The prospectus says it normally puts at least 80% of assets in Ginnie Maes and repurchase agreements for them. Ginnie Maes are interests in pools of mortgage loans whose principal and interest payments are fully guaranteed by the U.S. Government. The fund can also hold other U.S. Government securities, including agency issues that are not backed by the Treasury. It is managed to have interest-rate risk similar to the Bloomberg GNMA Index and uses derivatives that have a leveraging effect.",
+      "Total annual operating expenses are 0.45%, about $45 a year per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum. The fund trades a lot: the prospectus lists portfolio turnover of 620% for the most recent fiscal year, and those trading costs are not included in the expense ratio.",
+      "The government guarantee removes default risk on the Ginnie Maes, but not interest-rate or prepayment risk. When rates fall, homeowners refinance and the fund gets its money back early. Broad bond index funds already hold government-backed mortgages alongside Treasurys and corporates, for far less: FXNAX at 0.025% and VBTLX at 0.04%. FUAMX, a Treasury index fund at 0.03%, covers the government-backed side without the prepayment twist. This fund makes sense only if you want a dedicated mortgage slice and believe active management of it is worth roughly $40 a year per $10,000 more."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "FUAMX",
+      "VBTLX"
+    ],
+    "added": "2026-12-25",
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/751199/000075119926000093/filing13121.htm"
   }
 ]
