@@ -253,7 +253,7 @@
       "PRMTX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/819930/000199937126004331/stf-497k_030126.htm"
   },
   {
@@ -278,7 +278,7 @@
       "PRSCX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1116626/000199937126004350/gtf-497k_030126.htm"
   },
   {
@@ -303,7 +303,7 @@
       "VASVX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1012678/000199937126004346/mcv_497k-030126.htm"
   },
   {
@@ -329,7 +329,7 @@
       "PRDMX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/887147/000199937126004348/mcg-497k_030126.htm"
   },
   {
@@ -355,7 +355,7 @@
       "RPMGX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1267862/000199937126004319/dmg-497k_030126.htm"
   },
   {
@@ -380,7 +380,7 @@
       "VSTCX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/834798/000199937126004328/scv_497k-030126.htm"
   },
   {
@@ -405,7 +405,7 @@
       "VSMAX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/75170/000199937126004325/scs_497k-022626.htm"
   },
   {
@@ -431,8 +431,8 @@
       "FDIVX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937125021024/isf-497k_122325.htm"
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028379/isf-497k_122326.htm"
   },
   {
     "ticker": "PRIDX",
@@ -441,13 +441,13 @@
     "category": "International",
     "type": "active",
     "strategy": "Actively managed: at least 80% in non-U.S. stocks, focused on small and mid-cap growth companies across at least 10 countries.",
-    "expense_ratio": 1.24,
+    "expense_ratio": 1.22,
     "minimum": 2500,
     "inception": 1988,
     "best_for": "Investors who want active stock picking among smaller foreign companies and accept a high fee",
     "editorial": [
       "PRIDX normally keeps at least 80% of net assets in non-U.S. stocks and typically focuses on small and mid-size companies with a growth style. The prospectus says the portfolio normally holds at least 100 companies in at least 10 countries, spread across developed and emerging markets.",
-      "The Investor Class costs 1.24% a year, about $124 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "The Investor Class costs 1.22% a year, about $122 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
       "Smaller foreign companies are one of the harder areas to research, which is the usual argument for paying a manager. But you can get the exposure for a fraction of the price. Vanguard FTSE All-World ex-US Small-Cap Index (VFSAX) costs 0.16%, and the actively managed Vanguard International Explorer (VINEX) costs 0.46%. Both have $3,000 minimums."
     ],
     "alternatives": [
@@ -456,8 +456,8 @@
       "FIGRX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937125021021/idf-497k_010126.htm"
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028377/idf-497k_122326.htm"
   },
   {
     "ticker": "PRESX",
@@ -466,13 +466,13 @@
     "category": "International",
     "type": "active",
     "strategy": "Actively managed: at least 80% in stocks of European companies, typically with substantial investments in the United Kingdom.",
-    "expense_ratio": 1.05,
+    "expense_ratio": 1.06,
     "minimum": 2500,
     "inception": 1990,
     "best_for": "Investors who want an active bet on Europe alone",
     "editorial": [
       "PRESX invests at least 80% of net assets in European companies, normally across at least five countries, and typically has substantial investments in the United Kingdom. It can buy companies of any size and doesn't lean toward growth or value. The managers look for quality management and strong cash flows.",
-      "The Investor Class costs 1.05% a year, about $105 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "The Investor Class costs 1.06% a year, about $106 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
       "Vanguard European Stock Index (VEUSX) covers the region for 0.08% with a $3,000 minimum. Also ask whether you need a Europe-only fund at all. A broad fund such as Fidelity Total International Index (FTIHX), at 0.06%, already holds European stocks alongside the rest of the world outside the U.S."
     ],
     "alternatives": [
@@ -481,8 +481,8 @@
       "FOSFX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937125021050/esf-497k_010126.htm"
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028396/esf-497k_122326.htm"
   },
   {
     "ticker": "PRMSX",
@@ -491,13 +491,13 @@
     "category": "Emerging Markets",
     "type": "active",
     "strategy": "Actively managed: at least 80% in emerging-market stocks, chosen with a growth style; may invest significantly in China; nondiversified.",
-    "expense_ratio": 1.23,
+    "expense_ratio": 1.18,
     "minimum": 2500,
     "inception": 1995,
     "best_for": "Investors set on active, growth-style emerging-markets investing",
     "editorial": [
       "PRMSX invests at least 80% of net assets in emerging-market companies in Asia, Latin America, Europe, Africa and the Middle East. The style is growth, with analysts picking companies one at a time. The prospectus says the fund may at times invest significantly in Asia and specifically China, and may hold a large share in one sector, such as information technology.",
-      "The Investor Class costs 1.23% a year, about $123 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
+      "The Investor Class costs 1.18% a year, about $118 per $10,000. The minimum is $2,500, or $1,000 for an IRA, and T. Rowe Price charges a $20 annual account fee, with some exceptions.",
       "Risk went up a notch in 2026. Shareholders approved a change from diversified to nondiversified status, effective July 1, so the fund can now put more into fewer companies. For comparison, Fidelity Emerging Markets Index (FPADX) costs 0.075% with no minimum, and Vanguard Emerging Markets Stock Index (VEMAX) costs 0.13% with a $3,000 minimum."
     ],
     "alternatives": [
@@ -506,8 +506,8 @@
       "FEMKX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937125021046/ems-497k_122325.htm"
+    "verified": "2026-12-25",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028394/ems-497k_122326.htm"
   },
   {
     "ticker": "PREIX",
@@ -531,7 +531,7 @@
       "VFIAX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/858581/000199937126004359/exf-497k_030126.htm"
   },
   {
@@ -556,7 +556,7 @@
       "VTSAX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/858581/000199937126004362/tmx-497k_030126.htm"
   },
   {
@@ -582,7 +582,7 @@
       "FBNDX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/80249/000199937126016137/nif-497k_080126.htm"
   },
   {
@@ -607,7 +607,7 @@
       "VBLAX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/853437/000199937126016125/usl-497k_080126.htm"
   },
   {
@@ -632,7 +632,7 @@
       "FAGIX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/754915/000199937126016162/hyf-497k_080126.htm"
   },
   {
@@ -657,7 +657,7 @@
       "FADMX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/808303/000199937126004321/spi-497k_030126.htm"
   },
   {
@@ -682,7 +682,7 @@
       "FSHBX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1520245/000199937126016159/fri-497k_080126.htm"
   },
   {
@@ -707,7 +707,7 @@
       "FHIGX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/202927/000199937126016633/tfi-497k_080126.htm"
   },
   {
@@ -732,7 +732,7 @@
       "VFIAX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/931151/000207422526000028/c497k.htm"
   },
   {
@@ -757,7 +757,7 @@
       "PRFDX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/927845/000199937126004312/val_497k-022626.htm"
   },
   {
@@ -782,7 +782,7 @@
       "FSDPX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/216907/000199937126004344/nef-497k_030126.htm"
   },
   {
@@ -806,7 +806,7 @@
       "FIKFX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016113/rpb-497k_080126.htm"
   },
   {
@@ -830,7 +830,7 @@
       "FQIFX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016115/rph-497k_080126.htm"
   },
   {
@@ -855,7 +855,7 @@
       "FXIFX"
     ],
     "added": "2026-12-17",
-    "verified": "2026-12-17",
+    "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016117/rpc-497k_080126.htm"
   },
   {
