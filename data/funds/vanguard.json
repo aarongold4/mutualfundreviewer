@@ -2499,5 +2499,300 @@
     "added": "2026-12-25",
     "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1021882/000119312526502573/f46887d1.htm"
+  },
+  {
+    "ticker": "VWNDX",
+    "name": "Vanguard Windsor Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Multi-advisor active value fund: mainly large- and mid-cap stocks the advisors consider undervalued (out of favor, low prices relative to earnings and book value); up to 30% in foreign securities.",
+    "expense_ratio": 0.29,
+    "minimum": 3000,
+    "inception": 1958,
+    "best_for": "Investors with $3,000+ who want an actively managed, low-cost large-cap value fund",
+    "editorial": [
+      "Vanguard Windsor Fund buys large- and mid-size companies whose stocks its advisors think are undervalued: out of favor with investors and trading below average on measures like earnings and book value. Those stocks often pay above-average dividends. Several advisors each run their own slice of common stocks, and the fund can put up to 30% of assets in foreign securities. Vanguard's prospectus dates the Investor Shares to October 1958.",
+      "The Investor Shares cost 0.29% a year, about $29 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares of the same fund (VWNEX) cost 0.18% but need $50,000.",
+      "For an active fund that's cheap. But a value index fund does the same basic job for less: FLCOX at 0.035% or VVIAX at 0.05%. Windsor is a bet that its managers' stock picking earns back the extra quarter of a percentage point or so. If you want active value management from Vanguard, its sibling Windsor II (VWNFX, 0.33%) is the other option on this site."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VWNFX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/107606/000010760626000016/f44308d1.htm"
+  },
+  {
+    "ticker": "VWUSX",
+    "name": "Vanguard U.S. Growth Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Multi-advisor active growth fund: mainly large-cap US stocks with above-average earnings growth potential; at least 80% of net assets in US growth securities.",
+    "expense_ratio": 0.34,
+    "minimum": 3000,
+    "inception": 1959,
+    "best_for": "Investors with $3,000+ who want low-cost active large-cap growth management",
+    "editorial": [
+      "Vanguard U.S. Growth Fund invests mainly in large US companies its advisors believe have above-average earnings growth potential at reasonable prices relative to expected earnings. At least 80% of net assets go into US growth securities, defined as stocks in one of several named growth indexes, such as the Russell 3000 Growth or S&P 500 Growth. Multiple advisors each run their own portfolio. The Investor Shares date to January 1959.",
+      "The Investor Shares cost 0.34% a year, about $34 per $10,000, with a $3,000 minimum. Vanguard lowered this from 0.35% effective December 1, 2026 after changing Wellington Management's fee structure, and the December 18, 2026 prospectus shows 0.34%. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "The Admiral Shares (VWUAX) are the same portfolio for 0.24% if you can meet their $50,000 minimum. Growth index funds are much cheaper still: FSPGX and SWLGX at 0.035% and VIGAX at 0.05%. This fund is a bet that its active managers can beat a growth index by more than about 0.30 percentage points a year."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "SWLGX",
+      "VIGAX",
+      "VWUAX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000119312526502566/f46904d1.htm"
+  },
+  {
+    "ticker": "VEIPX",
+    "name": "Vanguard Equity Income Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Multi-advisor active fund: mid-size and large companies paying above-average dividends that the advisors consider undervalued; at least 80% of net assets in equity securities.",
+    "expense_ratio": 0.26,
+    "minimum": 3000,
+    "inception": 1988,
+    "best_for": "Investors with $3,000+ who want an actively managed dividend-stock fund at a low fee",
+    "editorial": [
+      "Vanguard Equity Income Fund buys common stocks of mid-size and large companies that typically pay above-average dividends and that its advisors consider undervalued relative to similar stocks. It also favors companies believed to be committed to paying consistent dividends. At least 80% of net assets go into equity securities, and the fund uses multiple advisors, each running its own portfolio. The Investor Shares date to March 1988.",
+      "The Investor Shares cost 0.26% a year, about $26 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "The Admiral Shares (VEIRX, already on this site) are the same portfolio for 0.17% with a $50,000 minimum. If you just want dividend payers, Vanguard's High Dividend Yield Index (VHYAX) costs 0.08%, and a plain value index like VVIAX costs 0.05%. At 0.26% this is still one of the cheaper active dividend funds around."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "VHYAX",
+      "VEIRX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/826473/000119312526024983/f43851d1.htm"
+  },
+  {
+    "ticker": "VQNPX",
+    "name": "Vanguard Growth and Income Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Multi-advisor active fund: at least 65% (typically over 90%) in S&P 500 stocks, built to resemble the index but aiming for a higher total return.",
+    "expense_ratio": 0.39,
+    "minimum": 3000,
+    "inception": 1986,
+    "best_for": "Investors with $3,000+ who want a multi-manager attempt at beating the S&P 500",
+    "editorial": [
+      "Vanguard Growth and Income Fund holds a broadly diversified portfolio that looks a lot like the S&P 500 but tries to earn a higher total return. At least 65%, and typically more than 90%, of assets are in S&P 500 stocks. Several advisors each manage a separate slice. A June 29, 2026 supplement removed Los Angeles Capital and added T. Rowe Price; D. E. Shaw and Wellington Management remain. The Investor Shares date to December 1986.",
+      "The January 2026 prospectus fee table shows 0.39% a year for the Investor Shares, about $39 per $10,000, with a $3,000 minimum. The June supplement says the advisor change is expected to raise that by one basis point, to 0.40%. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "That fee is the hurdle. An S&P 500 index fund like FXAIX costs 0.015% and VFIAX costs 0.04%, so a fund that stays this close to the index has to beat it by more than about a third of a percentage point a year just to break even. The Admiral Shares (VGIAX, 0.28%) cut the cost if you have $50,000."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "VFIAX",
+      "VGIAX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/799127/000119312526024976/f43853d1.htm"
+  },
+  {
+    "ticker": "VEXRX",
+    "name": "Vanguard Explorer Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Multi-advisor active fund investing mainly in small and mid-size companies the advisors believe have superior growth potential.",
+    "expense_ratio": 0.28,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want low-cost active small- and mid-cap growth management",
+    "editorial": [
+      "Vanguard Explorer Fund invests mainly in small and mid-size companies its advisors think have superior growth potential; these companies often pay little or no dividend. Several advisors each run a separate portfolio. A June 29, 2026 supplement replaced ArrowMark Partners with T. Rowe Price; ClearBridge Investments, Stephens Investments Management Group, Wellington Management and Vanguard (through Vanguard Portfolio Management) remain. The Admiral Shares date to November 2001.",
+      "The Admiral Shares cost 0.28% a year, about $28 per $10,000, with a $50,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Investor Shares (VEXPX) are the same fund for 0.39% with a $3,000 minimum.",
+      "For active small-cap growth that's a low fee. Index funds still undercut it: FECGX at 0.05% and VSGAX at 0.07% track small-cap growth indexes. Small growth stocks swing hard, so this is a satellite holding, not a core one."
+    ],
+    "alternatives": [
+      "FECGX",
+      "VSGAX",
+      "VEXPX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/34066/000119312526077567/f44198d1.htm"
+  },
+  {
+    "ticker": "VWEHX",
+    "name": "Vanguard High-Yield Corporate Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in high-yield (\"junk\") corporate bonds, loans and similar instruments, mostly short- and intermediate-term maturities.",
+    "expense_ratio": 0.22,
+    "minimum": 3000,
+    "inception": 1978,
+    "best_for": "Investors with $3,000+ who want a low-cost junk-bond fund and accept credit risk",
+    "editorial": [
+      "Vanguard High-Yield Corporate Fund invests mainly in higher-risk corporate bonds with medium- and lower-range credit ratings, commonly called junk bonds, with mostly short- and intermediate-term maturities. Under strategy language Vanguard adopted on or about June 22, 2026, at least 80% of net assets go to high-yield investments, which can include bonds rated below BBB-/Baa3 and loans rated Baa3 or below; up to 20% can go to bonds rated below B, lower-quality loans, convertibles or preferred stock. The Investor Shares date to December 1978.",
+      "The Investor Shares cost 0.22% a year, about $22 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VWEAX) cost 0.12% with a $50,000 minimum.",
+      "That's cheap for junk bonds; T. Rowe Price High Yield (PRHYX) costs 0.70%. The caveat is credit risk: high-yield bonds can fall alongside stocks in a downturn, so this isn't a safe-haven holding. A core investment-grade fund like FXNAX costs 0.025%."
+    ],
+    "alternatives": [
+      "VWEAX",
+      "PRHYX",
+      "FXNAX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000221/f45313d1.htm"
+  },
+  {
+    "ticker": "VFSTX",
+    "name": "Vanguard Short-Term Investment-Grade Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in investment-grade bonds (Baa3 or better), keeping a dollar-weighted average maturity of 1 to 4 years.",
+    "expense_ratio": 0.2,
+    "minimum": 3000,
+    "inception": 1982,
+    "best_for": "Investors with $3,000+ who want a short-term, investment-grade bond fund for money they may need in a few years",
+    "editorial": [
+      "Vanguard Short-Term Investment-Grade Fund puts at least 80% of net assets in investment-grade bonds, meaning rated Baa3 or better by Moody's or the equivalent, and keeps a dollar-weighted average maturity of one to four years. It's actively managed and can use derivatives such as options, futures and swaps. The Investor Shares date to October 1982.",
+      "The Investor Shares cost 0.20% a year, about $20 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VFSUX) cost 0.09% with a $50,000 minimum.",
+      "Short maturities mean less price swing when rates move than an intermediate-term fund, which makes this a reasonable home for money you might need in a few years. The cheaper route is Vanguard's Short-Term Bond Index (VBIRX) at 0.06%."
+    ],
+    "alternatives": [
+      "VBIRX",
+      "VFSUX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000215/f45302d1.htm"
+  },
+  {
+    "ticker": "VFICX",
+    "name": "Vanguard Intermediate-Term Investment-Grade Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in investment-grade bonds (Baa3 or better), keeping a dollar-weighted average maturity of 5 to 10 years.",
+    "expense_ratio": 0.2,
+    "minimum": 3000,
+    "inception": 1993,
+    "best_for": "Investors with $3,000+ who want an actively managed intermediate-term investment-grade bond fund",
+    "editorial": [
+      "Vanguard Intermediate-Term Investment-Grade Fund puts at least 80% of net assets in investment-grade bonds, rated Baa3 or better by Moody's or the equivalent, and keeps a dollar-weighted average maturity of five to 10 years. It's actively managed and may use options, futures and swaps. The Investor Shares date to November 1993.",
+      "The Investor Shares cost 0.20% a year, about $20 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VFIDX) are the same fund for 0.09% with a $50,000 minimum.",
+      "Longer maturities than a short-term fund mean more income potential and bigger price swings when rates change. If you just want broad intermediate bond exposure, Vanguard's Intermediate-Term Bond Index (VBILX) costs 0.06%."
+    ],
+    "alternatives": [
+      "VBILX",
+      "VFIDX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000220/f45289d1.htm"
+  },
+  {
+    "ticker": "VWSTX",
+    "name": "Vanguard Ultra-Short-Term Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in federally tax-exempt municipal bonds, mostly high quality, with a dollar-weighted average maturity of 1 to 2 years.",
+    "expense_ratio": 0.17,
+    "minimum": 3000,
+    "inception": 1977,
+    "best_for": "Taxable-account investors with $3,000+ who want very short-term, federally tax-exempt income",
+    "editorial": [
+      "Vanguard Ultra-Short-Term Tax-Exempt Fund (ticker VWSTX) buys state and local municipal bonds. As a fundamental policy it puts at least 80% of net assets in securities whose income is exempt from federal income tax, and it expects to keep a dollar-weighted average maturity of one to two years. At least 75% of assets typically sit in the top three credit rating categories, with up to 20% in medium-quality and 5% in lower-rated bonds. The Investor Shares date to September 1977.",
+      "The Investor Shares cost 0.17% a year, about $17 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000.",
+      "With so little maturity, this behaves more like a tax-free cash alternative than a bond fund, so expect low price swings and modest income. It makes sense only in a taxable account for someone in a higher bracket. For longer-term muni exposure, Vanguard's Tax-Exempt Bond Index (VTEAX) costs 0.07% and Limited-Term Tax-Exempt Admiral (VMLUX) costs 0.09%."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VMLUX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077543/f44086d1.htm"
+  },
+  {
+    "ticker": "VWAHX",
+    "name": "Vanguard High-Yield Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in federally tax-exempt municipal bonds, mainly investment-grade with up to 20% below investment grade; average maturity 10 to 25 years.",
+    "expense_ratio": 0.17,
+    "minimum": 3000,
+    "inception": 1978,
+    "best_for": "Higher-bracket taxable investors with $3,000+ who want more muni income and accept more credit and rate risk",
+    "editorial": [
+      "Vanguard High-Yield Tax-Exempt Fund buys municipal bonds its advisor believes will generate a high and sustainable level of current income. As a fundamental policy at least 80% of net assets go to securities whose income is exempt from federal income tax. It mainly buys investment-grade munis (Baa or higher) but can put up to 20% of assets in bonds rated below investment grade, and it expects a dollar-weighted average maturity of 10 to 25 years. The Investor Shares date to December 1978.",
+      "The Investor Shares cost 0.17% a year, about $17 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VWALX) cost 0.09% with a $50,000 minimum.",
+      "Long maturities and some lower-rated bonds mean this fund moves more than a typical muni fund when rates or credit conditions change. It belongs in a taxable account, not an IRA. For a plainer muni core, VTEAX costs 0.07%."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWALX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077580/f44106d1.htm"
+  },
+  {
+    "ticker": "VNYTX",
+    "name": "Vanguard New York Long-Term Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed, nondiversified: at least 80% in bonds exempt from federal and New York state taxes, mainly investment-grade, with an average maturity of 10 to 25 years.",
+    "expense_ratio": 0.14,
+    "minimum": 3000,
+    "inception": 1986,
+    "best_for": "New York residents with $3,000+ who want long-term, double-tax-exempt muni income in a taxable account",
+    "editorial": [
+      "Vanguard New York Long-Term Tax-Exempt Fund invests mainly in high-quality municipal bonds issued by New York state and local governments and regional public authorities. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from both federal and New York state taxes. It mainly buys investment-grade bonds, expects a dollar-weighted average maturity of 10 to 25 years, and is nondiversified, so it can concentrate more in particular issuers. The Investor Shares date to April 1986.",
+      "The Investor Shares cost 0.14% a year, about $14 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VNYUX) cost 0.09% with a $50,000 minimum.",
+      "The state-tax exemption only helps New York residents; everyone else gives up diversification for nothing. Long maturities also mean real price swings when rates move. A national muni index like VTEAX (0.07%) or Vanguard Long-Term Tax-Exempt Admiral (VWLUX, 0.09%) spreads the risk across many states."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWLUX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/788599/000078859926000035/f44437d1.htm"
+  },
+  {
+    "ticker": "VCAIX",
+    "name": "Vanguard California Intermediate-Term Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds exempt from federal and California state taxes, mainly investment-grade, with an average maturity of 6 to 12 years.",
+    "expense_ratio": 0.14,
+    "minimum": 3000,
+    "inception": 1994,
+    "best_for": "California residents with $3,000+ who want intermediate-term, double-tax-exempt muni income",
+    "editorial": [
+      "Vanguard California Intermediate-Term Tax-Exempt Fund invests mainly in high-quality municipal bonds issued by California state and local governments and regional public authorities. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from both federal and California state taxes. It mainly buys investment-grade bonds and expects a dollar-weighted average maturity of six to 12 years. The Investor Shares date to March 1994.",
+      "The Investor Shares cost 0.14% a year, about $14 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VCADX, already on this site) are the same fund for 0.09% with a $50,000 minimum.",
+      "The California tax break is the whole point, so this fits California residents in higher brackets investing in a taxable account. Everyone else is better served by a national muni fund such as VTEAX at 0.07%, which doesn't tie your bonds to one state's finances."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VCADX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/783401/000078340126000052/f44462d1.htm"
   }
 ]

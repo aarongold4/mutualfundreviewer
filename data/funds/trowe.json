@@ -1154,5 +1154,105 @@
     "added": "2026-12-25",
     "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/731890/000199937126016110/sbf-497k_080126.htm"
+  },
+  {
+    "ticker": "PRSGX",
+    "name": "T. Rowe Price Spectrum Diversified Equity Fund",
+    "family": "T. Rowe Price",
+    "category": "Total US Market",
+    "type": "active",
+    "strategy": "Fund of funds: at least 80% in equities, mainly through a mix of other T. Rowe Price US stock funds spanning growth and value and small, mid and large caps, with allocations set by the adviser.",
+    "expense_ratio": 0.73,
+    "minimum": 2500,
+    "inception": 1990,
+    "best_for": "T. Rowe Price investors who want one fund holding a managed mix of the firm's US stock funds",
+    "editorial": [
+      "T. Rowe Price Spectrum Diversified Equity Fund puts at least 80% of net assets in equities, mainly by owning other T. Rowe Price stock funds. The underlying funds focus on the US market and mix growth and value approaches across small-, mid- and large-cap stocks; the fund can also hold a money market fund and, on a limited basis, individual securities. The adviser decides how much goes to each underlying fund based on its outlook and relative valuations. T. Rowe Price's prospectus dates the Investor Class to June 1990.",
+      "The fee table shows 0.77% including 0.04% of acquired fund fees, less a 0.04% waiver, for 0.73% a year, about $73 per $10,000. The Investor Class minimum is $2,500 ($1,000 for an IRA or a custodial account for a minor). There is no sales load and no 12b-1 fee; T. Rowe Price charges an annual $20 account fee, subject to certain exceptions and account minimums.",
+      "You're paying for a basket of active T. Rowe Price funds. A total US market index fund gives you the same broad spread of US stocks for almost nothing: FSKAX at 0.015% or VTSAX at 0.04%. This fund has to beat the market by about 0.70 percentage points a year to come out ahead of them."
+    ],
+    "alternatives": [
+      "FZROX",
+      "FSKAX",
+      "VTSAX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/808303/000199937126004320/spg_497k-022626.htm"
+  },
+  {
+    "ticker": "RPGEX",
+    "name": "T. Rowe Price Global Growth Stock Fund",
+    "family": "T. Rowe Price",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Actively managed global growth fund: at least 80% in growth stocks across at least five countries including the US, typically at least 25% in foreign issuers, focused on large caps.",
+    "expense_ratio": 0.91,
+    "minimum": 2500,
+    "inception": 2008,
+    "best_for": "Investors who want a single actively managed US-plus-international growth fund",
+    "editorial": [
+      "T. Rowe Price Global Growth Stock Fund puts at least 80% of net assets in stocks of companies with growth characteristics, judged by third-party growth indexes or data providers. It typically invests in at least five countries, including the US, and usually keeps at least 25% of net assets in foreign issuers. It can buy companies of any size but typically focuses on large caps. The Investor Class dates to October 2008.",
+      "The Investor Class costs 0.91% a year, about $91 per $10,000, under the summary prospectus dated January 1, 2027. The minimum is $2,500 ($1,000 for an IRA or a custodial account for a minor). There is no sales load and no 12b-1 fee; T. Rowe Price charges an annual $20 account fee, subject to certain exceptions and account minimums.",
+      "A global index fund covers the same ground for a tenth of the price: VTWAX costs 0.09%. Vanguard Global Equity (VHGEX) is an active global fund at 0.38%. At 0.91%, this fund's growth tilt and stock picking have to earn back a lot every year."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "VHGEX",
+      "CWGIX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028401/gle-497k_122326.htm"
+  },
+  {
+    "ticker": "PRLAX",
+    "name": "T. Rowe Price Latin America Fund",
+    "family": "T. Rowe Price",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Actively managed, nondiversified regional fund: at least 80% in Latin American companies across at least four countries, with substantial investments in Brazil and Mexico.",
+    "expense_ratio": 1.43,
+    "minimum": 2500,
+    "inception": 1993,
+    "best_for": "Investors who deliberately want a concentrated Latin America stock position and accept high cost and volatility",
+    "editorial": [
+      "T. Rowe Price Latin America Fund puts at least 80% of net assets in Latin American companies, mainly their stocks, with at least four countries represented. Its primary emphasis is Argentina, Brazil, Chile, Colombia, Mexico and Peru, and it typically has substantial investments in Brazil and Mexico. It's nondiversified, so it can concentrate in fewer issuers, and stock selection drives country weights. The Investor Class dates to December 1993.",
+      "The Investor Class costs 1.43% a year, about $143 per $10,000, under the summary prospectus dated January 1, 2027 (restated to reflect current fees). The minimum is $2,500 ($1,000 for an IRA or a custodial account for a minor). There is no sales load and no 12b-1 fee; T. Rowe Price charges an annual $20 account fee, subject to certain exceptions and account minimums.",
+      "This is one of the costliest funds on the site, and one of the most concentrated: a single region, mostly two countries. Most investors already get Latin America through a broad emerging-markets index such as FPADX (0.075%) or VEMAX (0.13%). If you hold this fund, keep it to a small slice."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX",
+      "DODEX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028385/lam-497k_122326.htm"
+  },
+  {
+    "ticker": "PAFDX",
+    "name": "T. Rowe Price Equity Income Fund - Advisor Class",
+    "family": "T. Rowe Price",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in dividend-paying stocks, mainly large-cap US companies chosen with a value approach.",
+    "expense_ratio": 1.02,
+    "minimum": 2500,
+    "inception": 2000,
+    "best_for": "Investors whose adviser or retirement plan only offers this share class; most others should use the cheaper Investor Class",
+    "editorial": [
+      "PAFDX is the Advisor Class of T. Rowe Price Equity Income Fund. The fund puts at least 80% of net assets in stocks that have paid a dividend within the past 12 months, generally large-cap companies. Its research team uses a value approach, looking for dividend payers that seem undervalued and temporarily out of favor but have good prospects for price and dividend growth. Most assets are in US stocks, with some foreign. The Advisor Class dates to March 2000.",
+      "The Advisor Class costs 1.02% a year, about $102 per $10,000, including a 0.25% 12b-1 distribution fee. The listed minimum is $2,500 ($1,000 for an IRA), but Advisor Class shares can generally only be bought through a financial intermediary or retirement plan.",
+      "The same portfolio is available as the Investor Class (PRFDX) for 0.69%, so this share class costs you about $33 more per $10,000 a year for nothing extra. Value index funds are far cheaper still: FLCOX at 0.035% and VVIAX at 0.05%. Buy this class only if it's the one your plan or adviser offers."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "PRFDX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/775688/000199937126004338/eif-497k_030126.htm"
   }
 ]

@@ -1715,152 +1715,152 @@
   {
    "ticker": "GLRBX",
    "family_hint": "James",
-   "status": "pending",
-   "note": "lead added 2026-12-24"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/1045487/000158064226007447/james-bgrfdretail_sumpro.htm"
   },
   {
    "ticker": "VWNDX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/107606/000010760626000016/f44308d1.htm"
   },
   {
    "ticker": "VWUSX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/52848/000119312526502566/f46904d1.htm"
   },
   {
    "ticker": "VEIPX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/826473/000119312526024983/f43851d1.htm"
   },
   {
    "ticker": "VQNPX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/799127/000119312526024976/f43853d1.htm"
   },
   {
    "ticker": "VEXRX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/34066/000119312526077567/f44198d1.htm"
   },
   {
    "ticker": "VWEHX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/106444/000010644426000221/f45313d1.htm"
   },
   {
    "ticker": "VFSTX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/106444/000010644426000215/f45302d1.htm"
   },
   {
    "ticker": "VFICX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/106444/000010644426000220/f45289d1.htm"
   },
   {
    "ticker": "VWSTX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/225997/000119312526077543/f44086d1.htm"
   },
   {
    "ticker": "VWAHX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/225997/000119312526077580/f44106d1.htm"
   },
   {
    "ticker": "VNYTX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/788599/000078859926000035/f44437d1.htm"
   },
   {
    "ticker": "VCAIX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/783401/000078340126000052/f44462d1.htm"
   },
   {
    "ticker": "FCPVX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/754510/000075451026000245/filing13117.htm"
   },
   {
    "ticker": "FFRHX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/722574/000072257425000274/filing10380.htm"
   },
   {
    "ticker": "FHIFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/225322/000022532226000119/filing12074.htm"
   },
   {
    "ticker": "FSTGX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/751199/000075119926000137/filing13336.htm"
   },
   {
    "ticker": "FJPNX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/744822/000074482225000256/filing10368.htm"
   },
   {
    "ticker": "FEDDX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/744822/000074482225000245/filing10368.htm"
   },
   {
    "ticker": "FIGFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/744822/000074482225000252/filing10368.htm"
   },
   {
    "ticker": "FBIIX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/35315/000003531526000095/filing10985.htm"
   },
   {
    "ticker": "PRSGX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/808303/000199937126004320/spg_497k-022626.htm"
   },
   {
    "ticker": "RPGEX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/313212/000199937126028401/gle-497k_122326.htm"
   },
   {
    "ticker": "PRLAX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/313212/000199937126028385/lam-497k_122326.htm"
   },
   {
    "ticker": "PAFDX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "2026-12-26: added; verified against https://www.sec.gov/Archives/edgar/data/775688/000199937126004338/eif-497k_030126.htm"
   },
   {
    "ticker": "PRSIX",
@@ -1903,6 +1903,162 @@
    "family_hint": "Buffalo",
    "status": "pending",
    "note": "lead added 2026-12-25"
+  },
+  {
+   "ticker": "VWNEX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VWLTX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VWITX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VMLTX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VNYUX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VCLAX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VPAIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VMATX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VNJUX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VOHIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VSGBX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VFITX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VFIIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VUSTX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VIPSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VGHCX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VGELX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "SPHIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "FSAHX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "FSHCX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "FDEQX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "PRJPX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "PRISX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "BGRFX",
+   "family_hint": "Baron",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "BSCFX",
+   "family_hint": "Baron",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "PRILX",
+   "family_hint": "Parnassus",
+   "status": "pending",
+   "note": "lead added 2026-12-26"
   }
  ]
 }

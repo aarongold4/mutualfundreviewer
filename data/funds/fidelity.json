@@ -2487,5 +2487,203 @@
     "added": "2026-12-25",
     "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/751199/000075119926000093/filing13121.htm"
+  },
+  {
+    "ticker": "FCPVX",
+    "name": "Fidelity Small Cap Value Fund",
+    "family": "Fidelity",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% of assets in small-cap value companies (sized like the Russell 2000 or S&P SmallCap 600), US and foreign, picked by fundamental analysis.",
+    "expense_ratio": 0.75,
+    "minimum": 0,
+    "inception": 2004,
+    "best_for": "Investors who want an actively managed small-cap value fund with no minimum and accept a fee well above an index fund",
+    "editorial": [
+      "Fidelity Small Cap Value Fund normally puts at least 80% of assets in value companies with small market capitalizations, which Fidelity defines as companies sized like those in the Russell 2000 or S&P SmallCap 600. Value is judged on measures such as free cash flow yield, enterprise value to earnings, and price-to-book or projected price-to-earnings ratios versus the market median. It invests mainly in common stocks, US and foreign, chosen through fundamental analysis. Fidelity's fund page gives an inception date of November 3, 2004.",
+      "The fund costs 0.75% a year, about $75 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum. The management fee moves up or down by as much as 0.20% depending on how the fund performs against the Russell 2000 Value Index, so the cost can change from year to year.",
+      "Small-cap value index funds cost a fraction of that: FISVX at 0.05% and VSIAX at 0.07%. This fund has to beat its benchmark by roughly 0.70 percentage points a year just to match them after fees. It suits investors who specifically want a stock picker in this corner of the market."
+    ],
+    "alternatives": [
+      "FISVX",
+      "VSIAX",
+      "PRSVX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000245/filing13117.htm"
+  },
+  {
+    "ticker": "FFRHX",
+    "name": "Fidelity Floating Rate High Income Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% of assets in floating-rate loans and securities, mainly below investment grade, whose interest rates reset periodically.",
+    "expense_ratio": 0.73,
+    "minimum": 0,
+    "inception": 2000,
+    "best_for": "Investors who want income that adjusts with short-term rates and accept junk-level credit risk",
+    "editorial": [
+      "Fidelity Floating Rate High Income Fund normally puts at least 80% of assets in floating-rate loans and floating-rate securities, mostly below investment grade (rated below BBB- or the equivalent). Their interest rates reset periodically, so income tends to rise and fall with short-term rates rather than locking in a fixed coupon. The fund can also hold investment-grade debt, money market securities and foreign issuers. Fidelity's fund page gives an inception date of August 16, 2000.",
+      "The fee table shows total annual operating expenses of 0.73%, about $73 per $10,000. That includes 0.08% of acquired fund fees from underlying Fidelity funds, and the prospectus notes that excluding those funds' interest expense the total would be 0.66%. There is no sales load, no 12b-1 fee and no purchase minimum.",
+      "Floating rates protect against rising interest rates, not against defaults. These are loans to lower-rated companies, which can be hard to sell in a panic and can lose value when credit markets seize up. T. Rowe Price Floating Rate (PRFRX) costs 0.77%; Vanguard's junk-bond fund VWEAX costs 0.12% but holds fixed-rate bonds."
+    ],
+    "alternatives": [
+      "VWEAX",
+      "PRFRX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/722574/000072257425000274/filing10380.htm"
+  },
+  {
+    "ticker": "FHIFX",
+    "name": "Fidelity Focused High Income Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% of assets in below-investment-grade debt, normally primarily BB/Ba-rated; also preferred stocks and convertibles, US and foreign.",
+    "expense_ratio": 0.75,
+    "minimum": 0,
+    "inception": 2004,
+    "best_for": "Investors who want an actively managed Fidelity junk-bond fund with no minimum",
+    "editorial": [
+      "Fidelity Focused High Income Fund invests mainly in income-producing debt, preferred stocks and convertible securities, and normally puts at least 80% of assets in below-investment-grade debt (rated below BBB- or the equivalent). It normally invests primarily in bonds rated BB/Ba, the top tier of junk, though it can go higher or lower in quality, and it can hold US and foreign issuers. Fidelity's fund page gives an inception date of September 8, 2004.",
+      "The fee table shows 0.76% before a 0.01% reimbursement, so you pay 0.75%, about $75 per $10,000. Fidelity has contractually capped expenses at 0.75% through August 31, 2027. There is no sales load, no 12b-1 fee and no purchase minimum.",
+      "That's a typical active junk-bond fee, but it's six times what Vanguard charges: VWEAX costs 0.12% (with a $50,000 minimum) and VWEHX 0.22%. High-yield bonds carry real default risk and tend to fall with stocks in a downturn, so this is a satellite holding at most."
+    ],
+    "alternatives": [
+      "VWEAX",
+      "PRHYX",
+      "FAGIX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000119/filing12074.htm"
+  },
+  {
+    "ticker": "FSTGX",
+    "name": "Fidelity Intermediate Government Income Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% of assets in US government securities and related repurchase agreements, managed to have interest rate risk similar to the Bloomberg U.S. Intermediate Government Bond Index.",
+    "expense_ratio": 0.45,
+    "minimum": 0,
+    "inception": 1988,
+    "best_for": "Investors who want an actively managed intermediate government bond fund with no minimum",
+    "editorial": [
+      "Fidelity Intermediate Government Income Fund normally puts at least 80% of assets in US government securities and repurchase agreements for them. That includes Treasuries and bonds from agencies such as Fannie Mae, Freddie Mac and the Federal Home Loan Banks, which Congress chartered but which the Treasury doesn't guarantee. The fund is managed to have overall interest rate risk similar to the Bloomberg U.S. Intermediate Government Bond Index. Fidelity's fund page gives an inception date of May 2, 1988.",
+      "It costs 0.45% a year, about $45 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum.",
+      "For a fund that sticks to government bonds, 0.45% is hard to justify. Fidelity's own Intermediate Treasury Bond Index Fund (FUAMX) costs 0.03% and Vanguard's Intermediate-Term Treasury Index Admiral (VSIGX) 0.06%. With little credit risk to manage, there's limited room for active management to make up a 0.40-point gap."
+    ],
+    "alternatives": [
+      "FUAMX",
+      "VSIGX",
+      "FGOVX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/751199/000075119926000137/filing13336.htm"
+  },
+  {
+    "ticker": "FJPNX",
+    "name": "Fidelity Japan Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed single-country fund: at least 80% of assets in Japanese issuers, mainly common stocks, picked by fundamental analysis.",
+    "expense_ratio": 0.74,
+    "minimum": 0,
+    "inception": 1992,
+    "best_for": "Investors who want a dedicated, actively managed Japan stock allocation with no minimum",
+    "editorial": [
+      "Fidelity Japan Fund normally puts at least 80% of assets in securities of Japanese issuers and other investments tied economically to Japan, mainly common stocks. Fidelity picks stocks through fundamental analysis of each company's financial condition and industry position. Fidelity's fund page gives an inception date of September 15, 1992.",
+      "The fund costs 0.74% a year, about $74 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum. The management fee can move up or down by as much as 0.20% depending on performance against the TOPIX (Tokyo Stock Price Index).",
+      "Putting money in a single country is a concentrated bet; most investors get Japan through a broad international fund. Japan is a big piece of FSPSX (0.035%) and of Vanguard's Pacific Stock Index (VPADX, 0.09%). Use this only if you deliberately want extra Japan exposure and an active manager to choose the stocks."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "VPADX",
+      "FZILX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000256/filing10368.htm"
+  },
+  {
+    "ticker": "FEDDX",
+    "name": "Fidelity Emerging Markets Discovery Fund",
+    "family": "Fidelity",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% of assets in emerging-markets issuers, picked by fundamental analysis.",
+    "expense_ratio": 0.97,
+    "minimum": 0,
+    "inception": 2011,
+    "best_for": "Investors who want an actively managed emerging-markets fund from Fidelity and accept a near-1% fee",
+    "editorial": [
+      "Fidelity Emerging Markets Discovery Fund normally puts at least 80% of assets in securities of issuers in emerging markets and other investments tied economically to them. Fidelity counts as emerging markets countries MSCI classifies that way, countries the World Bank rates low- to middle-income, and others it judges similar. Fidelity's fund page gives an inception date of November 1, 2011.",
+      "It costs 0.97% a year, about $97 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum.",
+      "Emerging markets are volatile, and this fee is steep next to index options: Fidelity Emerging Markets Index (FPADX) costs 0.075% and Vanguard's VEMAX 0.13%. Dodge & Cox Emerging Markets Stock (DODEX) is an active alternative at 0.70%. Keep any emerging-markets stake small."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX",
+      "DODEX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000245/filing10368.htm"
+  },
+  {
+    "ticker": "FIGFX",
+    "name": "Fidelity International Growth Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% of assets in growth companies, mainly outside the US, including emerging markets.",
+    "expense_ratio": 0.84,
+    "minimum": 0,
+    "inception": 2007,
+    "best_for": "Investors who want an actively managed international growth fund with no minimum",
+    "editorial": [
+      "Fidelity International Growth Fund normally puts at least 80% of assets in growth companies, which Fidelity identifies by measures such as above-median earnings, sales or free-cash-flow growth or inclusion in a growth benchmark. It invests mainly in non-US securities, including some emerging markets. Fidelity's fund page gives an inception date of November 1, 2007.",
+      "It costs 0.84% a year, about $84 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum. The management fee can move up or down by as much as 0.20% based on performance against the MSCI EAFE Growth Index.",
+      "Broad international index funds cost next to nothing: FZILX at 0.00% and FSPSX at 0.035%. Vanguard's actively managed International Growth Admiral Shares (VWILX) cost 0.24% but require $50,000. At 0.84% this fund needs its stock picks to beat the index by a wide margin every year."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FSPSX",
+      "VWILX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000252/filing10368.htm"
+  },
+  {
+    "ticker": "FBIIX",
+    "name": "Fidelity International Bond Index Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Index fund: at least 80% in bonds in the Bloomberg Global Aggregate ex USD ex EM Float Adjusted RIC Diversified Index (Hedged USD), with foreign currency exposure hedged back to dollars.",
+    "expense_ratio": 0.06,
+    "minimum": 0,
+    "inception": 2019,
+    "best_for": "Investors who want cheap, currency-hedged developed-market foreign bond exposure with no minimum",
+    "editorial": [
+      "Fidelity International Bond Index Fund normally puts at least 80% of assets in bonds in the Bloomberg Global Aggregate ex USD ex EM Float Adjusted RIC Diversified Index (Hedged USD). That index covers government, government-related, corporate and securitized bonds from developed-market issuers, excluding US-dollar debt. The fund samples the index rather than holding every bond, and it hedges its foreign currency exposure with forward contracts. The prospectus's performance table runs from October 10, 2019.",
+      "It costs 0.06% a year, about $6 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum.",
+      "Hedging means you get foreign bond yields and price moves without big currency swings, which makes this a diversifier next to a US bond fund, not a replacement for one. Vanguard's Total International Bond Index Admiral (VTABX) does a similar job for 0.10% with a $3,000 minimum. For most investors a US bond index like FXNAX (0.025%) remains the core."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VTABX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000095/filing10985.htm"
   }
 ]

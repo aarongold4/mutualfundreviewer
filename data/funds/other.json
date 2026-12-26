@@ -1698,5 +1698,30 @@
     "added": "2026-12-25",
     "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/763852/000119312526434475/d130361d497k.htm"
+  },
+  {
+    "ticker": "GLRBX",
+    "name": "James Balanced: Golden Rainbow Fund (Retail Class)",
+    "family": "James",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed balanced fund: at least 25% in stocks (undervalued US and foreign companies of any size, including via ETFs) and at least 25% in mostly investment-grade bonds, aiming for total return above inflation over 3 to 5 years.",
+    "expense_ratio": 1.22,
+    "minimum": 2000,
+    "inception": 1991,
+    "best_for": "Investors who want a conservative, actively managed stock-and-bond mix from a small adviser and accept a fee well above a balanced index fund",
+    "editorial": [
+      "James Balanced: Golden Rainbow Fund holds both stocks and bonds, with at least 25% of assets in each. On the stock side, James Investment Research looks for US and foreign companies it believes are undervalued, of any size, and can use ETFs. On the bond side it buys US government, corporate, municipal and sovereign bonds of any maturity; non-government bonds are mainly rated Baa2/BBB or better, and the fund generally doesn't buy junk bonds. Its stated objective adds \"preservation of capital in declining markets,\" and it aims to beat inflation over three to five years.",
+      "The Retail Class costs 1.22% a year, about $122 per $10,000. That total includes a 0.25% 12b-1 distribution fee and 0.02% of acquired fund fees from the ETFs it holds. The minimum is $2,000, or $500 for tax-advantaged accounts. There's no sales load.",
+      "The fee is the problem. A balanced index fund such as VBIAX costs 0.07%, and Vanguard Wellington (VWELX) offers active stock-and-bond management for 0.24%. At 1.22% this fund has to earn back roughly $100 a year per $10,000 over those choices before you come out ahead. It fits investors who specifically want James's value-and-capital-preservation approach and are comfortable paying for it."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWELX",
+      "FBALX"
+    ],
+    "added": "2026-12-26",
+    "verified": "2026-12-26",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1045487/000158064226007447/james-bgrfdretail_sumpro.htm"
   }
 ]
