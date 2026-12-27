@@ -2794,5 +2794,410 @@
     "added": "2026-12-26",
     "verified": "2026-12-26",
     "source_url": "https://www.sec.gov/Archives/edgar/data/783401/000078340126000052/f44462d1.htm"
+  },
+  {
+    "ticker": "VWNEX",
+    "name": "Vanguard Windsor Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed by multiple advisors: large- and mid-cap stocks considered undervalued (below-average price relative to earnings and book value); up to 30% foreign.",
+    "expense_ratio": 0.18,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want low-cost active large-cap value management",
+    "editorial": [
+      "Vanguard Windsor Fund invests mainly in large- and mid-cap companies whose stocks its advisors consider undervalued: out of favor and trading below average on measures such as earnings and book value, often with above-average dividend yields. Several advisors each run a separate slice of the portfolio, and up to 30% of assets can be in foreign securities. The Admiral Shares date to November 2001.",
+      "The Admiral Shares cost 0.18% a year, about $18 per $10,000, with a $50,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Investor Shares (VWNDX) cost 0.29% with a $3,000 minimum.",
+      "For active value management that's cheap. The trade-off versus an index is that multiple managers can still lag the market for years; Vanguard Value Index Admiral (VVIAX) costs 0.05% with a $3,000 minimum."
+    ],
+    "alternatives": [
+      "VVIAX",
+      "VWNAX",
+      "VWNDX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/107606/000010760626000016/f44308d1.htm"
+  },
+  {
+    "ticker": "VWLTX",
+    "name": "Vanguard Long-Term Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in federally tax-exempt municipal bonds, at least 75% in the top three credit grades; dollar-weighted average maturity 10 to 25 years.",
+    "expense_ratio": 0.17,
+    "minimum": 3000,
+    "inception": 1977,
+    "best_for": "Taxable investors with $3,000+ who want a long-maturity national muni fund",
+    "editorial": [
+      "Vanguard Long-Term Tax-Exempt Fund buys state and local municipal bonds. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from federal income tax. It typically keeps at least 75% in bonds rated in the top three credit categories (e.g., Aaa, Aa or A), with up to 20% in medium-quality (Baa) bonds and 5% in lower-rated securities, and expects a dollar-weighted average maturity of 10 to 25 years. The Investor Shares date to September 1977.",
+      "The Investor Shares cost 0.17% a year, about $17 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VWLUX) cost 0.09% with a $50,000 minimum.",
+      "Long maturities mean bigger price swings when rates move. Muni income belongs in a taxable account, not an IRA. Investors who can reach $50,000 save 0.08% a year in the Admiral Shares, and Vanguard Tax-Exempt Bond Index Admiral (VTEAX) costs 0.07% with a $3,000 minimum."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWLUX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077549/f44101d1.htm"
+  },
+  {
+    "ticker": "VWITX",
+    "name": "Vanguard Intermediate-Term Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in federally tax-exempt municipal bonds, at least 75% in the top three credit grades; dollar-weighted average maturity 6 to 12 years.",
+    "expense_ratio": 0.17,
+    "minimum": 3000,
+    "inception": 1977,
+    "best_for": "Taxable investors with $3,000+ who want a intermediate-maturity national muni fund",
+    "editorial": [
+      "Vanguard Intermediate-Term Tax-Exempt Fund buys state and local municipal bonds. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from federal income tax. It typically keeps at least 75% in bonds rated in the top three credit categories (e.g., Aaa, Aa or A), with up to 20% in medium-quality (Baa) bonds and 5% in lower-rated securities, and expects a dollar-weighted average maturity of 6 to 12 years. The Investor Shares date to September 1977.",
+      "The Investor Shares cost 0.17% a year, about $17 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VWIUX) cost 0.09% with a $50,000 minimum.",
+      "This is a sensible core muni holding for taxable accounts, not IRAs. At 0.17% it costs more than twice the Admiral Shares; Vanguard Tax-Exempt Bond Index Admiral (VTEAX) costs 0.07% with the same $3,000 minimum."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VWIUX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077544/f44088d1.htm"
+  },
+  {
+    "ticker": "VMLTX",
+    "name": "Vanguard Limited-Term Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in federally tax-exempt municipal bonds, at least 75% in the top three credit grades; dollar-weighted average maturity 2 to 6 years.",
+    "expense_ratio": 0.17,
+    "minimum": 3000,
+    "inception": 1987,
+    "best_for": "Taxable investors with $3,000+ who want a short-maturity national muni fund",
+    "editorial": [
+      "Vanguard Limited-Term Tax-Exempt Fund buys state and local municipal bonds. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from federal income tax. It typically keeps at least 75% in bonds rated in the top three credit categories (e.g., Aaa, Aa or A), with up to 20% in medium-quality (Baa) bonds and 5% in lower-rated securities, and expects a dollar-weighted average maturity of 2 to 6 years. The Investor Shares date to August 1987.",
+      "The Investor Shares cost 0.17% a year, about $17 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VMLUX) cost 0.09% with a $50,000 minimum.",
+      "Shorter maturities mean smaller price swings than intermediate or long muni funds, and lower yields. It belongs in a taxable account. The 0.17% fee takes a bigger bite out of a short-term yield, so the Admiral Shares at 0.09% are worth it once you reach $50,000."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VMLUX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225997/000119312526077541/f44084d1.htm"
+  },
+  {
+    "ticker": "VNYUX",
+    "name": "Vanguard New York Long-Term Tax-Exempt Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds exempt from federal and New York income taxes, mainly investment-grade New York munis; average maturity 10 to 25 years. Nondiversified.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "New York residents in higher tax brackets with $50,000+ who want double-tax-free long-term muni income",
+    "editorial": [
+      "Vanguard New York Long-Term Tax-Exempt Fund invests primarily in high-quality municipal bonds issued by New York state and local governments and regional authorities. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from federal and New York state taxes. It mainly buys investment-grade bonds and expects a dollar-weighted average maturity of 10 to 25 years. It is nondiversified, so it can hold larger positions in individual issuers. The Admiral Shares date to May 2001.",
+      "The Admiral Shares cost 0.09% a year, about $9 per $10,000, with a $50,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Investor Shares (VNYTX) cost 0.14% with a $3,000 minimum.",
+      "The state tax break only helps New York residents, and only in a taxable account. Concentrating in one state's bonds adds risk a national fund avoids; Vanguard Tax-Exempt Bond Index Admiral (VTEAX) costs 0.07% and spreads across the whole country, though its income is only federally tax-exempt."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VNYTX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/788599/000078859926000035/f44437d1.htm"
+  },
+  {
+    "ticker": "VCLAX",
+    "name": "Vanguard California Long-Term Tax-Exempt Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds exempt from federal and California income taxes, mainly investment-grade California munis; average maturity 10 to 25 years.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "California residents in higher tax brackets with $50,000+ who want double-tax-free long-term muni income",
+    "editorial": [
+      "Vanguard California Long-Term Tax-Exempt Fund invests primarily in high-quality municipal bonds issued by California state and local governments and regional authorities. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from federal and California state taxes. It mainly buys investment-grade bonds and expects a dollar-weighted average maturity of 10 to 25 years. The Admiral Shares date to November 2001.",
+      "The Admiral Shares cost 0.09% a year, about $9 per $10,000, with a $50,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Investor Shares (VCITX) cost 0.14% with a $3,000 minimum.",
+      "The state tax break only helps California residents, and only in a taxable account. Concentrating in one state's bonds adds risk a national fund avoids; Vanguard Tax-Exempt Bond Index Admiral (VTEAX) costs 0.07% and spreads across the whole country, though its income is only federally tax-exempt."
+    ],
+    "alternatives": [
+      "VTEAX",
+      "VCADX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/783401/000078340126000049/f44463d1.htm"
+  },
+  {
+    "ticker": "VPAIX",
+    "name": "Vanguard Pennsylvania Long-Term Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds exempt from federal and Pennsylvania income taxes, mainly investment-grade Pennsylvania munis; average maturity 10 to 25 years. Nondiversified.",
+    "expense_ratio": 0.14,
+    "minimum": 3000,
+    "inception": 1986,
+    "best_for": "Pennsylvania residents in higher tax brackets with $3,000+ who want double-tax-free long-term muni income",
+    "editorial": [
+      "Vanguard Pennsylvania Long-Term Tax-Exempt Fund invests primarily in high-quality municipal bonds issued by Pennsylvania state and local governments and regional authorities. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from federal and Pennsylvania state taxes. It mainly buys investment-grade bonds and expects a dollar-weighted average maturity of 10 to 25 years. It is nondiversified, so it can hold larger positions in individual issuers. The Investor Shares date to April 1986.",
+      "The Investor Shares cost 0.14% a year, about $14 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VPALX) cost 0.09% with a $50,000 minimum.",
+      "The state tax break only helps Pennsylvania residents, and only in a taxable account. Concentrating in one state's bonds adds risk a national fund avoids; Vanguard Tax-Exempt Bond Index Admiral (VTEAX) costs 0.07% and spreads across the whole country, though its income is only federally tax-exempt."
+    ],
+    "alternatives": [
+      "VTEAX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/788606/000078860626000026/f44467d1.htm"
+  },
+  {
+    "ticker": "VMATX",
+    "name": "Vanguard Massachusetts Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds exempt from federal and Massachusetts income taxes, mainly investment-grade Massachusetts munis; average maturity 10 to 25 years. Nondiversified.",
+    "expense_ratio": 0.09,
+    "minimum": 3000,
+    "inception": 1998,
+    "best_for": "Massachusetts residents in higher tax brackets with $3,000+ who want double-tax-free long-term muni income",
+    "editorial": [
+      "Vanguard Massachusetts Tax-Exempt Fund invests primarily in high-quality municipal bonds issued by Massachusetts state and local governments and regional authorities. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from federal and Massachusetts state taxes. It also has a fundamental policy to keep at least 65% of total assets in securities of Massachusetts issuers. It mainly buys investment-grade bonds and expects a dollar-weighted average maturity of 10 to 25 years. It is nondiversified, so it can hold larger positions in individual issuers. The Investor Shares date to December 1998.",
+      "The Investor Shares cost 0.09% a year, about $9 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. This fund offers only Investor Shares.",
+      "The state tax break only helps Massachusetts residents, and only in a taxable account. Concentrating in one state's bonds adds risk a national fund avoids; Vanguard Tax-Exempt Bond Index Admiral (VTEAX) costs 0.07% and spreads across the whole country, though its income is only federally tax-exempt."
+    ],
+    "alternatives": [
+      "VTEAX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1070414/000107041426000024/f44448d1.htm"
+  },
+  {
+    "ticker": "VNJUX",
+    "name": "Vanguard New Jersey Long-Term Tax-Exempt Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds exempt from federal and New Jersey income taxes, mainly investment-grade New Jersey munis; average maturity 10 to 25 years. Nondiversified.",
+    "expense_ratio": 0.09,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "New Jersey residents in higher tax brackets with $50,000+ who want double-tax-free long-term muni income",
+    "editorial": [
+      "Vanguard New Jersey Long-Term Tax-Exempt Fund invests primarily in high-quality municipal bonds issued by New Jersey state and local governments and regional authorities. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from federal and New Jersey state taxes. It mainly buys investment-grade bonds and expects a dollar-weighted average maturity of 10 to 25 years. It is nondiversified, so it can hold larger positions in individual issuers. The Admiral Shares date to May 2001.",
+      "The Admiral Shares cost 0.09% a year, about $9 per $10,000, with a $50,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Investor Shares (VNJTX) cost 0.14% with a $3,000 minimum.",
+      "The state tax break only helps New Jersey residents, and only in a taxable account. Concentrating in one state's bonds adds risk a national fund avoids; Vanguard Tax-Exempt Bond Index Admiral (VTEAX) costs 0.07% and spreads across the whole country, though its income is only federally tax-exempt."
+    ],
+    "alternatives": [
+      "VTEAX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/821404/000082140426000022/f44460d1.htm"
+  },
+  {
+    "ticker": "VOHIX",
+    "name": "Vanguard Ohio Long-Term Tax-Exempt Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds exempt from federal and Ohio income taxes, mainly investment-grade Ohio munis; average maturity 10 to 25 years.",
+    "expense_ratio": 0.09,
+    "minimum": 3000,
+    "inception": 1990,
+    "best_for": "Ohio residents in higher tax brackets with $3,000+ who want double-tax-free long-term muni income",
+    "editorial": [
+      "Vanguard Ohio Long-Term Tax-Exempt Fund invests primarily in high-quality municipal bonds issued by Ohio state and local governments and regional authorities. As a fundamental policy, at least 80% of net assets go to securities whose income is exempt from federal and Ohio state taxes. It mainly buys investment-grade bonds and expects a dollar-weighted average maturity of 10 to 25 years. The Investor Shares date to June 1990.",
+      "The Investor Shares cost 0.09% a year, about $9 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. This fund offers only Investor Shares.",
+      "The state tax break only helps Ohio residents, and only in a taxable account. Concentrating in one state's bonds adds risk a national fund avoids; Vanguard Tax-Exempt Bond Index Admiral (VTEAX) costs 0.07% and spreads across the whole country, though its income is only federally tax-exempt."
+    ],
+    "alternatives": [
+      "VTEAX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/862341/000086234126000025/f44449d1.htm"
+  },
+  {
+    "ticker": "VSGBX",
+    "name": "Vanguard Short-Term Government Securities Active Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in bonds issued or guaranteed by the U.S. government and its agencies (many not backed by the full faith and credit); average maturity 1 to 4 years.",
+    "expense_ratio": 0.2,
+    "minimum": 3000,
+    "inception": 1987,
+    "best_for": "Investors with $3,000+ who want a short-term government bond fund with some agency and mortgage exposure",
+    "editorial": [
+      "Vanguard Short-Term Government Securities Active Fund was called Vanguard Short-Term Federal Fund until September 3, 2026; a supplement says its objective and strategies didn't change. It keeps at least 80% of net assets in bonds issued or guaranteed by the U.S. government and its agencies and instrumentalities, many of which aren't backed by the full faith and credit of the U.S. government, and targets a dollar-weighted average maturity of 1 to 4 years. It can use derivatives and TBA mortgage transactions, including short positions. The Investor Shares date to December 1987.",
+      "The Investor Shares cost 0.20% a year, about $20 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares cost 0.10% with a $50,000 minimum.",
+      "That's low for active management, but short-term government bonds are a hard place to add value. Vanguard Short-Term Treasury Index Admiral (VSBSX) costs 0.06% with a $3,000 minimum."
+    ],
+    "alternatives": [
+      "VSBSX",
+      "VBIRX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000219/f45301d1.htm"
+  },
+  {
+    "ticker": "VFITX",
+    "name": "Vanguard Intermediate-Term Treasury Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in U.S. Treasury bills, notes and bonds; dollar-weighted average maturity 5 to 10 years.",
+    "expense_ratio": 0.2,
+    "minimum": 3000,
+    "inception": 1991,
+    "best_for": "Investors with $3,000+ who want an actively managed intermediate Treasury fund",
+    "editorial": [
+      "Vanguard Intermediate-Term Treasury Fund keeps at least 80% of net assets in U.S. Treasury securities and expects a dollar-weighted average maturity of 5 to 10 years. It may also hold agency bonds or mortgage-backed securities, and can use derivatives and TBA transactions. The Investor Shares date to October 1991.",
+      "The Investor Shares cost 0.20% a year, about $20 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares cost 0.10% with a $50,000 minimum.",
+      "Treasury index funds do nearly the same job for less: Fidelity Intermediate Treasury Bond Index (FUAMX) costs 0.03% with no minimum, and Vanguard Intermediate-Term Treasury Index Admiral (VSIGX) 0.06%. Intermediate Treasurys lose value when rates rise."
+    ],
+    "alternatives": [
+      "FUAMX",
+      "VSIGX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000218/f45290d1.htm"
+  },
+  {
+    "ticker": "VFIIX",
+    "name": "Vanguard GNMA Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in Ginnie Mae mortgage pass-through certificates (full faith and credit of the U.S. government); average maturity typically 3 to 10 years.",
+    "expense_ratio": 0.21,
+    "minimum": 3000,
+    "inception": 1980,
+    "best_for": "Investors with $3,000+ who want government-backed mortgage bonds at a low fee",
+    "editorial": [
+      "Vanguard GNMA Fund keeps at least 80% of net assets in Ginnie Mae pass-through certificates, which represent pools of mortgages backed by the full faith and credit of the U.S. government. The rest can go to Treasury or agency securities and repurchase agreements. Its average maturity depends on how fast homeowners prepay, but typically falls in a 3- to 10-year range. The Investor Shares date to June 1980.",
+      "The Investor Shares cost 0.21% a year, about $21 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares cost 0.11% with a $50,000 minimum.",
+      "Government backing removes credit risk, but not prepayment risk: when rates fall, homeowners refinance and the fund gets its money back at lower yields. Fidelity GNMA (FGMNX) costs 0.45%, more than twice as much. A broad bond index such as VBTLX (0.04%) already includes mortgage securities."
+    ],
+    "alternatives": [
+      "VBTLX",
+      "FGMNX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000214/f45288d1.htm"
+  },
+  {
+    "ticker": "VUSTX",
+    "name": "Vanguard Long-Term Treasury Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in U.S. Treasury securities; dollar-weighted average maturity 15 to 30 years.",
+    "expense_ratio": 0.2,
+    "minimum": 3000,
+    "inception": 1986,
+    "best_for": "Investors with $3,000+ who want long-duration Treasurys with active management and accept rate risk",
+    "editorial": [
+      "Vanguard Long-Term Treasury Fund keeps at least 80% of net assets in U.S. Treasury securities and expects a dollar-weighted average maturity of 15 to 30 years. It may also hold agency or mortgage-backed bonds, use derivatives and TBA transactions, and take short positions in certain derivatives or TBA mortgage securities. The Investor Shares date to May 1986.",
+      "The Investor Shares cost 0.20% a year, about $20 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares cost 0.10% with a $50,000 minimum.",
+      "Long Treasurys carry no credit risk but a lot of interest-rate risk; prices can drop sharply when rates rise. Index versions cost less: Fidelity Long-Term Treasury Bond Index (FNBGX) is 0.03% and Vanguard Long-Term Treasury Index Admiral (VLGSX) 0.06%."
+    ],
+    "alternatives": [
+      "FNBGX",
+      "VLGSX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000223/f45300d1.htm"
+  },
+  {
+    "ticker": "VIPSX",
+    "name": "Vanguard Inflation-Protected Securities Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in investment-grade inflation-indexed bonds (primarily TIPS, also agency and corporate); average maturity 4 to 10 years; may use derivatives.",
+    "expense_ratio": 0.2,
+    "minimum": 3000,
+    "inception": 2000,
+    "best_for": "Investors with $3,000+ who want an actively managed TIPS fund as an inflation hedge",
+    "editorial": [
+      "Vanguard Inflation-Protected Securities Fund invests mainly in investment-grade inflation-indexed bonds, primarily Treasury Inflation-Protected Securities (TIPS), whose principal and interest adjust with the Consumer Price Index. Under strategy language effective September 29, 2026, at least 80% of net assets go to inflation-indexed bonds issued by the U.S. government, its agencies and corporations; it can also hold non-inflation-indexed agency bonds and agency mortgage-backed securities, use TBA transactions and derivatives, and generally expects a dollar-weighted average maturity of 4 to 10 years. The Investor Shares date to June 2000.",
+      "The Investor Shares cost 0.20% a year, about $20 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares cost 0.10% with a $50,000 minimum.",
+      "TIPS protect against inflation, not against rising real interest rates, so prices still fall when rates climb. Fidelity Inflation-Protected Bond Index (FIPDX) costs 0.05% with no minimum."
+    ],
+    "alternatives": [
+      "FIPDX",
+      "VAIPX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/794105/000079410526000122/f44835d1.htm"
+  },
+  {
+    "ticker": "VGHCX",
+    "name": "Vanguard Health Care Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed, nondiversified: at least 80% in stocks of health care companies (pharma, medical supply, hospitals, research), up to 50% foreign; concentrates in health care.",
+    "expense_ratio": 0.33,
+    "minimum": 3000,
+    "inception": 1984,
+    "best_for": "Investors with $3,000+ who want a low-cost actively managed health care sector fund as a small satellite holding",
+    "editorial": [
+      "Vanguard Health Care Fund keeps at least 80% of net assets in stocks of companies principally engaged in health care products and services, such as pharmaceutical firms, medical supply companies and hospital operators, and may include medical research companies. The advisor aims for a balanced representation across health care subsectors, and up to 50% can be in foreign stocks. The fund is nondiversified and concentrates more than 25% of assets in health care. The Investor Shares date to May 1984.",
+      "The Investor Shares cost 0.33% a year, about $33 per $10,000, with a $3,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Admiral Shares (VGHAX) cost 0.27% with a $50,000 minimum.",
+      "That's cheap for an active sector fund; Fidelity Select Health Care (FSPHX) costs 0.62%. But a single-sector fund adds concentration risk, and a total-market index fund already holds health care stocks. Keep it a small slice."
+    ],
+    "alternatives": [
+      "VGHAX",
+      "FSPHX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/734383/000073438326000131/f45296d1.htm"
+  },
+  {
+    "ticker": "VGELX",
+    "name": "Vanguard Energy Opportunities Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed, nondiversified: at least 80% in stocks of energy-industry companies (oil, gas, electricity, coal, nuclear, geothermal, solar and related); concentrates in energy.",
+    "expense_ratio": 0.37,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors with $50,000+ who want a low-cost actively managed energy fund as a small satellite holding",
+    "editorial": [
+      "Vanguard Energy Opportunities Fund, previously known as Vanguard Energy Fund, keeps at least 80% of net assets in common stocks of energy-industry companies, from exploration, production, refining and transmission to energy research and conservation. That includes traditional sources such as oil, gas, electricity and coal, and newer ones such as nuclear, geothermal and solar. It can hold foreign stocks, is nondiversified, and concentrates more than 25% of assets in energy. The Admiral Shares date to November 2001.",
+      "The Admiral Shares cost 0.37% a year, about $37 per $10,000, with a $50,000 minimum. There is no sales load, no 12b-1 fee and no redemption fee, though the fee table lists a $25 annual account service fee for certain fund account balances below $5,000,000. The Investor Shares (VGENX) cost 0.45% with a $3,000 minimum.",
+      "Energy stocks swing with commodity prices, so this is a satellite position at most. Fidelity Select Energy (FSENX) costs 0.65%."
+    ],
+    "alternatives": [
+      "VGENX",
+      "FSENX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/734383/000073438326000140/f45295d1.htm"
   }
 ]

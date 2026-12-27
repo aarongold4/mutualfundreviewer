@@ -2685,5 +2685,30 @@
     "added": "2026-12-26",
     "verified": "2026-12-26",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000095/filing10985.htm"
+  },
+  {
+    "ticker": "SPHIX",
+    "name": "Fidelity High Income Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in below-investment-grade (junk) debt, plus preferred stocks and convertibles; may hold defaulted securities and common stocks.",
+    "expense_ratio": 0.69,
+    "minimum": 0,
+    "inception": 1990,
+    "best_for": "Fidelity investors who want an actively managed junk-bond fund with no minimum and accept credit risk",
+    "editorial": [
+      "Fidelity High Income Fund invests mainly in income-producing debt, preferred stocks and convertibles, with at least 80% of assets in below-investment-grade debt, meaning bonds rated below BBB- or judged comparable. It can also hold defaulted securities and common stocks, and invest in companies in troubled financial condition. Fidelity's quarterly fund review gives the inception date as August 29, 1990.",
+      "The fund costs 0.69% a year, about $69 per $10,000. That total includes 0.03% of acquired fund fees, largely interest expense of underlying Fidelity funds; excluding that interest expense, the fee table says expenses are 0.67%. There's no purchase minimum, no sales load and no redemption fee.",
+      "Junk bonds carry real credit risk and can fall alongside stocks in a downturn. Vanguard High-Yield Corporate (VWEHX) does a similar job for 0.22% with a $3,000 minimum; T. Rowe Price High Yield (PRHYX) costs 0.70%."
+    ],
+    "alternatives": [
+      "VWEHX",
+      "PRHYX",
+      "FHIFX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000121/filing12074.htm"
   }
 ]

@@ -1723,5 +1723,130 @@
     "added": "2026-12-26",
     "verified": "2026-12-26",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1045487/000158064226007447/james-bgrfdretail_sumpro.htm"
+  },
+  {
+    "ticker": "DODBX",
+    "name": "Dodge & Cox Balanced Fund (Class I)",
+    "family": "Dodge & Cox",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed value-oriented balanced fund: 25% to 75% in stocks and at least 25% in bonds; up to 30% in non-U.S. issuers outside the S&P 500 (no more than 10% non-dollar).",
+    "expense_ratio": 0.52,
+    "minimum": 2500,
+    "inception": 1931,
+    "best_for": "Investors with $2,500+ who want a value-tilted, actively managed stock-and-bond fund at a moderate fee",
+    "editorial": [
+      "Dodge & Cox Balanced Fund keeps between 25% and 75% of total assets in stocks and at least 25% in fixed income, shifting the mix based on Dodge & Cox's three- to five-year view of risk and return. On the stock side it favors medium-to-large, well-established companies it believes are temporarily undervalued but have good long-term prospects. Up to 30% can go to non-U.S. issuers not in the S&P 500, including emerging markets, with no more than 10% in non-dollar securities. The summary prospectus says the fund was established in 1931.",
+      "Class I costs 0.52% a year net, about $52 per $10,000, with a $2,500 minimum ($1,000 for IRAs). There is no sales load, no 12b-1 fee and no redemption or exchange fee. Class X (DOXBX) is listed at 0.42% net.",
+      "That's reasonable for active management, but an index balanced fund is far cheaper: Vanguard Balanced Index Admiral (VBIAX) costs 0.07%. Vanguard Wellington (VWELX) is another long-running active stock-and-bond fund at 0.24%. Choose this one for Dodge & Cox's value discipline and its willingness to move the stock weight around, which means it won't always look like a 60/40 fund."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWELX",
+      "FBALX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/29440/000119312526197963/d113460d497k.htm"
+  },
+  {
+    "ticker": "FMIHX",
+    "name": "FMI Large Cap Fund (Investor Class)",
+    "family": "FMI",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed, concentrated: a limited number of large-cap (over $5 billion) value stocks, including foreign companies through ADRs; at least 80% in large caps.",
+    "expense_ratio": 0.84,
+    "minimum": 1000,
+    "inception": 2001,
+    "best_for": "Investors who want a concentrated, quality-and-value large-cap fund and accept a fee far above a value index fund",
+    "editorial": [
+      "FMI Large Cap Fund holds a limited number of large-company value stocks, meaning companies worth more than $5 billion when first bought, with at least 80% of net assets in large caps. Foreign companies are held mainly through ADRs, and it can own some mid caps. Fiduciary Management looks for good businesses selling at value prices: a defensible niche, recurring revenue, returns above the cost of capital, and improving profitability. FMI's fact sheet gives the Investor Class inception as December 31, 2001.",
+      "The Investor Class costs 0.84% a year, about $84 per $10,000, per the January 31, 2026 prospectus fee table; that includes a 0.13% shareholder servicing fee. The minimum is $1,000. There's no sales load, though the transfer agent charges $15 per wire redemption. A November 18, 2026 supplement says FMI lowered this fund's advisory fee schedule effective October 1, 2026 (0.60% on the first $2.5 billion, stepping down above that); the fee table hasn't been restated, so we show the prospectus figure.",
+      "A concentrated portfolio can trail the market for long stretches. Large-value index funds cost a fraction of this: Fidelity Large Cap Value Index (FLCOX) is 0.035% and Vanguard Windsor (VWNDX) offers active value management for 0.29%."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VWNDX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1023391/000089418926003132/fmilargecapsummary.htm"
+  },
+  {
+    "ticker": "FMIMX",
+    "name": "FMI Common Stock Fund (Investor Class)",
+    "family": "FMI",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed small- to mid-cap value: companies under $7 billion at purchase, at least 80% in common stocks (foreign companies mainly via ADRs).",
+    "expense_ratio": 0.96,
+    "minimum": 1000,
+    "inception": 1981,
+    "best_for": "Investors who want an actively managed small/mid-cap value fund and accept a fee near 1%",
+    "editorial": [
+      "FMI Common Stock Fund invests mainly in small and mid-sized companies, those worth less than $7 billion when first purchased, with at least 80% of net assets in common stocks; foreign companies are held mostly through ADRs. Like FMI's other funds, it uses fundamental analysis to find good businesses (defensible niches, recurring revenue, solid returns on capital) selling at value prices. The fund is the accounting successor to FMI Common Stock Fund, Inc., which the prospectus says commenced operations on December 18, 1981.",
+      "The Investor Class costs 0.96% a year, about $96 per $10,000, per the January 31, 2026 fee table; that includes a 0.12% shareholder servicing fee and 0.01% of acquired fund fees. The minimum is $1,000, with a $15 charge per wire redemption. A November 18, 2026 supplement says FMI cut the advisory fee schedule effective October 1, 2026 (0.75% on the first $1.5 billion, 0.70% above); the fee table hasn't been restated yet.",
+      "Smaller companies are more volatile, and at nearly 1% the fund needs real stock-picking to earn its keep. Fidelity Mid Cap Value Index (FIMVX) costs 0.05% and Vanguard Mid-Cap Value Index Admiral (VMVAX) 0.07%; Vanguard Selected Value (VASVX) is an active option at 0.34%."
+    ],
+    "alternatives": [
+      "FIMVX",
+      "VMVAX",
+      "VASVX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1023391/000089418926003131/fmicommonstocksummary.htm"
+  },
+  {
+    "ticker": "PARWX",
+    "name": "Parnassus Value Equity Fund (Investor Shares)",
+    "family": "Parnassus",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed, primarily large-cap: at least 80% in equities of undervalued, financially sound companies with long-term prospects, with sustainability factors in the analysis.",
+    "expense_ratio": 0.88,
+    "minimum": 2000,
+    "inception": 2005,
+    "best_for": "Investors who want an actively managed large-cap value fund with a sustainability lens and accept a fee well above a value index fund",
+    "editorial": [
+      "Parnassus Value Equity Fund puts at least 80% of net assets in stocks of companies the adviser believes are undervalued but have good long-term prospects. It is primarily a large-cap fund, normally holding more than half its assets in large, well-established companies, with smaller amounts in small and mid caps and foreign stocks. Parnassus weighs each company's valuation against its own history and peers, and says it seeks companies with sustainable business practices as part of judging quality and risk. Parnassus's fact sheet gives the Investor Shares inception as April 29, 2005.",
+      "The Investor Shares cost 0.88% a year after an expense reimbursement, about $88 per $10,000; before reimbursement the total is 0.97%, including a 0.25% service fee. The adviser has contractually agreed to cap Investor Shares expenses at 0.88% through at least May 1, 2027. The minimum is $2,000 ($500 for certain custodial accounts and IRAs).",
+      "Plain large-value index funds cost far less: Fidelity Large Cap Value Index (FLCOX) is 0.035%, and Vanguard Windsor (VWNDX) offers active value management for 0.29%. This fund fits investors who specifically want the Parnassus approach."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VWNDX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/747546/000119312526410589/d317191d497.htm"
+  },
+  {
+    "ticker": "BUFTX",
+    "name": "Buffalo Mid Cap Discovery Fund (Investor Class)",
+    "family": "Buffalo",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in stocks of mid-cap \"discovery\" companies (Russell Midcap Index range) that develop and commercialize new products, services or intellectual property; up to 20% foreign/ADRs.",
+    "expense_ratio": 1.02,
+    "minimum": 2500,
+    "inception": 2001,
+    "best_for": "Investors who want an actively managed mid-cap growth fund focused on innovative companies and accept a fee above 1%",
+    "editorial": [
+      "Buffalo Mid Cap Discovery Fund, formerly the Buffalo Science & Technology Fund, keeps at least 80% of net assets in stocks of \"mid-cap discovery companies\": firms within the Russell Midcap Index's market-cap range that work to discover, develop and commercialize products, services or intellectual property. It can invest in any sector; the prospectus says it currently has significant stakes in industrials and information technology and may hold a lot of healthcare. Up to 20% can go to foreign companies and ADRs. Buffalo's fund page gives the Investor Class inception as April 16, 2001.",
+      "The Investor Class costs 1.02% a year, about $102 per $10,000, including a 0.15% shareholder servicing fee. The minimum is $2,500 for a regular account ($250 for IRAs and custodial accounts). There's no sales load.",
+      "That's expensive next to a mid-cap index fund. Fidelity Mid Cap Index (FSMDX) costs 0.025% and Vanguard Mid-Cap Growth Index Admiral (VMGMX) 0.07%. The fund's management lineup also changed several times in 2026, per supplements filed in January, March and May."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "VMGMX",
+      "RPMGX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1135300/000089418926021441/ck0001135300-20260727.htm"
   }
 ]

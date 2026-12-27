@@ -1254,5 +1254,55 @@
     "added": "2026-12-26",
     "verified": "2026-12-26",
     "source_url": "https://www.sec.gov/Archives/edgar/data/775688/000199937126004338/eif-497k_030126.htm"
+  },
+  {
+    "ticker": "PRSIX",
+    "name": "T. Rowe Price Spectrum Conservative Allocation Fund",
+    "family": "T. Rowe Price",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed fund of funds: roughly 40% stocks, 48% bonds/money market/cash and 12% alternatives (allowed ranges stocks 30-50%), mostly through other T. Rowe Price funds.",
+    "expense_ratio": 0.66,
+    "minimum": 2500,
+    "inception": 1994,
+    "best_for": "Conservative investors who want a one-fund T. Rowe Price mix with some alternatives and accept a fee well above an index allocation fund",
+    "editorial": [
+      "T. Rowe Price Spectrum Conservative Allocation Fund is a cautious all-in-one portfolio. Its typical mix is about 40% of net assets in stocks, 48% in bonds, money market securities and cash, and 12% in alternative investments, with stocks allowed to range from 30% to 50%. It can put up to 40% in foreign securities, and it gets much of its exposure by holding other T. Rowe Price funds, ETFs, futures and options. Bonds are mainly investment grade. The Investor Class dates to July 1994.",
+      "The Investor Class costs 0.66% a year after a permanent management-fee waiver, about $66 per $10,000. That figure includes 0.25% of acquired fund fees from the underlying funds; before the 0.20% waiver the total would be 0.86%. The minimum is $2,500 ($1,000 for IRAs), and the fee table lists a $20 annual account fee, subject to exceptions and account minimums.",
+      "You're paying for T. Rowe's active asset allocation and its alternatives sleeve. A plain index version of a conservative mix is far cheaper: Vanguard LifeStrategy Conservative Growth (VSCGX) holds roughly 40% stocks for 0.10%. Vanguard Wellesley Income (VWINX) costs 0.22% for an actively managed income-tilted mix."
+    ],
+    "alternatives": [
+      "VASIX",
+      "VSCGX",
+      "VWINX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/923084/000199937126016105/psi-497k_080126.htm"
+  },
+  {
+    "ticker": "PRWBX",
+    "name": "T. Rowe Price Short-Term Bond Fund",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in short- and intermediate-term investment-grade corporate, government, asset- and mortgage-backed bonds; average effective maturity normally no more than three years.",
+    "expense_ratio": 0.48,
+    "minimum": 2500,
+    "inception": 1984,
+    "best_for": "Investors who want a short-term, investment-grade bond fund at T. Rowe Price and accept paying more than a short-term index fund",
+    "editorial": [
+      "T. Rowe Price Short-Term Bond Fund keeps at least 80% of net assets in bonds, spread across short- and intermediate-term investment-grade corporate, government, asset-backed and mortgage-backed securities. It buys only bonds rated in the four highest credit categories (or judged comparable), and its average effective maturity normally doesn't exceed three years. It can use interest-rate futures and other derivatives to manage duration. The Investor Class dates to March 1984.",
+      "The Investor Class costs 0.48% a year, about $48 per $10,000, with a $2,500 minimum ($1,000 for IRAs). There's no 12b-1 fee, but the fee table lists a $20 annual account fee, subject to exceptions and account minimums.",
+      "Short-term bonds are where fees bite hardest, because yields are modest. Fidelity Short-Term Bond Index (FNSOX) costs 0.03% and Vanguard Short-Term Bond Index Admiral (VBIRX) 0.06%; Vanguard's actively managed Short-Term Investment-Grade (VFSTX) costs 0.20%. This fund makes most sense for someone who already keeps everything at T. Rowe Price."
+    ],
+    "alternatives": [
+      "FNSOX",
+      "VBIRX",
+      "VFSTX"
+    ],
+    "added": "2026-12-27",
+    "verified": "2026-12-27",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/731890/000199937126016112/stb-497k_080126.htm"
   }
 ]

@@ -1865,152 +1865,152 @@
   {
    "ticker": "PRSIX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "PRWBX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "DODBX",
    "family_hint": "Dodge & Cox",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "FMIHX",
    "family_hint": "FMI",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "FMIMX",
    "family_hint": "FMI",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "PARWX",
    "family_hint": "Parnassus",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "BUFTX",
    "family_hint": "Buffalo",
-   "status": "pending",
-   "note": "lead added 2026-12-25"
+   "status": "added",
+   "note": "Added 2026-12-27. Fund is now named Buffalo Mid Cap Discovery Fund (formerly Buffalo Science & Technology Fund)."
   },
   {
    "ticker": "VWNEX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VWLTX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VWITX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VMLTX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VNYUX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VCLAX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VPAIX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VMATX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VNJUX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VOHIX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VSGBX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27. Renamed Vanguard Short-Term Government Securities Active Fund on Sept 3, 2026 (formerly Short-Term Federal Fund)."
   },
   {
    "ticker": "VFITX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VFIIX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VUSTX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VIPSX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VGHCX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "VGELX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27. Vanguard Energy Opportunities Fund (previously Vanguard Energy Fund) Admiral Shares."
   },
   {
    "ticker": "SPHIX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "Added 2026-12-27; verified against issuer filing."
   },
   {
    "ticker": "FSAHX",
@@ -2059,6 +2059,120 @@
    "family_hint": "Parnassus",
    "status": "pending",
    "note": "lead added 2026-12-26"
+  },
+  {
+   "ticker": "VFIJX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "VUSUX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "VFIUX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "VSGDX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "VPALX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "VNJTX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "VCITX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "PFPWX",
+   "family_hint": "Parnassus",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "PRGSX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "TRAIX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "VGWLX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "VMNFX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "FCVSX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "OAKWX",
+   "family_hint": "Oakmark",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "GABAX",
+   "family_hint": "Gabelli",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "TWVLX",
+   "family_hint": "American Century",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "AULGX",
+   "family_hint": "Ave Maria",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "TRIGX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
+  },
+  {
+   "ticker": "DGAGX",
+   "family_hint": "BNY Mellon",
+   "status": "pending",
+   "note": "lead added 2026-12-27"
   }
  ]
 }
