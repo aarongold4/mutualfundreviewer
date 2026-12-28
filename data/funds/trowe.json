@@ -1304,5 +1304,101 @@
     "added": "2026-12-27",
     "verified": "2026-12-27",
     "source_url": "https://www.sec.gov/Archives/edgar/data/731890/000199937126016112/stb-497k_080126.htm"
+  },
+  {
+    "ticker": "PRJPX",
+    "name": "T. Rowe Price Japan Fund",
+    "family": "T. Rowe Price",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed single-country fund: at least 80% in companies located (or with primary operations) in Japan; any size, core style, bottom-up selection.",
+    "expense_ratio": 1.13,
+    "minimum": 2500,
+    "inception": 1991,
+    "best_for": "Investors who want a dedicated, actively managed Japan stock fund and accept single-country risk",
+    "editorial": [
+      "T. Rowe Price Japan Fund normally invests at least 80% of net assets in companies located, or with primary operations, in Japan. It can buy companies of any size across a wide range of Japanese industries, and its process focuses on bottom-up stock selection with a core approach that doesn't emphasize growth or value. The Investor Class dates to December 30, 1991.",
+      "The Investor Class costs 1.13% a year, about $113 per $10,000, with a $2,500 minimum ($1,000 for IRAs and certain other accounts). There is no sales load or 12b-1 fee; T. Rowe Price notes a $20 annual account fee, subject to certain exceptions and account minimums. The I Class (RJAIX) costs 0.83% after a contractual expense limit but requires $500,000.",
+      "One country is a narrow bet, and the fee is high. Vanguard Pacific Stock Index Admiral (VPADX) holds Japan alongside other developed Pacific markets for 0.09%, and Fidelity Japan (FJPNX) is a cheaper active Japan fund at 0.74%."
+    ],
+    "alternatives": [
+      "VPADX",
+      "FJPNX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028383/jaf-497k_122326.htm"
+  },
+  {
+    "ticker": "PRISX",
+    "name": "T. Rowe Price Financial Services Fund",
+    "family": "T. Rowe Price",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in common stocks of financial services companies (banks, insurers, brokers, asset managers, payment processors, exchanges and more); bottom-up research.",
+    "expense_ratio": 0.86,
+    "minimum": 2500,
+    "inception": 1996,
+    "best_for": "Investors who want an actively managed financial-sector fund and accept sector concentration",
+    "editorial": [
+      "T. Rowe Price Financial Services Fund normally invests at least 80% of net assets in common stocks of companies in the financial services industry, which it defines broadly: regional and money-center banks, insurers, specialty finance companies, brokers and electronic trading networks, investment managers, thrifts, financial conglomerates, foreign financial firms, electronic transaction processors, real estate companies and securities exchanges. Stock selection is based on fundamental, bottom-up analysis. The Investor Class dates to September 30, 1996.",
+      "The Investor Class costs 0.86% a year after a small fee waiver, about $86 per $10,000; that total includes 0.03% of acquired fund fees. The minimum is $2,500 ($1,000 for IRAs and certain other accounts). There is no sales load or 12b-1 fee; T. Rowe Price notes a $20 annual account fee, subject to certain exceptions and account minimums.",
+      "Financial stocks move together in a credit scare, so this belongs in a small slice of a portfolio at most. Fidelity Select Financials (FIDSX) costs 0.68% and Fidelity Select Banking (FSRBX) 0.69%."
+    ],
+    "alternatives": [
+      "FIDSX",
+      "FSRBX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1019286/000199937126004343/fsf-497k_030126.htm"
+  },
+  {
+    "ticker": "PRGSX",
+    "name": "T. Rowe Price Global Stock Fund",
+    "family": "T. Rowe Price",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Actively managed global fund: at least 80% in stocks, typically in at least five countries including the U.S., with at least 25% in foreign issuers; developed and, to a lesser extent, emerging markets.",
+    "expense_ratio": 0.8,
+    "minimum": 2500,
+    "inception": 1995,
+    "best_for": "Investors who want one actively managed fund covering U.S. and foreign stocks",
+    "editorial": [
+      "T. Rowe Price Global Stock Fund normally invests at least 80% of net assets in stocks. It typically invests in at least five countries, including the U.S., and keeps at least 25% of net assets in foreign issuers, with the foreign share moving with the adviser's view of opportunities overseas. It aims to be broadly diversified across industries in developed and, to a lesser extent, emerging markets. The Investor Class dates to December 29, 1995.",
+      "The Investor Class costs 0.80% a year, about $80 per $10,000, with a $2,500 minimum ($1,000 for IRAs and certain other accounts). There is no sales load or 12b-1 fee; T. Rowe Price notes a $20 annual account fee, subject to certain exceptions and account minimums. The I Class (TRGLX) costs 0.66% but requires $500,000.",
+      "A global index fund does the same job for a fraction of the cost: Vanguard Total World Stock Index Admiral (VTWAX) is 0.09%. Vanguard Global Equity (VHGEX) is a cheaper active global fund at 0.38%."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "VHGEX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028397/gls-497k_122326.htm"
+  },
+  {
+    "ticker": "TRIGX",
+    "name": "T. Rowe Price International Value Equity Fund",
+    "family": "T. Rowe Price",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in equity securities of companies with value characteristics (per a third-party value index or data provider), outside the U.S.",
+    "expense_ratio": 0.81,
+    "minimum": 2500,
+    "inception": 1998,
+    "best_for": "Investors who want an actively managed international value fund at a mid-range fee",
+    "editorial": [
+      "T. Rowe Price International Value Equity Fund normally invests at least 80% of net assets in equity securities of companies with value characteristics, meaning companies represented in an appropriate third-party value-oriented index or classified as value by a third-party data provider. Equity securities include common and preferred stocks and depositary receipts. The Investor Class dates to December 21, 1998.",
+      "The Investor Class costs 0.81% a year, about $81 per $10,000, with a $2,500 minimum ($1,000 for IRAs and certain other accounts). There is no sales load or 12b-1 fee; T. Rowe Price notes a $20 annual account fee, subject to certain exceptions and account minimums. The I Class (TRTIX) costs 0.68% but requires $500,000.",
+      "A broad international index fund costs much less: Fidelity International Index (FSPSX) is 0.035%. Among active value options, Vanguard International Value (VTRIX) costs 0.36%."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "VTRIX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028381/igi-497k_122326.htm"
   }
 ]

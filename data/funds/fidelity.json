@@ -2710,5 +2710,104 @@
     "added": "2026-12-27",
     "verified": "2026-12-27",
     "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000121/filing12074.htm"
+  },
+  {
+    "ticker": "FSAHX",
+    "name": "Fidelity Short Duration High Income Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: normally at least 80% in below-investment-grade debt; invests primarily in income-producing debt, preferred stocks and convertibles.",
+    "expense_ratio": 0.72,
+    "minimum": 0,
+    "inception": 2013,
+    "best_for": "Investors who want high-yield bond income with a shorter-duration focus and accept junk-bond credit risk",
+    "editorial": [
+      "Fidelity Short Duration High Income Fund seeks a high level of current income and may also seek capital appreciation. It normally invests primarily in income-producing debt securities, preferred stocks and convertible securities, and keeps at least 80% of assets in below-investment-grade debt, meaning bonds rated below BBB- or unrated bonds Fidelity judges comparable. Fidelity's fund materials give the start date as November 5, 2013.",
+      "The fee is 0.72% a year, about $72 per $10,000, with no purchase minimum and no 12b-1 fee.",
+      "This is a junk-bond fund, so expect it to fall when credit markets get nervous, even with a shorter-duration focus. If you want high-yield exposure for less, Vanguard High-Yield Corporate Admiral (VWEAX) costs 0.12% and the Investor Shares (VWEHX) 0.22%."
+    ],
+    "alternatives": [
+      "VWEAX",
+      "VWEHX",
+      "SPHIX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000123/filing12074.htm"
+  },
+  {
+    "ticker": "FSHCX",
+    "name": "Fidelity Select Health Care Services Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: normally at least 80% in companies principally engaged in owning or managing hospitals, nursing homes, HMOs and other health care service providers.",
+    "expense_ratio": 0.67,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who want a concentrated bet on health care services companies such as insurers, HMOs and facility operators",
+    "editorial": [
+      "Fidelity Select Health Care Services Portfolio normally keeps at least 80% of assets in companies principally engaged in the ownership or management of hospitals, nursing homes, health maintenance organizations and other companies that deliver health care services. The prospectus says that can include facility operators, HMOs and other managed plans, other providers and service companies, and distributors and wholesalers of health care products. Fidelity gives the start date as June 30, 1986.",
+      "The fee is 0.67% a year, about $67 per $10,000, with no purchase minimum and no 12b-1 fee.",
+      "This is a narrow slice of one sector, so it can swing hard on policy and reimbursement news. A broader health care fund costs less: Vanguard Health Care Admiral (VGHAX) is 0.27% and the Investor Shares (VGHCX) 0.33%; Fidelity Select Health Care (FSPHX) covers the whole sector for 0.62%."
+    ],
+    "alternatives": [
+      "VGHAX",
+      "VGHCX",
+      "FSPHX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000261/filing11573.htm"
+  },
+  {
+    "ticker": "FDEQX",
+    "name": "Fidelity Disciplined Equity Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in equities, mainly common stocks, with industry weights guided by the S&P 500; quantitative plus fundamental stock selection.",
+    "expense_ratio": 0.66,
+    "minimum": 0,
+    "inception": 1988,
+    "best_for": "Investors who want an actively managed, S&P 500-style core stock fund and accept a fee far above an index fund",
+    "editorial": [
+      "Fidelity Disciplined Equity Fund normally keeps at least 80% of assets in equity securities, primarily common stocks. It tries to reduce the effect of industry bets by considering each industry's weight in the S&P 500 when allocating across industries, then picks stocks using quantitative analysis of growth potential, valuation, liquidity and risk alongside fundamental research. It can buy U.S. and foreign stocks, growth or value. Fidelity gives the start date as December 28, 1988.",
+      "The fee is 0.66% a year, about $66 per $10,000, with no purchase minimum. The management fee is performance-adjusted: a basic fee moves up or down by as much as 0.20% based on the fund's results against the S&P 500.",
+      "Because the fund deliberately keeps its industry mix close to the S&P 500, the honest comparison is an S&P 500 index fund: Fidelity 500 Index (FXAIX) costs 0.015% and Vanguard 500 Index Admiral (VFIAX) 0.04%. The fund has to beat the index by roughly its fee just to match them."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "VFIAX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530925000321/filing10369.htm"
+  },
+  {
+    "ticker": "FCVSX",
+    "name": "Fidelity Convertible Securities Fund",
+    "family": "Fidelity",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed: normally at least 80% in convertible securities (bonds and preferreds convertible into common stock); may also hold common stocks; U.S. and foreign issuers.",
+    "expense_ratio": 0.64,
+    "minimum": 0,
+    "inception": 1987,
+    "best_for": "Investors who want a convertible-bond fund, a hybrid between stocks and bonds, from a no-minimum provider",
+    "editorial": [
+      "Fidelity Convertible Securities Fund normally keeps at least 80% of assets in convertible securities: bonds, preferred stocks and other securities that pay interest or dividends and can be converted into common stock. It may also own other securities, including common stocks, from U.S. and foreign issuers, chosen through fundamental analysis. Fidelity gives the start date as January 5, 1987.",
+      "The fee is 0.64% a year, about $64 per $10,000, with no purchase minimum. The management fee is performance-adjusted, moving up or down by as much as 0.15% based on results against the ICE BofA All US Convertibles Index.",
+      "Convertibles behave partly like stocks and partly like bonds, so the fund can fall sharply in a stock sell-off. There is no convertible index fund on this site; if what you really want is a stock-and-bond mix, Vanguard Balanced Index Admiral (VBIAX) costs 0.07% and Vanguard Wellington (VWELX) 0.24%."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VWELX",
+      "FBALX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/708191/000070819126000020/filing10695.htm"
   }
 ]

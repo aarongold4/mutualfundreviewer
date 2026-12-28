@@ -2015,164 +2015,308 @@
   {
    "ticker": "FSAHX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "FSHCX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "FDEQX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "PRJPX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "PRISX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "BGRFX",
    "family_hint": "Baron",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "BSCFX",
    "family_hint": "Baron",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "PRILX",
    "family_hint": "Parnassus",
-   "status": "pending",
-   "note": "lead added 2026-12-26"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "VFIJX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "VUSUX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "VFIUX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "VSGDX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "VPALX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "VNJTX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "VCITX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "PFPWX",
    "family_hint": "Parnassus",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "PRGSX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "TRAIX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "skipped",
+   "note": "skipped 2026-12-28: 497K (Mar 1, 2026) says T. Rowe Price Capital Appreciation Fund is currently closed to new investors and new accounts, subject to certain exceptions. https://www.sec.gov/Archives/edgar/data/793347/000199937126004314/caf-497k_030126.htm"
   },
   {
    "ticker": "VGWLX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "VMNFX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "skipped",
+   "note": "skipped 2026-12-28: verified (1.95% incl. 1.75% short-dividend expense, $50,000 min, 1998) but market-neutral long/short fits no site category; needs an editorial decision on an 'Alternative' category. https://www.sec.gov/Archives/edgar/data/1409957/000140995726000023/f44872d1.htm"
   },
   {
    "ticker": "FCVSX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "OAKWX",
    "family_hint": "Oakmark",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "GABAX",
    "family_hint": "Gabelli",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "TWVLX",
    "family_hint": "American Century",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "AULGX",
    "family_hint": "Ave Maria",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "skipped",
+   "note": "skipped 2026-12-28: lead mismatch. AULGX is American Century Ultra Fund R5 Class (a retirement-plan share class), not an Ave Maria fund. https://www.sec.gov/Archives/edgar/data/100334/000010033426000069/acmf08012615cultra497k.htm"
   },
   {
    "ticker": "TRIGX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-27"
+   "status": "added",
+   "note": "added 2026-12-28 (verified against issuer filing)"
   },
   {
    "ticker": "DGAGX",
    "family_hint": "BNY Mellon",
    "status": "pending",
-   "note": "lead added 2026-12-27"
+   "note": "pending: 497K (May 1, 2026) confirms 0.88% and $2,500, but Investor share inception not stated in filings and BNY fact sheet unreadable; fund renames to BNY Appreciation Fund on Jan 1, 2027 (Nov 4, 2026 supplement). Retry next run."
+  },
+  {
+   "ticker": "VMVFX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "VBINX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "VGSIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "VMGRX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "FSRRX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "FGRIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "FFNOX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "FIUIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "FCSRX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "FOCKX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "FSLEX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "FGILX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "PRIHX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "TRSGX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "PRNIX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "PRSNX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "PRINX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "WOGSX",
+   "family_hint": "White Oak",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "MGVAX",
+   "family_hint": "MFS",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "JMCVX",
+   "family_hint": "Janus Henderson",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "ARTQX",
+   "family_hint": "Artisan",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "VALSX",
+   "family_hint": "Value Line",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "BUFSX",
+   "family_hint": "Buffalo",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
+  },
+  {
+   "ticker": "JAMRX",
+   "family_hint": "Janus Henderson",
+   "status": "pending",
+   "note": "lead added 2026-12-28"
   }
  ]
 }

@@ -1848,5 +1848,179 @@
     "added": "2026-12-27",
     "verified": "2026-12-27",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1135300/000089418926021441/ck0001135300-20260727.htm"
+  },
+  {
+    "ticker": "BGRFX",
+    "name": "Baron Generational Growth Fund (Retail Shares)",
+    "family": "Baron",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: primarily U.S. small-sized growth companies (up to the largest Russell 2000 Growth stock at reconstitution when bought); long holding periods, may keep adding to holdings that have grown larger. Formerly Baron Growth Fund.",
+    "expense_ratio": 1.6,
+    "minimum": 2000,
+    "inception": 1994,
+    "best_for": "Investors who want Baron's long-holding small-growth approach and accept a high fee and 12b-1 charge",
+    "editorial": [
+      "Baron Generational Growth Fund, called Baron Growth Fund until June 1, 2026, invests primarily in equity securities of U.S. small-sized growth companies, defined as companies no larger at purchase than the largest stock in the Russell 2000 Growth Index at reconstitution. The adviser looks for businesses with significant growth opportunities, durable competitive advantages, exceptional management and attractive valuations. Because it holds for the long term, a large share of the fund can sit in companies that have since outgrown that size limit, and the fund may keep adding to them. The Retail Shares date to December 31, 1994.",
+      "The Retail Shares cost 1.60% a year, about $160 per $10,000, with a $2,000 minimum. That figure is the restated total from a February 26, 2026 supplement, after the fund entered a committed line of credit: 1.00% management fee, 0.25% 12b-1 fee, 0.05% operating expenses and 0.30% interest expense. The Institutional Shares cost 1.34% but require $1,000,000.",
+      "That's one of the highest fees on this site, and a fund that lets winners grow past small-cap size may not behave like a small-cap fund. A small-cap growth index fund costs a tiny fraction: Fidelity Small Cap Growth Index (FECGX) is 0.05% and Vanguard Morningstar Small-Cap Growth Index Admiral (VSGAX) 0.07%."
+    ],
+    "alternatives": [
+      "FECGX",
+      "VSGAX",
+      "VEXRX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/810902/000119312526076976/d944999d497k.htm"
+  },
+  {
+    "ticker": "BSCFX",
+    "name": "Baron Small Cap Fund (Retail Shares)",
+    "family": "Baron",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in U.S. small-sized growth companies (up to the larger of the biggest Russell 2000 Growth stock or the bottom 25% of the U.S. market by cap); up to 20% may be holdings that have outgrown that range.",
+    "expense_ratio": 1.32,
+    "minimum": 2000,
+    "inception": 1997,
+    "best_for": "Investors who want an actively managed small-cap growth fund and accept a high fee including a 12b-1 charge",
+    "editorial": [
+      "Baron Small Cap Fund keeps at least 80% of net assets in equity securities of U.S. small-sized growth companies. Under strategy language Baron adopted in June 2026, small-sized means market caps up to the largest stock in the Russell 2000 Growth Index at reconstitution or the largest stock in the bottom 25% of the U.S. equity market by market cap, whichever is larger. The adviser looks for strong growth prospects, competitive advantages, exceptional management and attractive valuations, and up to 20% of net assets can be in holdings that have since grown beyond that range. The Retail Shares date to September 30, 1997.",
+      "The Retail Shares cost 1.32% a year, about $132 per $10,000, including a 0.25% 12b-1 fee, with a $2,000 minimum. The Institutional Shares cost 1.06% but require $1,000,000.",
+      "Small-cap growth index funds cost far less: Fidelity Small Cap Growth Index (FECGX) is 0.05% and Vanguard Morningstar Small-Cap Growth Index Admiral (VSGAX) 0.07%. Vanguard Explorer Admiral (VEXRX) is an actively managed small-growth alternative at 0.28%."
+    ],
+    "alternatives": [
+      "FECGX",
+      "VSGAX",
+      "VEXRX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/810902/000119312526271999/d73976d497k.htm"
+  },
+  {
+    "ticker": "PRILX",
+    "name": "Parnassus Core Equity Fund (Institutional Shares)",
+    "family": "Parnassus",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed, primarily large-cap: at least 80% in equities, with at least 65% of total assets normally in dividend- or interest-paying equities; sustainability factors in the analysis.",
+    "expense_ratio": 0.61,
+    "minimum": 100000,
+    "inception": 2006,
+    "best_for": "Investors with $100,000+ who want the Parnassus Core Equity approach at its lower institutional fee",
+    "editorial": [
+      "Parnassus Core Equity Fund seeks both capital appreciation and current income. It keeps at least 80% of net assets in equity securities and normally at least 65% of total assets in equities that pay interest or dividends; the rest can go to non-dividend payers and cash equivalents. It is primarily a large-cap fund, normally holding more than half its net assets in companies larger than the median market cap of the Russell 1000 Index, with smaller amounts in small and mid caps. Parnassus's fact sheet gives the Institutional Shares inception as April 28, 2006.",
+      "The Institutional Shares cost 0.61% a year, about $61 per $10,000, with a $100,000 minimum. Parnassus has contractually capped Institutional Shares expenses at 0.61% through at least May 1, 2027. The Investor Shares (PRBLX) cost 0.81% after reimbursement, with a $2,000 minimum.",
+      "For a large-cap core fund, the yardstick is an S&P 500 index fund: Fidelity 500 Index (FXAIX) costs 0.015% and Vanguard 500 Index Admiral (VFIAX) 0.04%. This one makes sense only if you specifically want Parnassus's stock picking and its sustainability lens."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "VFIAX",
+      "PRBLX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/747546/000119312526410589/d317191d497.htm"
+  },
+  {
+    "ticker": "PFPWX",
+    "name": "Parnassus Value Equity Fund (Institutional Shares)",
+    "family": "Parnassus",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed, primarily large-cap: at least 80% in equities of undervalued, financially sound companies with long-term prospects, with sustainability factors in the analysis.",
+    "expense_ratio": 0.65,
+    "minimum": 100000,
+    "inception": 2015,
+    "best_for": "Investors with $100,000+ who want Parnassus's large-cap value approach at its lower institutional fee",
+    "editorial": [
+      "Parnassus Value Equity Fund puts at least 80% of net assets in stocks of companies the adviser believes are undervalued but have good long-term prospects. It is primarily a large-cap fund, normally holding more than half its net assets in large, well-established companies, with smaller amounts in small and mid caps and foreign stocks. Parnassus's fact sheet gives the Institutional Shares inception as April 30, 2015.",
+      "The Institutional Shares cost 0.65% a year after an expense reimbursement, about $65 per $10,000; before reimbursement the total is 0.72%. The adviser has contractually agreed to cap Institutional Shares expenses at 0.65% through at least May 1, 2027. The minimum is $100,000. The Investor Shares (PARWX) cost 0.88% with a $2,000 minimum.",
+      "Plain large-value index funds cost far less: Fidelity Large Cap Value Index (FLCOX) is 0.035% and Vanguard Morningstar Value Index Admiral (VVIAX) 0.05%. Vanguard Windsor Admiral (VWNEX) offers active value management for 0.18%."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VWNEX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/747546/000119312526410589/d317191d497.htm"
+  },
+  {
+    "ticker": "OAKWX",
+    "name": "Oakmark Global Select Fund (Investor)",
+    "family": "Oakmark",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Actively managed, concentrated global fund: typically 20 to 30 U.S. and non-U.S. holdings in at least three countries, usually at least 40% outside the U.S.; non-diversified.",
+    "expense_ratio": 1.11,
+    "minimum": 0,
+    "inception": 2006,
+    "best_for": "Investors who want a concentrated, value-minded global stock fund and accept a high fee and big single-stock bets",
+    "editorial": [
+      "Oakmark Global Select Fund invests primarily in common stocks of U.S. and non-U.S. companies in at least three countries. It is non-diversified and typically owns only 20 to 30 issuers, so a few holdings, regions or sectors can drive results. It normally keeps at least 40% of total assets outside the U.S. (at least 30% if the adviser sees non-U.S. opportunities as less favorable), with no geographic limits and room for emerging markets. The prospectus traces the Investor Class record to October 2, 2006.",
+      "The Investor Class costs 1.11% a year, about $111 per $10,000, including a 0.20% shareholder service plan fee. Oakmark lists no initial minimum for Investor Class shares, and there is no sales load or 12b-1 fee.",
+      "With only 20 to 30 stocks, expect returns that look nothing like a world index for long stretches. Vanguard Total World Stock Index Admiral (VTWAX) covers the global market for 0.09%, and Vanguard Global Equity (VHGEX) is a broader active option at 0.38%."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "VHGEX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/872323/000110465926038913/tm269735d11_497k.htm"
+  },
+  {
+    "ticker": "GABAX",
+    "name": "The Gabelli Asset Fund (Class AAA)",
+    "family": "Gabelli",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed: primarily common and preferred stocks trading at a significant discount to the managers' estimate of private market value; at least 80% in exchange-listed stocks; up to 25% non-U.S.",
+    "expense_ratio": 1.35,
+    "minimum": 1000,
+    "inception": 1986,
+    "best_for": "Investors who specifically want Gabelli's private-market-value stock picking and accept a high fee with a 12b-1 charge",
+    "editorial": [
+      "The Gabelli Asset Fund invests primarily in common and preferred stocks, looking for companies that sell at a significant discount to the managers' estimate of their private market value, meaning what informed buyers would pay for the whole business. The fund says it strives for a 10% real rate of return, keeps at least 80% of assets in exchange-listed stocks, and can put up to 25% of total assets in non-U.S. issuers. The prospectus dates the fund to January 22, 1986.",
+      "Class AAA costs 1.35% a year, about $135 per $10,000, including a 0.25% 12b-1 fee. The minimum is $1,000 ($250 for IRAs and Coverdell accounts), and shares sold within seven days pay a 2.00% redemption fee. Class I costs 1.10% but has its own eligibility requirements.",
+      "That fee is hard to justify against index funds: Fidelity Large Cap Value Index (FLCOX) costs 0.035% and Vanguard Morningstar Value Index Admiral (VVIAX) 0.05%. Vanguard Windsor Admiral (VWNEX) is an active value fund at 0.18%."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VWNEX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/783898/000182912626004270/gaf_497k.htm"
+  },
+  {
+    "ticker": "TWVLX",
+    "name": "American Century Value Fund (Investor)",
+    "family": "American Century",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in value companies of any size (by third-party value index membership, below-median valuation ratios, or dividends); held until price reaches the managers' fair-value estimate.",
+    "expense_ratio": 0.94,
+    "minimum": 2500,
+    "inception": 1993,
+    "best_for": "Investors who want an actively managed value fund and accept a fee well above a value index fund",
+    "editorial": [
+      "American Century Value Fund looks for companies of all sizes whose stock price may not reflect their value, buys them, and holds each until the price reaches or passes what the managers believe is fair value. At least 80% of net assets go to value companies, which the fund defines as stocks in a third-party value index, stocks with price-to-book, price-to-cash-flow, price-to-earnings or EV-to-EBITDA ratios below the median of a broad market index, stocks with an above-median book-to-market ratio, or dividend payers. The Investor Class dates to September 1, 1993.",
+      "The Investor Class costs 0.94% a year after a fee waiver, about $94 per $10,000; before the waiver the total is 0.99%. American Century expects the waiver to continue until July 31, 2027. The minimum is $2,500 ($1,000 for IRAs and Coverdell accounts).",
+      "Value index funds cost a fraction of that: Fidelity Large Cap Value Index (FLCOX) is 0.035% and Vanguard Morningstar Value Index Admiral (VVIAX) 0.05%. Vanguard Windsor Admiral (VWNEX) offers active value management for 0.18%."
+    ],
+    "alternatives": [
+      "FLCOX",
+      "VVIAX",
+      "VWNEX"
+    ],
+    "added": "2026-12-28",
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/908186/000090818626000035/valuefundsummary.htm"
   }
 ]
