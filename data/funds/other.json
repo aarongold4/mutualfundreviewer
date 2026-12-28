@@ -91,7 +91,7 @@
       "DODIX",
       "MWTRX"
     ],
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526321531/d78854d497k.htm"
   },
   {
@@ -114,7 +114,7 @@
       "PTTRX",
       "VBTLX"
     ],
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526321564/d133330d497k.htm"
   },
   {
@@ -137,7 +137,7 @@
       "DODIX",
       "PTTRX"
     ],
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1028621/000119312526323210/d111195d497k.htm"
   },
   {
@@ -229,7 +229,7 @@
       "CWGIX",
       "FPACX"
     ],
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/906352/000093041326001687/c116332_497-ixbrl.htm"
   },
   {
@@ -370,7 +370,7 @@
     "status": "merged",
     "status_note": "On October 16, 2026, Sequoia Fund was reorganized into the Sequoia ETF (ticker SEQ, NYSE Arca), approved by stockholders on July 27, 2026. SEQUX mutual fund shares no longer exist; the expense ratio and minimum shown are from the fund's last prospectus (May 1, 2026). The ETF's prospectus lists a 0.99% unitary fee.",
     "status_source": "https://www.sec.gov/Archives/edgar/data/1518042/000158064226006930/sequoia497k.htm",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/89043/000110465926050158/tm266960-3_497k.htm"
   },
   {
@@ -1191,7 +1191,7 @@
       "RPMGX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526025079/d810239d497k.htm"
   },
   {
@@ -1216,7 +1216,7 @@
       "ABALX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526025075/d810227d497k.htm"
   },
   {
@@ -1240,7 +1240,7 @@
       "PRGTX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526025073/d819955d497k.htm"
   },
   {
@@ -1265,7 +1265,7 @@
       "VAIPX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/810893/000119312526321588/d165781d497k.htm"
   },
   {
@@ -1291,7 +1291,7 @@
       "MWTRX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1028621/000119312526323210/d111195d497k.htm"
   },
   {
@@ -1316,8 +1316,8 @@
       "SWISX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/793769/000119312526072303/d87967d485bpos.htm"
+    "verified": "2026-12-28",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/793769/000119312526078671/d32398d497k.htm"
   },
   {
     "ticker": "RYPNX",
@@ -1341,7 +1341,7 @@
       "VSIAX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/709364/000094937726000042/g116515b_rof-isi.htm"
   },
   {
@@ -1366,7 +1366,7 @@
       "VFIAX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/71701/000007170126000107/f05dnyvfsummary_html.htm"
   },
   {
@@ -1391,7 +1391,7 @@
       "DODGX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/806636/000158064226002839/longleafpartnersfund497k.htm"
   },
   {
@@ -1441,7 +1441,7 @@
       "VIGAX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/766285/000121390026103989/ea0306029-04_497k.htm"
   },
   {
@@ -1467,7 +1467,7 @@
       "VHYAX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/766285/000121390026103982/ea0306029-03_497k.htm"
   },
   {
@@ -1493,7 +1493,7 @@
       "VMVAX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/891160/000158064226002774/schwartz_485b.htm"
   },
   {
@@ -1518,7 +1518,7 @@
       "VFIAX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/857114/000003014626000085/c497k.htm"
   },
   {
@@ -1569,7 +1569,7 @@
       "VSGAX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/869351/000199937126016976/bcsix-497k_072926.htm"
   },
   {
