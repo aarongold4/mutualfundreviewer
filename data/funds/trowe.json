@@ -43,7 +43,7 @@
       "FBGRX",
       "FCNTX"
     ],
-    "verified": "2026-12-24",
+    "verified": "2026-12-29",
     "source_url": "https://www.sec.gov/Archives/edgar/data/902259/000199937126004311/bcg-497k_030126.htm"
   },
   {
@@ -180,7 +180,7 @@
       "FBIFX",
       "SWYGX"
     ],
-    "verified": "2026-12-24",
+    "verified": "2026-12-29",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016120/rpd-497k_080126.htm"
   },
   {
@@ -203,7 +203,7 @@
       "FIPFX",
       "SWYMX"
     ],
-    "verified": "2026-12-24",
+    "verified": "2026-12-29",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1177017/000199937126016124/rpl-497k_080126.htm"
   },
   {
@@ -1003,7 +1003,7 @@
       "VGSLX"
     ],
     "added": "2026-12-24",
-    "verified": "2026-12-24",
+    "verified": "2026-12-29",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1046404/000199937126004339/ref_497k-030126.htm"
   },
   {
