@@ -2022,5 +2022,149 @@
     "added": "2026-12-28",
     "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/908186/000090818626000035/valuefundsummary.htm"
+  },
+  {
+    "ticker": "WOGSX",
+    "name": "White Oak Select Growth Fund",
+    "family": "Oak Associates",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed, concentrated: generally 20 to 30 common stocks of large U.S. companies (over $50 billion or benchmark-sized) with above-average growth potential at attractive prices.",
+    "expense_ratio": 0.9,
+    "minimum": 2000,
+    "inception": 1992,
+    "best_for": "Investors who want a concentrated, low-turnover large-cap growth portfolio and accept big single-stock bets",
+    "editorial": [
+      "White Oak Select Growth Fund invests primarily in common stocks of established large U.S. companies, generally holding between 20 and 30 stocks. The adviser, Oak Associates, looks for companies it believes have above-average growth potential at attractive prices, starting from a top-down view of sectors and industries, and aims to keep turnover low. It may also hold equity REITs, foreign stocks and ADRs to a lesser extent. The fund is the successor to the AIC White Oak Growth Stock Fund, whose inception was August 3, 1992.",
+      "The shares cost 0.90% a year, about $90 per $10,000, with a $2,000 minimum ($1,000 with an automatic investment plan). There is no 12b-1 fee in the fee table.",
+      "With only 20 to 30 stocks, results can diverge sharply from the market. Fidelity Large Cap Growth Index (FSPGX) costs 0.035% and Vanguard Morningstar Growth Index Admiral (VIGAX) 0.05%."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1050918/000158064226001349/white-oak_sumpro.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
+  },
+  {
+    "ticker": "JMCVX",
+    "name": "Janus Henderson Mid Cap Value Fund (Class T)",
+    "family": "Janus Henderson",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in equity securities of mid-cap companies (Russell Midcap Value Index range) with value characteristics.",
+    "expense_ratio": 0.8,
+    "minimum": 2500,
+    "inception": 1998,
+    "best_for": "Investors who want an actively managed mid-cap value fund through a brokerage account",
+    "editorial": [
+      "Janus Henderson Mid Cap Value Fund normally invests at least 80% of net assets in equity securities of mid-cap companies with value characteristics. Mid-cap means within the 12-month market-cap range of the Russell Midcap Value Index, which the prospectus put at about $480 million to $79.64 billion as of June 30, 2026. Janus Henderson lists the fund's inception as August 12, 1998.",
+      "Class T costs 0.80% a year, about $80 per $10,000, with a $2,500 minimum for non-retirement accounts ($500 for certain tax-advantaged or UTMA accounts). It has no 12b-1 fee, and the management fee adjusts up or down with performance against the fund's benchmark.",
+      "A mid-cap value index fund costs a fraction of this: Fidelity Mid Cap Value Index (FIMVX) is 0.05% and Vanguard Morningstar Mid-Cap Value Index Admiral (VMVAX) 0.07%."
+    ],
+    "alternatives": [
+      "FIMVX",
+      "VMVAX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526434567/d187533d497k.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
+  },
+  {
+    "ticker": "ARTQX",
+    "name": "Artisan Mid Cap Value Fund (Investor)",
+    "family": "Artisan",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: diversified portfolio of medium-sized U.S. companies the team views as undervalued, financially sound and with attractive business economics.",
+    "expense_ratio": 1.18,
+    "minimum": 1000,
+    "inception": 2001,
+    "best_for": "Investors who want a fundamental, value-disciplined mid-cap manager and accept a high fee",
+    "editorial": [
+      "Artisan Mid Cap Value Fund builds a diversified portfolio of medium-sized U.S. companies using a fundamental process. The team looks for three things: attractive valuation (buying when the price falls toward the low end of its estimated value range), solid financial condition (acceptable debt and positive cash flow) and attractive business economics (cash-producing businesses). The prospectus dates the Investor Shares' record to March 28, 2001.",
+      "The Investor Shares cost 1.18% a year, about $118 per $10,000, with a $1,000 minimum to open an account and a $1,000 minimum balance. There is no sales load and no 12b-1 fee.",
+      "That is a steep fee for mid-cap value exposure. Fidelity Mid Cap Value Index (FIMVX) costs 0.05% and Vanguard Morningstar Mid-Cap Value Index Admiral (VMVAX) 0.07%."
+    ],
+    "alternatives": [
+      "FIMVX",
+      "VMVAX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/935015/000119312526032212/d84810d497k.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
+  },
+  {
+    "ticker": "VALSX",
+    "name": "Value Line Select Core Fund (Investor Class)",
+    "family": "Value Line",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed, quantitative: typically 30 to 70 U.S. stocks, mainly companies over $15 billion at purchase, chosen with a disciplined optimization process.",
+    "expense_ratio": 1.16,
+    "minimum": 1000,
+    "inception": 1956,
+    "best_for": "Investors who specifically want Value Line's quantitative stock selection and accept a high fee with a 12b-1 charge",
+    "editorial": [
+      "Value Line Select Core Fund (formerly Value Line Select Growth Fund) invests in a diversified core portfolio of U.S. stocks with favorable growth prospects, selected using a disciplined quantitative optimization process. It generally buys companies with market caps above $15 billion and holds 30 to 70 positions, though it can own companies of any size, including foreign ones. The process blends fundamental data with portfolio-construction techniques that weigh earnings quality, valuation, momentum and financial strength. The fund was incorporated in 1956.",
+      "The Investor Class costs 1.16% a year, about $116 per $10,000, including a 0.25% 12b-1 fee, with a $1,000 minimum. The Institutional Class (VILSX) costs 0.91% after a waiver but needs $100,000.",
+      "For core U.S. large-company exposure, Fidelity 500 Index (FXAIX) costs 0.015% and Vanguard 500 Index Admiral (VFIAX) 0.04%, a small fraction of this fee."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "VFIAX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/102767/000110465926075604/tm2615951d6_497k.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
+  },
+  {
+    "ticker": "BUFSX",
+    "name": "Buffalo Small Cap Growth Fund (Investor Class)",
+    "family": "Buffalo",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in equity securities of small-cap growth companies (Russell 2000 Growth Index market-cap range).",
+    "expense_ratio": 0.99,
+    "minimum": 2500,
+    "inception": 1998,
+    "best_for": "Investors who want an actively managed small-cap growth fund with no sales load",
+    "editorial": [
+      "Buffalo Small Cap Growth Fund normally invests at least 80% of net assets in equity securities of small-cap growth companies. The adviser, Kornitzer Capital Management, defines small caps by the Russell 2000 Growth Index's market-cap range ($15.8 million to $14.2 billion as of June 30, 2026) and growth companies as those in the Russell 3000 Growth Index or showing faster-than-economy growth in earnings, sales or cash flow. The prospectus refers to the fund's inception in 1998.",
+      "The Investor Class costs 0.99% a year, about $99 per $10,000, including a 0.12% shareholder servicing fee that the prospectus says may rise to 0.15%. The minimum is $2,500 ($250 for IRAs and UTMA/UGMA accounts). There is no sales load and no 12b-1 fee.",
+      "Small-cap growth index funds cost far less: Fidelity Small Cap Growth Index (FECGX) is 0.05% and Vanguard Morningstar Small-Cap Growth Index Admiral (VSGAX) 0.07%."
+    ],
+    "alternatives": [
+      "FECGX",
+      "VSGAX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1135300/000089418926021441/ck0001135300-20260727.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
+  },
+  {
+    "ticker": "JAMRX",
+    "name": "Janus Henderson Research Fund (Class T)",
+    "family": "Janus Henderson",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed, nondiversified: common stocks of any size and style, built from the central research team's high-conviction ideas.",
+    "expense_ratio": 0.96,
+    "minimum": 2500,
+    "inception": 1993,
+    "best_for": "Investors who want Janus Henderson's analyst-driven stock picks in one fund",
+    "editorial": [
+      "Janus Henderson Research Fund invests primarily in common stocks of companies of any size, from large established firms to smaller emerging growth companies. Its holdings represent the high-conviction ideas of the adviser's equity research analysts across market caps and styles, based on bottom-up fundamental research, quantitative modeling and valuation analysis. The fund is nondiversified, so it can take larger positions in fewer stocks. Janus Henderson lists the fund's inception as May 3, 1993.",
+      "Class T costs 0.96% a year, about $96 per $10,000, with a $2,500 minimum for non-retirement accounts ($500 for certain tax-advantaged or UTMA accounts). It has no 12b-1 fee, and the management fee adjusts up or down with performance against the fund's benchmark.",
+      "For broad U.S. stock exposure, Fidelity 500 Index (FXAIX) costs 0.015% and Vanguard 500 Index Admiral (VFIAX) 0.04%."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "VFIAX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526025089/d810223d497k.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
   }
 ]

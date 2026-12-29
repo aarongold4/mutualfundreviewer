@@ -2809,5 +2809,102 @@
     "added": "2026-12-28",
     "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/708191/000070819126000020/filing10695.htm"
+  },
+  {
+    "ticker": "FSRRX",
+    "name": "Fidelity Strategic Real Return Fund",
+    "family": "Fidelity",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed real-return mix: neutral 25% inflation-protected debt, 25% floating-rate loans, 30% commodity-linked investments, 20% REITs and real estate.",
+    "expense_ratio": 0.7,
+    "minimum": 0,
+    "inception": 2005,
+    "best_for": "Investors who want one fund aimed at inflation protection across TIPS, loans, commodities and real estate",
+    "editorial": [
+      "Fidelity Strategic Real Return Fund seeks real return, meaning total return after the expected impact of inflation. It spreads assets across four categories using a neutral mix of about 25% inflation-protected debt securities, 25% floating-rate loans (including high-yield, or junk, debt), 30% commodity-linked derivatives and related investments, and 20% REITs and other real estate investments. It can invest in domestic and foreign issuers and uses Fidelity's central funds. Fidelity gives the fund's inception date as September 7, 2005.",
+      "The retail class costs 0.70% a year after a contractual reimbursement (0.75% before it), about $70 per $10,000. There is no purchase minimum, no sales load and no 12b-1 fee.",
+      "Commodities and junk-rated loans make this far bumpier than a plain TIPS fund. If inflation protection is the main goal, Fidelity Inflation-Protected Bond Index (FIPDX) costs 0.05% and Vanguard Inflation-Protected Securities Admiral (VAIPX) costs 0.10%."
+    ],
+    "alternatives": [
+      "FIPDX",
+      "VAIPX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000881/filing13575.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
+  },
+  {
+    "ticker": "FGRIX",
+    "name": "Fidelity Growth & Income Portfolio",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in a combination of growth-company stocks and income-producing securities, with a majority in dividend-paying common stocks; may hold bonds including lower-quality debt.",
+    "expense_ratio": 0.51,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who want an actively managed, dividend-minded large-company fund with no minimum",
+    "editorial": [
+      "Fidelity Growth & Income Portfolio normally invests at least 80% of assets in a combination of growth-company stocks and income-producing securities. It normally keeps a majority of assets in common stocks, focusing on those that pay current dividends and show potential for capital appreciation, and it can also own bonds, including lower-quality debt. Fidelity gives the fund's inception date as December 30, 1985.",
+      "It costs 0.51% a year, about $51 per $10,000. There is no purchase minimum, no sales load and no 12b-1 fee.",
+      "For broad large-company exposure, Fidelity 500 Index (FXAIX) costs 0.015% and Vanguard 500 Index Admiral (VFIAX) 0.04%. If dividends are the draw, Vanguard High Dividend Yield Index Admiral (VHYAX) is 0.08%."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "VFIAX",
+      "VHYAX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000237/filing13117.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
+  },
+  {
+    "ticker": "FIUIX",
+    "name": "Fidelity Telecom and Utilities Fund",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in telecommunications services and utility companies (electric, gas, water, cable, telecom).",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1987,
+    "best_for": "Investors who want a utilities-and-telecom stock fund with no minimum and accept sector concentration",
+    "editorial": [
+      "Fidelity Telecom and Utilities Fund normally invests at least 80% of assets in securities of telecommunications services companies and utility companies, which can include businesses providing electricity, gas, water, cable television, radio, telecommunications or sanitary services. Fidelity gives the fund's inception date as November 27, 1987.",
+      "It costs 0.68% a year, about $68 per $10,000. The management fee is performance-based: it can move up or down by as much as 0.15% depending on results against the Russell 3000 Telecom and Utilities Select Index. There is no purchase minimum, no sales load and no 12b-1 fee.",
+      "A sector fund is a narrow bet, not a core holding; most investors already own these companies through a broad index fund like Fidelity 500 Index (FXAIX, 0.015%). Fidelity Select Utilities Portfolio (FSUTX) is a close sibling at 0.64%."
+    ],
+    "alternatives": [
+      "FSUTX",
+      "FXAIX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000074/filing11216.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
+  },
+  {
+    "ticker": "FSLEX",
+    "name": "Fidelity Environment and Alternative Energy Fund",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed thematic fund: at least 80% in companies tied to alternative and renewable energy, energy efficiency, pollution control, water infrastructure, waste and recycling, or other environmental services.",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1989,
+    "best_for": "Investors who want a concentrated environmental and clean-energy stock fund with no minimum",
+    "editorial": [
+      "Fidelity Environment and Alternative Energy Fund normally invests at least 80% of assets in companies principally engaged in alternative and renewable energy, energy efficiency, pollution control, water infrastructure, waste and recycling technologies, or other environmental support services. Examples in the prospectus include solar, wind, biofuels, hydropower, geothermal and power storage, energy-efficient building products, and fuel-efficient and electric vehicles. Fidelity gives the fund's inception date as June 29, 1989.",
+      "It costs 0.68% a year, about $68 per $10,000. There is no purchase minimum, no sales load and no 12b-1 fee.",
+      "A thematic fund like this can swing hard with policy and commodity cycles and should be a small satellite holding, if any. For a core stock holding, Fidelity 500 Index (FXAIX) costs 0.015%; Fidelity Select Utilities Portfolio (FSUTX) at 0.64% is the nearest sector sibling on this site."
+    ],
+    "alternatives": [
+      "FSUTX",
+      "FXAIX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000243/filing11573.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
   }
 ]

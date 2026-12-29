@@ -3390,5 +3390,53 @@
     "added": "2026-12-28",
     "verified": "2026-12-28",
     "source_url": "https://www.sec.gov/Archives/edgar/data/52848/000119312526502501/f46919d1.htm"
+  },
+  {
+    "ticker": "VMVFX",
+    "name": "Vanguard Global Minimum Volatility Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Actively managed, quantitative: U.S. and foreign stocks chosen from the FTSE Global All Cap Index (USD Hedged) to minimize expected volatility; most currency exposure hedged to the dollar.",
+    "expense_ratio": 0.21,
+    "minimum": 3000,
+    "inception": 2013,
+    "best_for": "Investors who want global stocks with a smoother ride and most currency swings hedged away, at a low fee",
+    "editorial": [
+      "Vanguard Global Minimum Volatility Fund invests primarily in U.S. and foreign stocks expected to be less volatile than the global equity market. The advisor uses quantitative models across the securities in its benchmark, the FTSE Global All Cap Index (USD Hedged), to build a portfolio aiming for the lowest expected volatility within diversification and liquidity constraints. It generally hedges most of its foreign currency exposure back to the U.S. dollar using currency forward contracts. Vanguard lists the Investor Shares' inception as December 12, 2013.",
+      "The Investor Shares cost 0.21% a year, about $21 per $10,000, with a $3,000 minimum. There is no 12b-1 fee. The Admiral Shares (VMNVX) hold the same portfolio for 0.14% but need $50,000.",
+      "Low volatility is not the same as low risk: the fund can still lose money, and it will usually trail a rising market. If you just want global stock exposure, Vanguard Total World Stock Index Admiral (VTWAX) costs 0.09%. If you can meet the $50,000 minimum, VMNVX is the cheaper way into this exact strategy."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "VMNVX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1004655/000119312526077520/f44021d1.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
+  },
+  {
+    "ticker": "VMGRX",
+    "name": "Vanguard Mid-Cap Growth Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in common stocks of mid-size companies (sized by the Russell Midcap Growth Index range), chosen for the best growth prospects.",
+    "expense_ratio": 0.33,
+    "minimum": 3000,
+    "inception": 1997,
+    "best_for": "Investors who want active mid-cap growth management at a below-average fee",
+    "editorial": [
+      "Vanguard Mid-Cap Growth Fund normally invests at least 80% of net assets in common stocks of mid-size companies, defined by the market-cap range of the Russell Midcap Growth Index (up to the larger of that index's biggest stock or the 100th-largest U.S. company in the Russell 3000). The advisor picks the mid-size companies it believes have the best prospects for future growth. Vanguard lists the fund's inception as December 31, 1997.",
+      "The Investor Shares cost 0.33% a year, about $33 per $10,000, with a $3,000 minimum and no 12b-1 fee. The prospectus reports portfolio turnover of 128% in the latest fiscal year, so expect plenty of trading inside the fund.",
+      "An index fund covers the same ground for much less: Vanguard Morningstar Mid-Cap Growth Index Admiral (VMGMX) is 0.07% and Fidelity Mid Cap Growth Index (FMDGX) is 0.05%. Pay the extra only if you specifically want active stock picking."
+    ],
+    "alternatives": [
+      "FMDGX",
+      "VMGMX"
+    ],
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1004655/000119312526077538/f44079d1.htm",
+    "added": "2026-12-29",
+    "verified": "2026-12-29"
   }
 ]
