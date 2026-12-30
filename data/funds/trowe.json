@@ -1474,5 +1474,104 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1447346/000199937126016135/snf-497k_080126.htm",
     "added": "2026-12-29",
     "verified": "2026-12-29"
+  },
+  {
+    "ticker": "TRLGX",
+    "name": "T. Rowe Price Large-Cap Growth Fund (I Class)",
+    "family": "T. Rowe Price",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed, nondiversified large-cap growth fund: at least 80% in large-cap companies with above-average earnings and cash-flow growth.",
+    "expense_ratio": 0.55,
+    "minimum": 500000,
+    "inception": 2001,
+    "best_for": "Retirement-plan participants or larger investors who want T. Rowe Price's large-cap growth strategy in its cheaper I Class",
+    "editorial": [
+      "T. Rowe Price Large-Cap Growth Fund normally invests at least 80% of net assets in large-cap companies with growth characteristics, meaning above-average earnings and cash-flow growth. It may hold a limited amount of private or recently public companies, and it is nondiversified, so a few stocks can carry a lot of weight. The I Class dates to October 31, 2001. A February 2026 supplement said Jon Friar would become sole portfolio manager on May 1, 2026.",
+      "The I Class costs 0.55%, about $55 a year per $10,000, with no load and no account fee. The stated minimum is $500,000, though the prospectus notes it is generally waived or reduced for investors coming through financial intermediaries and retirement plans.",
+      "The concentration and the manager change are the things to watch. Fidelity Large Cap Growth Index (FSPGX) costs 0.035% with no minimum, and Vanguard Morningstar Growth Index Admiral (VIGAX) costs 0.05%."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX",
+      "TRBCX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1012968/000199937126004333/lgn_497k-030126.htm"
+  },
+  {
+    "ticker": "PRXCX",
+    "name": "T. Rowe Price California Municipal Bond Fund",
+    "family": "T. Rowe Price",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed California municipal bond fund: at least 80% in bonds exempt from federal and California income taxes, mostly investment grade, any maturity.",
+    "expense_ratio": 0.59,
+    "minimum": 2500,
+    "inception": 1986,
+    "best_for": "California taxpayers who want an actively managed double-tax-free bond fund",
+    "editorial": [
+      "T. Rowe Price California Municipal Bond Fund (called California Tax-Free Bond Fund until August 1, 2026) normally invests at least 80% of net assets in municipal bonds whose income is exempt from both regular federal and California state income taxes. It buys mainly investment-grade bonds but may put up to 10% of total assets below investment grade, and it has no maturity limit. The Investor Class dates to September 15, 1986.",
+      "Total annual operating expenses are 0.59%, about $59 a year per $10,000. The minimum is $2,500. There is no load or 12b-1 fee, but the prospectus lists a $20 annual account fee, subject to certain exceptions and account minimums.",
+      "On a bond fund, 0.59% is a big bite out of the yield. Vanguard California Intermediate-Term Tax-Exempt Admiral (VCADX) and California Long-Term Tax-Exempt Admiral (VCLAX) each cost 0.09%."
+    ],
+    "alternatives": [
+      "VCADX",
+      "VCLAX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000795384/000199937126016626/cab-497k_080126.htm"
+  },
+  {
+    "ticker": "PRSMX",
+    "name": "T. Rowe Price Intermediate Municipal Bond Fund",
+    "family": "T. Rowe Price",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed national municipal bond fund: at least 80% in federally tax-exempt munis, weighted average effective maturity normally 3–10 years.",
+    "expense_ratio": 0.4,
+    "minimum": 2500,
+    "inception": 1993,
+    "best_for": "Taxable investors who want an intermediate national muni fund at T. Rowe Price",
+    "editorial": [
+      "T. Rowe Price Intermediate Municipal Bond Fund (called Summit Municipal Intermediate Fund until August 1, 2026) normally invests at least 80% of net assets in municipal bonds whose income is exempt from regular federal income tax. It keeps a weighted average effective maturity of three to ten years, holds mainly investment-grade bonds and may put up to 10% of total assets below investment grade. The Investor Class dates to October 29, 1993.",
+      "Net expenses are 0.40%, about $40 a year per $10,000, held there by a permanent contractual waiver. Before the waiver the cost is 0.43% under the current prospectus and 0.42% under the one taking effect January 1, 2027. The minimum is $2,500. There is no load, but there is a $20 annual account fee, subject to exceptions.",
+      "Vanguard Intermediate-Term Tax-Exempt Admiral (VWIUX) costs 0.09%, less than a quarter of this fund's fee."
+    ],
+    "alternatives": [
+      "VWIUX",
+      "FLTMX",
+      "PRTAX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000912029/000199937126028384/smt-497k_122326.htm"
+  },
+  {
+    "ticker": "TRAMX",
+    "name": "T. Rowe Price Africa & Middle East Fund",
+    "family": "T. Rowe Price",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Actively managed regional fund: at least 80% in companies in Africa and the Middle East, growth-oriented, with large South Africa and Saudi Arabia weights.",
+    "expense_ratio": 1.3,
+    "minimum": 2500,
+    "inception": 2007,
+    "best_for": "Investors who want a small, deliberate allocation to Africa and the Middle East",
+    "editorial": [
+      "T. Rowe Price Africa & Middle East Fund normally invests at least 80% of net assets in companies in Africa and the Middle East, mainly common stocks. It picks stocks bottom-up with a growth style and typically holds large positions in South Africa and Saudi Arabia. The Investor Class dates to September 4, 2007.",
+      "Net expenses are 1.30%, about $130 a year per $10,000. That depends on a contractual waiver that runs through December 31, 2027. Before the waiver the cost is 1.75% under the current prospectus and 1.71% under the one taking effect January 1, 2027. The minimum is $2,500. There is no load, but there is a $20 annual account fee, subject to exceptions.",
+      "This is a narrow regional bet with a high fee, and the cost would rise if the waiver were not renewed. For emerging-markets exposure, Fidelity Emerging Markets Index (FPADX) costs 0.075% and Vanguard Emerging Markets Stock Index Admiral (VEMAX) 0.13%."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX",
+      "PRMSX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028374/ame-497k_122326.htm"
   }
 ]

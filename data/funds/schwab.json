@@ -715,5 +715,30 @@
     "added": "2026-12-25",
     "verified": "2026-12-25",
     "source_url": "https://www.sec.gov/Archives/edgar/data/869365/000088454626000525/c497k.htm"
+  },
+  {
+    "ticker": "SWSCX",
+    "name": "Schwab Small-Cap Equity Fund",
+    "family": "Schwab",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed quantitative small-cap fund: at least 80% in stocks within the Russell 2000 market-cap range, selected with Schwab Equity Ratings and portfolio optimization.",
+    "expense_ratio": 1.09,
+    "minimum": 0,
+    "inception": 2003,
+    "best_for": "Schwab investors who specifically want a quantitative active small-cap fund",
+    "editorial": [
+      "Schwab Small-Cap Equity Fund normally invests at least 80% of net assets in small-cap stocks, meaning companies within the market-cap range of the Russell 2000 Index. It selects stocks with Schwab Equity Ratings and a portfolio-optimization process, aiming to beat that index with similar volatility. Schwab dates the fund to July 1, 2003.",
+      "Total annual operating expenses are 1.09%, about $109 a year per $10,000. There is no minimum, no load and no 12b-1 fee.",
+      "Schwab's own Small-Cap Index Fund (SWSSX) costs 0.04%, and Fidelity Small Cap Index (FSSNX) costs 0.025%. This fund charges more than 25 times as much as either."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSMAX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/904333/000088454626000093/c497k.htm"
   }
 ]

@@ -2906,5 +2906,228 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000243/filing11573.htm",
     "added": "2026-12-29",
     "verified": "2026-12-29"
+  },
+  {
+    "ticker": "FFNOX",
+    "name": "Fidelity Multi-Asset Index Fund",
+    "family": "Fidelity",
+    "category": "Balanced / Allocation",
+    "type": "index",
+    "strategy": "Fund of Fidelity index funds with fixed approximate target weights: about 85% in U.S., international and emerging-market stock index funds and 15% in bond index funds.",
+    "expense_ratio": 0.11,
+    "minimum": 0,
+    "inception": 1999,
+    "best_for": "Fidelity investors who want a stock-heavy, globally diversified index portfolio in one fund with no minimum",
+    "editorial": [
+      "Fidelity Multi-Asset Index Fund, formerly Fidelity Four-in-One Index Fund, is a fund of Fidelity index funds. The prospectus gives approximate target weights of 41% Fidelity 500 Index, 24% International Index, 10% Extended Market Index, 10% Emerging Markets Index, 7% U.S. Bond Index, 5% Long-Term Treasury Bond Index and 3% International Bond Index. That works out to roughly 85% stocks and 15% bonds. Fidelity's filings date the fund to June 29, 1999.",
+      "Total annual operating expenses are 0.11% after a contractual expense cap that runs through June 30, 2027 (0.13% before the cap). That 0.11% includes 0.03% of underlying-fund expenses. In dollars it comes to about $11 a year per $10,000. There is no minimum, no sales load and no 12b-1 fee.",
+      "Despite the \"multi-asset\" name, this is mostly a stock fund. The bond sleeve is small, so don't treat it as a 60/40 fund. Vanguard LifeStrategy 80/20 (VASGX) at 0.10% is a similar all-in-one mix. For something more balanced, Vanguard Balanced Index Admiral (VBIAX) costs 0.07%."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "VASGX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://institutional.fidelity.com/app/proxy/content?literatureURL=%2FB-CIDV.PDF"
+  },
+  {
+    "ticker": "FGILX",
+    "name": "Fidelity Global Equity Income Fund",
+    "family": "Fidelity",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Actively managed global fund: at least 80% in income-producing equity securities worldwide, seeking a yield above the MSCI ACWI Index.",
+    "expense_ratio": 0.84,
+    "minimum": 0,
+    "inception": 2012,
+    "best_for": "Investors who want an actively picked, dividend-oriented global stock fund with no minimum",
+    "editorial": [
+      "Fidelity Global Equity Income Fund invests in companies around the world. It normally keeps at least 80% of assets in income-producing equity securities and aims for a yield above that of the MSCI ACWI Index. The managers spread money across countries and regions, pick stocks by fundamental analysis and may hold some lower-quality debt. The fund began on May 2, 2012.",
+      "The prospectus dated December 30, 2026 puts total annual operating expenses at 0.84%, down from 0.91% in the prior prospectus. That is about $84 a year per $10,000. There is no minimum, no load and no 12b-1 fee.",
+      "The cut helps, but you still pay roughly nine times what Vanguard Total World Stock Index Admiral (VTWAX) charges at 0.09%. This fund makes sense only if you specifically want an income tilt and active stock picking. Vanguard Global Equity Investor (VHGEX, 0.38%) is a cheaper active global option."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "VHGEX",
+      "DODWX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000201/filing13643.htm"
+  },
+  {
+    "ticker": "FSVLX",
+    "name": "Fidelity Select FinTech Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies principally engaged in financial technology activities, domestic and foreign.",
+    "expense_ratio": 0.74,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who want a small, deliberate bet on financial-technology stocks",
+    "editorial": [
+      "Fidelity Select FinTech Portfolio (legal name: FinTech Portfolio) normally invests at least 80% of assets in companies principally engaged in financial technology activities. It holds mainly common stocks of U.S. and foreign issuers, chosen by fundamental analysis. Fidelity dates the fund to December 16, 1985. It ran under a different name and mandate before it became the FinTech fund.",
+      "Total annual operating expenses are 0.74%, about $74 a year per $10,000. There is no minimum, no load and no 12b-1 fee.",
+      "A single-theme fund like this can swing far more than the market and belongs, if anywhere, in a small satellite slot. Fidelity Select Financials (FIDSX, 0.68%) is the broader financial-sector sibling on this site. For a core holding, an S&P 500 index fund costs a fraction of this."
+    ],
+    "alternatives": [
+      "FSCSX",
+      "FSLBX",
+      "FIDSX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000320351/000032035126000258/filing11573.htm"
+  },
+  {
+    "ticker": "FSCHX",
+    "name": "Fidelity Select Chemicals Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies in the chemical process industries (basic and specialty chemicals, fertilizers, industrial gases).",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who want a targeted position in chemical-industry stocks",
+    "editorial": [
+      "Fidelity Select Chemicals Portfolio (legal name: Chemicals Portfolio) normally invests at least 80% of assets in companies principally engaged in the chemical process industries. The prospectus lists industrial and basic chemicals, fertilizers and agricultural chemicals, industrial gases, adhesives, sealants and other high value-added chemicals. Fidelity dates the fund to July 29, 1985.",
+      "Total annual operating expenses are 0.68%, about $68 a year per $10,000. There is no minimum, no load and no 12b-1 fee.",
+      "This is one industry inside the materials sector, so it is concentrated and cyclical. Fidelity Select Materials (FSDPX, 0.69%) costs about the same and casts a wider net across materials companies."
+    ],
+    "alternatives": [
+      "FSDPX",
+      "PRNEX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000320351/000032035126000249/filing11573.htm"
+  },
+  {
+    "ticker": "FTIEX",
+    "name": "Fidelity Total International Equity Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed non-U.S. stock fund using the MSCI ACWI ex USA Index as an allocation guide across developed and emerging markets, growth, value and small caps.",
+    "expense_ratio": 0.8,
+    "minimum": 0,
+    "inception": 2007,
+    "best_for": "Investors who want one actively managed fund covering developed and emerging markets outside the U.S.",
+    "editorial": [
+      "Fidelity Total International Equity Fund invests mainly in non-U.S. securities, including emerging markets, with at least 80% of assets in stocks. It uses the MSCI ACWI ex USA Index as a guide to divide money among developed and emerging markets and growth, value and small-cap stocks, and it picks individual holdings by fundamental analysis. The fund began on November 1, 2007.",
+      "Under the prospectus dated December 30, 2026, total annual operating expenses are 0.80%, about $80 a year per $10,000. The management fee is performance-adjusted, so it can move up or down by up to 0.20% depending on results against the MSCI ACWI ex USA Index. There is no minimum and no load.",
+      "Fidelity Total International Index (FTIHX) covers similar ground for 0.06%, and Fidelity ZERO International Index (FZILX) charges nothing. The active fund has to outperform by roughly three-quarters of a point a year just to match them."
+    ],
+    "alternatives": [
+      "FZILX",
+      "FTIHX",
+      "VTIAX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000214/filing13643.htm"
+  },
+  {
+    "ticker": "FRESX",
+    "name": "Fidelity Real Estate Investment Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed real estate fund: at least 80% in companies principally engaged in the real estate industry and other real estate related investments, mainly REIT common stocks.",
+    "expense_ratio": 0.62,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who want an actively managed REIT fund with no minimum",
+    "editorial": [
+      "Fidelity Real Estate Investment Portfolio normally invests at least 80% of assets in companies principally engaged in the real estate industry and in other real estate related investments. It invests primarily in common stocks, mostly REITs. Fidelity dates the fund to November 17, 1986. Fidelity Advisor Real Estate Fund merged into it on January 23, 2026.",
+      "The prospectus dated September 29, 2026 lists total annual operating expenses of 0.62%, about $62 a year per $10,000. This retail class has no minimum, no load and no 12b-1 fee.",
+      "Fidelity Real Estate Index (FSRNX) costs 0.07% and Vanguard Real Estate Index Admiral (VGSLX) 0.13%, so the active fund has to earn its fee back. It is also a single-sector fund, so size it accordingly."
+    ],
+    "alternatives": [
+      "FSRNX",
+      "VGSLX",
+      "TRREX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000426/filing13096.htm"
+  },
+  {
+    "ticker": "FSTFX",
+    "name": "Fidelity Limited Term Municipal Income Fund",
+    "family": "Fidelity",
+    "category": "Municipal Bond",
+    "type": "active",
+    "strategy": "Actively managed short/intermediate municipal bond fund: at least 80% in investment-grade municipal securities whose interest is exempt from federal income tax.",
+    "expense_ratio": 0.3,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Taxable investors who want a short-to-intermediate federal tax-exempt bond fund at Fidelity",
+    "editorial": [
+      "Fidelity Limited Term Municipal Income Fund normally invests at least 80% of assets in investment-grade municipal debt whose interest is exempt from federal income tax. That includes general obligation, revenue and pre-refunded bonds and bonds from U.S. territories. As the name says, it keeps to limited-term maturities. Fidelity dates the fund to December 24, 1986.",
+      "Total annual operating expenses are 0.30%, about $30 a year per $10,000. There is no minimum and no load.",
+      "Vanguard Limited-Term Tax-Exempt Admiral (VMLUX) does the same job for 0.09%, about a third of the cost. With bond funds the fee difference comes straight out of the yield."
+    ],
+    "alternatives": [
+      "VMLUX",
+      "VWIUX",
+      "FLTMX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35373/000003537326000035/filing10986.htm"
+  },
+  {
+    "ticker": "FMSFX",
+    "name": "Fidelity Mortgage Securities Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed mortgage-bond fund: at least 80% in investment-grade mortgage-related securities, managed to interest-rate risk similar to the Bloomberg U.S. MBS Index.",
+    "expense_ratio": 0.45,
+    "minimum": 0,
+    "inception": 1984,
+    "best_for": "Investors who want an actively managed mortgage-backed bond fund with no minimum",
+    "editorial": [
+      "Fidelity Mortgage Securities Fund normally invests at least 80% of assets in investment-grade mortgage-related securities and in repurchase agreements for them. It can also hold U.S. government and agency securities, some lower-quality debt and derivatives. Management aims for overall interest-rate risk similar to the Bloomberg U.S. MBS Index. Fidelity dates the fund to December 31, 1984.",
+      "Total annual operating expenses are 0.45%, about $45 a year per $10,000. There is no minimum and no load.",
+      "Mortgage bonds carry prepayment risk: homeowners refinance when rates fall, and the fund gets its money back at the worst time. Vanguard GNMA Admiral (VFIJX) holds government-guaranteed mortgage securities for 0.11%. Fidelity GNMA (FGMNX) costs the same 0.45% as this fund."
+    ],
+    "alternatives": [
+      "VFIJX",
+      "VFIIX",
+      "FGMNX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000795422/000079542226000130/filing13340.htm"
+  },
+  {
+    "ticker": "FUMBX",
+    "name": "Fidelity Short-Term Treasury Bond Index Fund",
+    "family": "Fidelity",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Index fund: at least 80% in securities of the Bloomberg U.S. 1-5 Year Treasury Bond Index, using statistical sampling; average maturity generally three years or less.",
+    "expense_ratio": 0.03,
+    "minimum": 0,
+    "inception": 2017,
+    "best_for": "Savers who want a near-free short-term Treasury fund for reserves or a safe bond sleeve",
+    "editorial": [
+      "Fidelity Short-Term Treasury Bond Index Fund normally invests at least 80% of assets in securities in the Bloomberg U.S. 1-5 Year Treasury Bond Index. It uses statistical sampling to track the index with fewer bonds and keeps an average maturity in line with the index, generally three years or less. This share class, formerly called Institutional Premium Class, was first offered on October 4, 2017.",
+      "The expense ratio is 0.03%, about $3 a year per $10,000. There is no minimum, no load and no 12b-1 fee.",
+      "Because it holds only Treasuries, there is no corporate credit risk, just modest interest-rate risk. Vanguard Short-Term Treasury Index Admiral (VSBSX) costs 0.06% with a $3,000 minimum. Fidelity Short-Term Bond Index (FNSOX), also 0.03%, adds corporate bonds for a bit more yield and risk."
+    ],
+    "alternatives": [
+      "FNSOX",
+      "VSBSX",
+      "SWSBX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000035315/000003531526000238/filing11575.htm"
   }
 ]

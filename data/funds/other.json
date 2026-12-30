@@ -2166,5 +2166,179 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/277751/000119312526025089/d810223d497k.htm",
     "added": "2026-12-29",
     "verified": "2026-12-29"
+  },
+  {
+    "ticker": "OAKEX",
+    "name": "Oakmark International Small Cap Fund (Investor)",
+    "family": "Oakmark",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed value fund: at least 80% in non-U.S. small-cap companies (no larger than the largest in the S&P EPAC Small Cap Index), typically 40–70 holdings.",
+    "expense_ratio": 1.33,
+    "minimum": 0,
+    "inception": 1995,
+    "best_for": "Value investors who want a concentrated, actively managed international small-cap fund",
+    "editorial": [
+      "Oakmark International Small Cap Fund invests mainly in non-U.S. common stocks. At least 80% of net assets go into small-cap companies no larger than the largest company in the S&P EPAC Small Cap Index. It normally invests in at least five countries, may include emerging markets and typically holds 40 to 70 stocks it judges to be priced below their intrinsic value. Oakmark dates the Investor Class to November 1, 1995.",
+      "Total annual operating expenses are 1.33%, about $133 a year per $10,000. That includes a 0.19% shareholder service fee. There is no minimum initial investment and no 12b-1 fee.",
+      "Small international stocks are an area where active managers have more room to add value, but this fee sets a high hurdle. Vanguard FTSE All-World ex-US Small-Cap Index Admiral (VFSAX) gives broad exposure for 0.16%, and Vanguard International Explorer (VINEX) is an active option at 0.46%."
+    ],
+    "alternatives": [
+      "VFSAX",
+      "VINEX",
+      "OAKIX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/872323/000110465926079133/tm2618405d1_497.htm"
+  },
+  {
+    "ticker": "TWCIX",
+    "name": "American Century Investments Select Fund (Investor)",
+    "family": "American Century",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed large-cap growth fund: larger companies with growing or accelerating earnings or revenues, chosen by company-level analysis; may write covered calls.",
+    "expense_ratio": 0.9,
+    "minimum": 2500,
+    "inception": 1971,
+    "best_for": "Investors who want American Century's large-cap growth approach",
+    "editorial": [
+      "American Century Investments Select Fund looks for larger companies whose earnings or revenues are growing or accelerating. The managers rely mainly on company-level analysis rather than economic forecasts and also weigh valuation, profitability and price momentum. The fund invests mainly in the U.S., can buy foreign stocks and may write covered calls on part of its holdings. The Investor Class dates to June 30, 1971.",
+      "Net expenses are 0.90% after a management-fee waiver expected to last until February 29, 2028 (0.98% before it). That is about $90 a year per $10,000. The minimum is $2,500 ($1,000 for IRAs). There is no load or 12b-1 fee. A $25 annual account maintenance fee is waived for accounts of $25,000 or more or for shareholders who choose electronic delivery.",
+      "Fidelity Large Cap Growth Index (FSPGX) costs 0.035% and Vanguard Morningstar Growth Index Admiral (VIGAX) 0.05%. Its sibling American Century Ultra (TWCUX) costs a similar 0.87%."
+    ],
+    "alternatives": [
+      "FSPGX",
+      "VIGAX",
+      "TWCUX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000100334/000010033426000067/acmf08012615cselect497k.htm"
+  },
+  {
+    "ticker": "ARTIX",
+    "name": "Artisan International Fund (Investor)",
+    "family": "Artisan",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed international growth fund across market caps: at least 65% in non-U.S. companies, up to 35% in emerging markets, built around long-term secular growth themes.",
+    "expense_ratio": 1.19,
+    "minimum": 1000,
+    "inception": 1995,
+    "best_for": "Investors who want an active international growth manager and accept a premium fee",
+    "editorial": [
+      "Artisan International Fund builds a diversified portfolio of non-U.S. growth companies of any size. The team focuses on long-term secular growth themes, sustainable growth and valuation. At least 65% of net assets go to non-U.S. companies, and up to 35% of total assets can be in emerging and less developed markets. The Investor Shares date to December 28, 1995.",
+      "Total annual operating expenses are 1.19%, about $119 a year per $10,000. The minimum is $1,000. There is no load, no 12b-1 fee and no redemption fee.",
+      "Vanguard International Growth Admiral (VWILX), another active growth fund, costs 0.24%. Fidelity Total International Index (FTIHX) owns the whole market for 0.06%."
+    ],
+    "alternatives": [
+      "FTIHX",
+      "VWILX",
+      "OAKIX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/935015/000119312526032199/d14451d497k.htm"
+  },
+  {
+    "ticker": "ARTSX",
+    "name": "Artisan Small Cap Fund (Investor)",
+    "family": "Artisan",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed U.S. small-cap growth fund: at least 80% in small companies with franchise characteristics, an accelerating profit cycle and a discount to private market value.",
+    "expense_ratio": 1.25,
+    "minimum": 1000,
+    "inception": 1995,
+    "best_for": "Investors who want an active small-cap growth manager and accept a premium fee",
+    "editorial": [
+      "Artisan Small Cap Fund invests at least 80% of net assets in U.S. small companies, meaning a market cap below the greater of $8 billion or the largest company in the Russell 2000 Index. The team looks for franchise characteristics, an accelerating profit cycle and a discount to private market value. It grows positions through its \"Garden,\" \"Crop\" and \"Harvest\" stages. The Investor Shares date to March 28, 1995. A June 2026 supplement says portfolio manager Matt Kamm steps down on December 31, 2026, and the rest of the team stays.",
+      "Total annual operating expenses are 1.25%, about $125 a year per $10,000. The minimum is $1,000. There is no load, no 12b-1 fee and no redemption fee.",
+      "Fidelity Small Cap Growth Index (FECGX) costs 0.05% and Vanguard Morningstar Small-Cap Growth Index Admiral (VSGAX) 0.07%. Small-cap growth is volatile, and a 1.25% fee is a large, certain drag on an uncertain return."
+    ],
+    "alternatives": [
+      "FECGX",
+      "VSGAX",
+      "BUFSX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/935015/000119312526032206/d46092d497k.htm"
+  },
+  {
+    "ticker": "ARTGX",
+    "name": "Artisan Global Value Fund (Investor)",
+    "family": "Artisan",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Actively managed global value fund: undervalued, high-quality U.S. and non-U.S. companies bought at a significant discount to intrinsic value, generally $2 billion+ market caps.",
+    "expense_ratio": 1.26,
+    "minimum": 1000,
+    "inception": 2007,
+    "best_for": "Value investors who want an active global stock fund and accept a premium fee",
+    "editorial": [
+      "Artisan Global Value Fund buys U.S. and non-U.S. companies it considers undervalued, seeking a significant discount to the team's estimate of intrinsic value. It looks for high-quality businesses with sound finances and shareholder-oriented management, generally with market caps of at least $2 billion when bought. The Investor Shares date to December 10, 2007.",
+      "Total annual operating expenses are 1.26%, about $126 a year per $10,000. The minimum is $1,000. There is no load, no 12b-1 fee and no redemption fee.",
+      "Dodge & Cox Global Stock (DODWX), another value-minded global fund, costs 0.62%, about half as much. Vanguard Total World Stock Index Admiral (VTWAX) costs 0.09%."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "DODWX",
+      "OAKGX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000935015/000119312526461042/d543486d497.htm"
+  },
+  {
+    "ticker": "GLFOX",
+    "name": "Lazard Global Listed Infrastructure Portfolio (Open Shares)",
+    "family": "Lazard",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed global infrastructure fund: at least 80% in listed infrastructure companies of $250 million+ market cap, at least 40% outside the U.S.; may hedge currency.",
+    "expense_ratio": 1.21,
+    "minimum": 2500,
+    "inception": 2009,
+    "best_for": "Investors who want a dedicated global listed-infrastructure fund and accept a 12b-1 fee",
+    "editorial": [
+      "Lazard Global Listed Infrastructure Portfolio invests at least 80% of assets in stocks of listed infrastructure companies with a market cap of at least $250 million. It focuses on companies Lazard considers undervalued \"preferred infrastructure\" businesses. At least 40% of assets are invested outside the U.S. (30% if conditions are unfavorable), it may hedge currency exposure, and it may concentrate in infrastructure industries. The Open Shares date to December 31, 2009.",
+      "Total annual operating expenses are 1.21%, about $121 a year per $10,000, including a 0.25% 12b-1 distribution and service fee. The minimum is $2,500.",
+      "A 12b-1 fee in a no-load fund is pure cost to you. Infrastructure overlaps heavily with utilities: Fidelity Select Utilities (FSUTX, 0.64%) and Fidelity Telecom and Utilities (FIUIX, 0.68%) cost about half as much, though they are U.S.-focused rather than global."
+    ],
+    "alternatives": [
+      "FSUTX",
+      "FIUIX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000874964/000093041326001263/c115684_497k.htm"
+  },
+  {
+    "ticker": "PARNX",
+    "name": "Parnassus Mid Cap Growth Fund (Investor)",
+    "family": "Parnassus",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed mid-cap growth fund: at least 80% in companies within the Russell Midcap Growth Index market-cap range, screened for financial soundness and sustainable business practices.",
+    "expense_ratio": 0.8,
+    "minimum": 2000,
+    "inception": 1984,
+    "best_for": "Investors who want a mid-cap growth fund with an ESG screen",
+    "editorial": [
+      "Parnassus Mid Cap Growth Fund normally invests at least 80% of net assets in mid-sized growth companies, defined by the market-cap range of the Russell Midcap Growth Index. Up to 20% can go to smaller or larger companies. It invests mainly in U.S. stocks and screens for financially sound companies with sustainable business practices. Parnassus dates the Investor Shares to December 31, 1984. A June 2026 prospectus amendment added Shivani Vohra as co-portfolio manager alongside Ian Sexsmith.",
+      "Net expenses are 0.80%, about $80 a year per $10,000, after an expense reimbursement capped through May 1, 2027 (0.82% before it). The minimum is $2,000 ($500 for IRAs). There is no load or 12b-1 fee.",
+      "Fidelity Mid Cap Growth Index (FMDGX) costs 0.05% and Vanguard Morningstar Mid-Cap Growth Index Admiral (VMGMX) 0.07%, though neither applies an ESG screen. Its sibling Parnassus Mid Cap (PARMX) costs 0.95%."
+    ],
+    "alternatives": [
+      "FMDGX",
+      "VMGMX",
+      "VMGRX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/0000747546/000119312526195561/d150896d497k.htm"
   }
 ]

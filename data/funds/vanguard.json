@@ -3438,5 +3438,55 @@
     "source_url": "https://www.sec.gov/Archives/edgar/data/1004655/000119312526077538/f44079d1.htm",
     "added": "2026-12-29",
     "verified": "2026-12-29"
+  },
+  {
+    "ticker": "VSCSX",
+    "name": "Vanguard Short-Term Corporate Bond Index Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Index fund sampling the Bloomberg U.S. 1-5 Year Corporate Bond Index; at least 80% in bonds in the index.",
+    "expense_ratio": 0.06,
+    "minimum": 3000,
+    "inception": 2010,
+    "best_for": "Investors who want cheap, short-maturity investment-grade corporate bond exposure",
+    "editorial": [
+      "Vanguard Short-Term Corporate Bond Index Fund tracks the Bloomberg U.S. 1-5 Year Corporate Bond Index. Instead of buying every bond in the index, it holds a sample matched to the index's key risk characteristics, with at least 80% of net assets in bonds that are in the index. The prospectus gives a dollar-weighted average maturity of about three years as of August 31, 2026. Vanguard dates Admiral Shares to November 18, 2010.",
+      "The expense ratio is 0.06%, about $6 a year per $10,000. The minimum is $3,000. There are no loads or purchase or redemption fees. Vanguard's fee table lists a $25 annual account service fee on certain account balances.",
+      "Holding only corporate bonds adds credit risk that a broad short-term bond index spreads out. Vanguard Short-Term Bond Index Admiral (VBIRX) costs the same 0.06% and also holds Treasuries. Fidelity Short-Term Bond Index (FNSOX) costs 0.03% with no minimum."
+    ],
+    "alternatives": [
+      "FNSOX",
+      "VBIRX",
+      "VFSUX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1021882/000119312526502559/f46875d1.htm"
+  },
+  {
+    "ticker": "VMMSX",
+    "name": "Vanguard Emerging Markets Select Stock Fund Investor Shares",
+    "family": "Vanguard",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Actively managed, multi-advisor fund: at least 80% in emerging-market common stocks, split among Baillie Gifford Overseas, Pzena and Wellington.",
+    "expense_ratio": 0.82,
+    "minimum": 3000,
+    "inception": 2011,
+    "best_for": "Investors who want an actively managed emerging-markets fund at a lower fee than most active rivals",
+    "editorial": [
+      "Vanguard Emerging Markets Select Stock Fund normally invests at least 80% of net assets in common stocks of companies in emerging markets. Three advisors each run their own portion: Baillie Gifford Overseas Ltd., Pzena Investment Management and Wellington Management. Vanguard dates the Investor Shares to June 27, 2011.",
+      "The expense ratio is 0.82%, about $82 a year per $10,000. The minimum is $3,000. There are no loads or purchase or redemption fees, though Vanguard lists a $25 annual account service fee on certain balances.",
+      "That is cheap for active emerging-markets management but expensive for Vanguard. Vanguard Emerging Markets Stock Index Admiral (VEMAX) costs 0.13% and Fidelity Emerging Markets Index (FPADX) costs 0.075%, so the advisors have to beat the index by a wide margin just to break even."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX",
+      "DODEX"
+    ],
+    "added": "2026-12-30",
+    "verified": "2026-12-30",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/313850/000119312526077521/f44054d1.htm"
   }
 ]
