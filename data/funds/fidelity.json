@@ -3129,5 +3129,129 @@
     "added": "2026-12-30",
     "verified": "2026-12-30",
     "source_url": "https://www.sec.gov/Archives/edgar/data/0000035315/000003531526000238/filing11575.htm"
+  },
+  {
+    "ticker": "FLCSX",
+    "name": "Fidelity Large Cap Stock Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in large-cap stocks (sized like Russell 1000 or S&P 500 companies), U.S. and foreign, growth and/or value, chosen by fundamental analysis.",
+    "expense_ratio": 0.73,
+    "minimum": 0,
+    "inception": 1995,
+    "best_for": "Fidelity investors who want an actively picked large-cap fund and accept a performance-based fee",
+    "editorial": [
+      "Fidelity Large Cap Stock Fund normally invests at least 80% of assets in common stocks of large companies, meaning companies sized like those in the Russell 1000 or S&P 500. It can buy U.S. and foreign stocks, growth or value, and picks them by fundamental analysis. Fidelity dates the fund to June 22, 1995.",
+      "Total annual operating expenses are 0.73%, about $73 a year per $10,000. There is no purchase minimum, load or 12b-1 fee. The management fee is adjusted up or down by as much as 0.20% depending on performance against the S&P 500, so the expense ratio can move from year to year.",
+      "Fidelity 500 Index (FXAIX) costs 0.015% and Schwab S&P 500 Index (SWPPX) 0.02%. At 0.73%, this fund has to beat the index by about 0.7 percentage points a year just to match them."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2026-12-31",
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000147/filing12076.htm"
+  },
+  {
+    "ticker": "FNARX",
+    "name": "Fidelity Natural Resources Fund",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed, non-diversified: at least 80% in companies that own or develop natural resources or supply them, plus precious metals.",
+    "expense_ratio": 0.69,
+    "minimum": 0,
+    "inception": 1997,
+    "best_for": "Investors who want a broad natural-resources stock fund with no minimum",
+    "editorial": [
+      "Fidelity Natural Resources Fund normally invests at least 80% of assets in companies that own or develop natural resources, companies that supply goods and services to them, and precious metals. Fidelity's definition is broad: metals, hydrocarbons, chemicals, paper and forest products, real estate, food, textiles, tobacco and other basic commodities. It buys U.S. and foreign stocks and can hold some precious metals directly. Fidelity's filings give the start date as March 3, 1997.",
+      "Total annual operating expenses are 0.69%, about $69 a year per $10,000. There is no purchase minimum, load or 12b-1 fee.",
+      "This is a non-diversified sector fund, so a commodity downturn hits it hard and it should be a small slice of a portfolio. Vanguard Global Capital Cycles (VGPMX) costs 0.42% and T. Rowe Price New Era (PRNEX) costs 0.79%."
+    ],
+    "alternatives": [
+      "VGPMX",
+      "FSENX",
+      "PRNEX"
+    ],
+    "added": "2026-12-31",
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000244/filing11573.htm"
+  },
+  {
+    "ticker": "FSPCX",
+    "name": "Fidelity Select Insurance Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed, non-diversified: at least 80% in companies that underwrite, reinsure, sell or broker property and casualty, life or health insurance.",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 1985,
+    "best_for": "Investors who want a concentrated bet on insurance stocks",
+    "editorial": [
+      "Fidelity Select Insurance Portfolio normally invests at least 80% of assets in companies that underwrite, reinsure, sell, distribute or place property and casualty, life or health insurance. That covers life and health insurers, multi-line and P&C insurers, reinsurers and insurance brokers, U.S. and foreign. Fidelity's filings give the start date as December 16, 1985.",
+      "Total annual operating expenses are 0.68%, about $68 a year per $10,000. There is no purchase minimum, load or 12b-1 fee.",
+      "It is non-diversified and focused on one industry, so it is a satellite holding, not a core one. If you want broad financials instead, Fidelity Select Financials (FIDSX) costs 0.68% and T. Rowe Price Financial Services (PRISX) 0.86%."
+    ],
+    "alternatives": [
+      "FIDSX",
+      "FSRBX",
+      "PRISX"
+    ],
+    "added": "2026-12-31",
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000262/filing11573.htm"
+  },
+  {
+    "ticker": "FBSOX",
+    "name": "Fidelity Select Enterprise Technology Services Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed, non-diversified: at least 80% in companies providing enterprise technology services such as IT consulting, payment processing, payroll and business-process outsourcing.",
+    "expense_ratio": 0.65,
+    "minimum": 0,
+    "inception": 1998,
+    "best_for": "Investors who want IT-services and payment-processing stocks rather than a broad tech fund",
+    "editorial": [
+      "Fidelity Select Enterprise Technology Services Portfolio normally invests at least 80% of assets in companies that provide enterprise technology services. These include IT consulting and systems integration, information management, transaction and payment processing, payroll and other business support, and data processing or business-process outsourcing. It started on February 4, 1998 as Business Services and Outsourcing Portfolio, was later called IT Services Portfolio, and now has its current name.",
+      "Total annual operating expenses are 0.65%, about $65 a year per $10,000. There is no purchase minimum, load or 12b-1 fee.",
+      "This is a narrow, non-diversified slice of technology. Two other Fidelity tech funds cost slightly less: Fidelity Select Software and IT Services (FSCSX) and Fidelity Select Technology (FSPTX) both cost 0.61%."
+    ],
+    "alternatives": [
+      "FSCSX",
+      "FSPTX",
+      "FSVLX"
+    ],
+    "added": "2026-12-31",
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000256/filing11573.htm"
+  },
+  {
+    "ticker": "FSAVX",
+    "name": "Fidelity Select Automotive Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed, non-diversified: at least 80% in companies that make, market or sell autos, trucks, specialty vehicles, parts, tires and related services.",
+    "expense_ratio": 0.78,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who want a concentrated bet on carmakers, parts suppliers and dealers",
+    "editorial": [
+      "Fidelity Select Automotive Portfolio normally invests at least 80% of assets in companies that manufacture, market or sell automobiles, trucks, specialty vehicles, parts, tires and related services. That includes vehicle and motorcycle makers, component and tire makers, and auto dealers, U.S. and foreign. Fidelity dates the fund to June 30, 1986. Turnover was 112% in the latest fiscal year, so it trades a lot.",
+      "Total annual operating expenses are 0.78%, about $78 a year per $10,000. There is no purchase minimum, load or 12b-1 fee.",
+      "This is one of Fidelity's narrowest sector funds, and it is non-diversified. For a broader consumer fund, Fidelity Select Consumer Discretionary (FSCPX) costs 0.69%."
+    ],
+    "alternatives": [
+      "FSRFX",
+      "FSCPX"
+    ],
+    "added": "2026-12-31",
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000245/filing11573.htm"
   }
 ]

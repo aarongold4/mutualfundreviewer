@@ -1573,5 +1573,55 @@
     "added": "2026-12-30",
     "verified": "2026-12-30",
     "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028374/ame-497k_122326.htm"
+  },
+  {
+    "ticker": "TRSSX",
+    "name": "T. Rowe Price Institutional Small-Cap Stock Fund",
+    "family": "T. Rowe Price",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in small-company stocks (below the market-cap ceiling of the Russell 2000, MSCI USA Small Cap or MSCI World Small Cap indexes), growth or value.",
+    "expense_ratio": 0.66,
+    "minimum": 1000000,
+    "inception": 2000,
+    "best_for": "Retirement-plan and advisor clients who can reach the $1 million minimum or get it waived",
+    "editorial": [
+      "T. Rowe Price Institutional Small-Cap Stock Fund normally invests at least 80% of net assets in small companies, meaning companies below the largest market cap in the Russell 2000, MSCI USA Small Cap or MSCI World Small Cap indexes. It holds a widely diversified mix of growth and value stocks and may buy some foreign and privately held companies. Inception was March 31, 2000.",
+      "The expense ratio is 0.66%, about $66 a year per $10,000. That is cheaper than T. Rowe's retail Small-Cap Stock Fund (OTCFX, 0.92%), but the minimum is $1 million, though T. Rowe says it may be waived for some retirement-plan, advisor and intermediary accounts. There is no load or 12b-1 fee.",
+      "Most individual investors can't buy it directly. Fidelity Small Cap Index (FSSNX) at 0.025% and Schwab Small-Cap Index (SWSSX) at 0.04% have no minimum."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "OTCFX"
+    ],
+    "added": "2026-12-31",
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1012968/000199937126004330/sci-497k_030126.htm"
+  },
+  {
+    "ticker": "PRCPX",
+    "name": "T. Rowe Price Credit Opportunities Fund (Investor Class)",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed credit fund: at least 80% in credit instruments, with no limit on high-yield and distressed debt and up to 50% in bank loans and 50% in non-dollar holdings.",
+    "expense_ratio": 0.81,
+    "minimum": 2500,
+    "inception": 2014,
+    "best_for": "Investors who want a flexible junk-bond and bank-loan fund and accept credit risk",
+    "editorial": [
+      "T. Rowe Price Credit Opportunities Fund normally invests at least 80% of net assets in credit instruments: corporate and sovereign bonds, bank loans, convertibles, preferreds and securitized debt. There is no limit on high-yield (junk) or distressed debt. Up to 50% can be in bank loans, up to 50% in non-dollar holdings including emerging and frontier markets, and up to 20% in stocks. It has no maturity or duration target. The Investor Class dates to April 29, 2014.",
+      "Net expenses are 0.81%, about $81 a year per $10,000, after a fee waiver that T. Rowe has agreed to through July 31, 2027 (0.87% before it). The minimum is $2,500, or $1,000 for an IRA. There is no 12b-1 fee, but T. Rowe charges a $20 annual account fee on some smaller accounts.",
+      "This is a credit-risk fund, not a core bond holding. Vanguard High-Yield Corporate Admiral (VWEAX) costs 0.12%, and T. Rowe's own High Yield Fund (PRHYX) costs 0.70%."
+    ],
+    "alternatives": [
+      "VWEAX",
+      "VWEHX",
+      "PRHYX"
+    ],
+    "added": "2026-12-31",
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1600600/000199937126016132/cro-497k_080126.htm"
   }
 ]

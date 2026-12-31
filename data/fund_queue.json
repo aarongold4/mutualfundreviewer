@@ -2471,146 +2471,320 @@
   {
    "ticker": "VPMCX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "VHCOX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: Vanguard Capital Opportunity Fund Investor Shares is closed to new investors except certain Vanguard advice/Flagship clients and existing holders (497K Jan 28, 2026: https://www.sec.gov/Archives/edgar/data/932471/000119312526024969/f43845d1.htm)."
   },
   {
    "ticker": "VEIEX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: Vanguard Emerging Markets Stock Index Fund Investor Shares are generally available only to Vanguard funds of funds and certain Vanguard-recordkept retirement plans (497K Feb 27, 2026: https://www.sec.gov/Archives/edgar/data/857489/000119312526077566/f44204d1.htm). Admiral VEMAX already on site."
   },
   {
    "ticker": "VBMFX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: Vanguard Total Bond Market Index Fund Investor Shares are generally available only to Vanguard funds of funds and certain Vanguard-recordkept retirement plans (497K Apr 28, 2026: https://www.sec.gov/Archives/edgar/data/794105/000079410526000110/f44792d1.htm). Admiral VBTLX already on site."
   },
   {
    "ticker": "VEXMX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: Vanguard Extended Market Index Fund Investor Shares are generally available only to Vanguard funds of funds and certain Vanguard-recordkept retirement plans (497K Apr 28, 2026: https://www.sec.gov/Archives/edgar/data/36405/000003640526000202/f44822d1.htm). Admiral VEXAX already on site."
   },
   {
    "ticker": "FLCSX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "FSICX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: Fidelity Strategic Income Fund (FSICX) was reorganized into Fidelity Advisor Strategic Income Fund on Apr 27, 2018; retail class is now FADMX, already on site (https://www.sec.gov/Archives/edgar/data/795422/000137949118004084/filing729.htm)."
   },
   {
    "ticker": "FNARX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "FSPCX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "NBGNX",
    "family_hint": "Neuberger Berman",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "HRTVX",
    "family_hint": "Heartland",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "FBGKX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: Fidelity Blue Chip Growth Fund Class K is generally available only to certain employer-sponsored retirement plans and Fidelity HSAs, not retail/IRA accounts (497K Sep 29, 2026: https://www.sec.gov/Archives/edgar/data/754510/000075451026000233/filing13117.htm). Retail FBGRX already on site."
   },
   {
    "ticker": "FSAIX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: Fidelity Select Air Transportation Portfolio merged into Select Transportation Portfolio (FSRFX, on site) on Nov 12, 2021 (https://www.sec.gov/Archives/edgar/data/320351/000032035122000004/filing4723.htm)."
   },
   {
    "ticker": "FBSOX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "FSAVX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "FSESX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: Fidelity Select Energy Service Portfolio merged into Select Energy Portfolio (FSENX, on site) on Nov 19, 2021 (https://www.sec.gov/Archives/edgar/data/320351/000137949122001658/filing995.htm)."
   },
   {
    "ticker": "PRGIX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: T. Rowe Price Growth & Income Fund was reorganized into T. Rowe Price U.S. Large-Cap Core Fund on Mar 8, 2021 and is no longer offered (https://www.sec.gov/Archives/edgar/data/706211/000174177321000706/c497.htm)."
   },
   {
    "ticker": "TRSSX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "PRCPX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "SWLSX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "SWHGX",
    "family_hint": "Schwab",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "VALUX",
    "family_hint": "Value Line",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "skipped",
+   "note": "skipped 2026-12-31: VALUX is the Al Frank Fund Investor Class (not Value Line); all Investor Class shares were converted to Advisor Class (VALAX) on Apr 7, 2022 (N-CSRS: https://www.sec.gov/Archives/edgar/data/0001518042/000158064226006070/al-frank_ncsr.htm)."
   },
   {
    "ticker": "BIAWX",
    "family_hint": "Brown Advisory",
-   "status": "pending",
-   "note": "lead added 2026-12-30"
+   "status": "added",
+   "note": "added 2026-12-31 from issuer filing"
   },
   {
    "ticker": "WSMNX",
    "family_hint": "William Blair",
+   "status": "skipped",
+   "note": "skipped 2026-12-31: William Blair Small-Mid Cap Growth Fund Class N (1.24% net, $2,500 per 497K May 1, 2026: https://www.sec.gov/Archives/edgar/data/822632/000119312526198390/d73828d497k.htm); Class N inception date not confirmed from an issuer document. Retry with the statutory prospectus or issuer fund page."
+  },
+  {
+   "ticker": "TWGIX",
+   "family_hint": "American Century",
    "status": "pending",
-   "note": "lead added 2026-12-30"
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "JANSX",
+   "family_hint": "Janus Henderson",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "BRUFX",
+   "family_hint": "Bruce",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "WMICX",
+   "family_hint": "Wasatch",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "MGFIX",
+   "family_hint": "Meridian",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "VALAX",
+   "family_hint": "Al Frank",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "FSTVX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "FIENX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "FHKCX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "FLATX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "FICDX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "FSLSX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "FVDFX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "FSIIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "SFENX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "SFILX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "SFREX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "LLSCX",
+   "family_hint": "Longleaf",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "LLINX",
+   "family_hint": "Longleaf",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "FPNIX",
+   "family_hint": "FPA",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "POLIX",
+   "family_hint": "Polen",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "BUFGX",
+   "family_hint": "Buffalo",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "HIINX",
+   "family_hint": "Harbor",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "MSCFX",
+   "family_hint": "Mairs & Power",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "OSTIX",
+   "family_hint": "Osterweis",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "WAMVX",
+   "family_hint": "Wasatch",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "YAFFX",
+   "family_hint": "AMG Yacktman",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "LSGRX",
+   "family_hint": "Loomis Sayles",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
+  },
+  {
+   "ticker": "DFSVX",
+   "family_hint": "Dimensional",
+   "status": "pending",
+   "note": "lead added 2026-12-31"
   }
  ]
 }
