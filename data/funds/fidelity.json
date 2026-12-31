@@ -510,7 +510,7 @@
       "SWYMX",
       "FDKLX"
     ],
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000443/filing12325.htm"
   },
   {
@@ -1456,7 +1456,7 @@
       "FBIFX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000440/filing12325.htm"
   },
   {
@@ -1481,7 +1481,7 @@
       "FIPFX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000442/filing12325.htm"
   },
   {
@@ -1506,7 +1506,7 @@
       "FDKLX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000444/filing12325.htm"
   },
   {
@@ -1530,7 +1530,7 @@
       "FQIFX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000448/filing12325.htm"
   },
   {
@@ -1555,7 +1555,7 @@
       "VGIAX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000236/filing13117.htm"
   },
   {
@@ -1580,7 +1580,7 @@
       "VEIRX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35341/000003534126000088/filing11218.htm"
   },
   {
@@ -1590,13 +1590,13 @@
     "category": "Mid Cap",
     "type": "active",
     "strategy": "Actively managed: at least 80% in companies the adviser considers undervalued, focused on medium-sized companies but free to own larger or smaller ones.",
-    "expense_ratio": 0.68,
+    "expense_ratio": 0.69,
     "minimum": 0,
     "inception": 1978,
     "best_for": "Investors who want an active manager hunting for undervalued mid-size companies",
     "editorial": [
       "FDVLX normally invests at least 80% of assets in companies the adviser believes are undervalued, judged on measures such as free cash flow yield, enterprise value to earnings, price-to-book and projected price-to-earnings. Despite the plain name, it focuses on medium-sized companies, though it may invest substantially in larger or smaller ones, in the U.S. or abroad.",
-      "The fee is 0.68% a year, about $68 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the Russell Midcap Value Index.",
+      "The fee is 0.69% a year, about $69 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the Russell Midcap Value Index.",
       "The caveat: Fidelity sells an index fund tracking that same benchmark. Fidelity Mid Cap Value Index (FIMVX) costs 0.05% with no minimum. Pick FDVLX only if you want a manager's judgment enough to pay more than ten times as much for it."
     ],
     "alternatives": [
@@ -1605,8 +1605,8 @@
       "VASVX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530925000324/filing10369.htm"
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530926000104/filing13645.htm"
   },
   {
     "ticker": "FMCSX",
@@ -1665,13 +1665,13 @@
     "category": "Small Cap",
     "type": "active",
     "strategy": "Actively managed: at least 80% in small-company stocks, with assets split across market sectors run by different Fidelity managers; growth and/or value.",
-    "expense_ratio": 0.85,
+    "expense_ratio": 0.83,
     "minimum": 0,
     "inception": 1993,
     "best_for": "Investors who want a team of sector managers, not one stock-picker, running an active small-cap fund",
     "editorial": [
       "FDSCX normally invests at least 80% of assets in stocks of small companies, similar in size to those in the Russell 2000 Index or the S&P SmallCap 600 Index. What sets it apart is the structure. Assets are divided among market sectors, currently eleven of them, with different Fidelity managers handling different pieces. It can own growth or value stocks, U.S. or foreign.",
-      "The fee is 0.85% a year, about $85 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the Russell 2000 Index.",
+      "The fee is 0.83% a year, about $83 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the Russell 2000 Index.",
       "The caveat: spreading money across every sector and several managers can leave you with something that looks a lot like the index at an active price. Fidelity Small Cap Index (FSSNX) costs 0.025%. If you choose FDSCX, do it because you believe in the stock-picking, not for diversification the index fund already gives you."
     ],
     "alternatives": [
@@ -1680,8 +1680,8 @@
       "VSMAX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530925000323/filing10369.htm"
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530926000103/filing13645.htm"
   },
   {
     "ticker": "FDIVX",
@@ -1690,13 +1690,13 @@
     "category": "International",
     "type": "active",
     "strategy": "Actively managed: primarily common stocks of companies outside the U.S., spread across countries and regions.",
-    "expense_ratio": 0.66,
+    "expense_ratio": 0.71,
     "minimum": 0,
     "inception": 1991,
     "best_for": "Investors who want an actively managed, broadly spread foreign stock fund with no minimum",
     "editorial": [
       "FDIVX normally invests primarily in non-U.S. securities, mostly common stocks, and spreads them across different countries and regions. Holdings are chosen by fundamental analysis of each company's finances, its industry position, and market and economic conditions.",
-      "The fee is 0.66% a year, about $66 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the MSCI EAFE Index.",
+      "The fee is 0.71% a year, about $71 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the MSCI EAFE Index.",
       "The caveat is what the index costs. Fidelity International Index (FSPSX) charges 0.035% and Fidelity Total International Index (FTIHX) charges 0.06%, both with no minimum. With any of them you also take on currency swings and foreign-market risk. FDIVX makes sense only if you want a manager deciding which foreign companies to own."
     ],
     "alternatives": [
@@ -1705,8 +1705,8 @@
       "VWILX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000242/filing10368.htm"
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000195/filing13643.htm"
   },
   {
     "ticker": "FIGRX",
@@ -1715,13 +1715,13 @@
     "category": "International",
     "type": "active",
     "strategy": "Actively managed: primarily common stocks of companies outside the U.S., allocated across countries and regions.",
-    "expense_ratio": 0.66,
+    "expense_ratio": 0.8,
     "minimum": 0,
     "inception": 1986,
     "best_for": "Investors who want an actively managed foreign stock fund and have compared it with FDIVX and FOSFX",
     "editorial": [
       "FIGRX normally invests primarily in non-U.S. securities, mostly common stocks, across different countries and regions. If that sounds familiar, it should: the strategy section of its summary prospectus closely matches that of its sibling, Fidelity Diversified International (FDIVX). The funds differ in the stocks their managers pick, not in their stated approach.",
-      "The fee is 0.66% a year, about $66 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the MSCI EAFE Index.",
+      "The fee is 0.80% a year, about $80 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the MSCI EAFE Index.",
       "The caveat: owning this alongside another broad Fidelity international fund mostly adds overlap. A single index fund such as Fidelity International Index (FSPSX, 0.035%) covers developed markets for about $3.50 per $10,000. FIGRX is for investors who want active foreign stock-picking and will accept currency and country risk to get it."
     ],
     "alternatives": [
@@ -1730,8 +1730,8 @@
       "VWILX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000250/filing10368.htm"
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000203/filing13643.htm"
   },
   {
     "ticker": "FOSFX",
@@ -1765,13 +1765,13 @@
     "category": "Emerging Markets",
     "type": "active",
     "strategy": "Actively managed: at least 80% in securities tied to emerging markets, primarily common stocks, allocated across emerging-market countries.",
-    "expense_ratio": 0.86,
+    "expense_ratio": 0.85,
     "minimum": 0,
     "inception": 1990,
     "best_for": "Investors who want a manager choosing emerging-market stocks and accept high volatility",
     "editorial": [
       "FEMKX normally invests at least 80% of assets in issuers in emerging markets or investments tied economically to them, primarily common stocks. The prospectus defines emerging markets broadly, using MSCI's list, the World Bank's low- and middle-income countries, and others the adviser judges similar. Money is spread across different emerging countries.",
-      "The fee is 0.86% a year, about $86 per $10,000, with no purchase minimum. Unlike several other Fidelity stock funds, its fee table shows a plain management fee with no performance adjustment.",
+      "The fee is 0.85% a year, about $85 per $10,000, with no purchase minimum. Unlike several other Fidelity stock funds, its fee table shows a plain management fee with no performance adjustment.",
       "The caveat is that the index version costs about a tenth as much. Fidelity Emerging Markets Index (FPADX) charges 0.075% with no minimum. Emerging markets are volatile to begin with, so most investors should keep any fund like this to a small slice of their stock money."
     ],
     "alternatives": [
@@ -1779,8 +1779,8 @@
       "VEMAX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000246/filing10368.htm"
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000199/filing13643.htm"
   },
   {
     "ticker": "FTBFX",
@@ -1830,7 +1830,7 @@
       "DODIX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000778/filing13335.htm"
   },
   {
@@ -1854,7 +1854,7 @@
       "VSIGX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/751199/000075119926000136/filing13336.htm"
   },
   {
@@ -1905,7 +1905,7 @@
       "FTABX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35373/000003537326000038/filing10986.htm"
   },
   {
@@ -1955,7 +1955,7 @@
       "PIMIX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000118/filing12074.htm"
   },
   {
@@ -1980,7 +1980,7 @@
       "MWTRX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/795422/000079542226000018/filing10990.htm"
   },
   {
@@ -2030,7 +2030,7 @@
       "FPURX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/354046/000035404626000082/filing13577.htm"
   },
   {
@@ -2510,7 +2510,7 @@
       "PRSVX"
     ],
     "added": "2026-12-26",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/754510/000075451026000245/filing13117.htm"
   },
   {
@@ -2520,13 +2520,13 @@
     "category": "Bond",
     "type": "active",
     "strategy": "Actively managed: at least 80% of assets in floating-rate loans and securities, mainly below investment grade, whose interest rates reset periodically.",
-    "expense_ratio": 0.73,
+    "expense_ratio": 0.72,
     "minimum": 0,
     "inception": 2000,
     "best_for": "Investors who want income that adjusts with short-term rates and accept junk-level credit risk",
     "editorial": [
       "Fidelity Floating Rate High Income Fund normally puts at least 80% of assets in floating-rate loans and floating-rate securities, mostly below investment grade (rated below BBB- or the equivalent). Their interest rates reset periodically, so income tends to rise and fall with short-term rates rather than locking in a fixed coupon. The fund can also hold investment-grade debt, money market securities and foreign issuers. Fidelity's fund page gives an inception date of August 16, 2000.",
-      "The fee table shows total annual operating expenses of 0.73%, about $73 per $10,000. That includes 0.08% of acquired fund fees from underlying Fidelity funds, and the prospectus notes that excluding those funds' interest expense the total would be 0.66%. There is no sales load, no 12b-1 fee and no purchase minimum.",
+      "The fee table shows total annual operating expenses of 0.72%, about $72 per $10,000. That includes 0.08% of acquired fund fees from underlying Fidelity funds, and the prospectus notes that excluding those funds' interest expense the total would be 0.66%. There is no sales load, no 12b-1 fee and no purchase minimum.",
       "Floating rates protect against rising interest rates, not against defaults. These are loans to lower-rated companies, which can be hard to sell in a panic and can lose value when credit markets seize up. T. Rowe Price Floating Rate (PRFRX) costs 0.77%; Vanguard's junk-bond fund VWEAX costs 0.12% but holds fixed-rate bonds."
     ],
     "alternatives": [
@@ -2534,8 +2534,8 @@
       "PRFRX"
     ],
     "added": "2026-12-26",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/722574/000072257425000274/filing10380.htm"
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/722574/000072257426000190/filing13674.htm"
   },
   {
     "ticker": "FHIFX",
@@ -2559,7 +2559,7 @@
       "FAGIX"
     ],
     "added": "2026-12-26",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000119/filing12074.htm"
   },
   {
@@ -2619,13 +2619,13 @@
     "category": "Emerging Markets",
     "type": "active",
     "strategy": "Actively managed: at least 80% of assets in emerging-markets issuers, picked by fundamental analysis.",
-    "expense_ratio": 0.97,
+    "expense_ratio": 0.92,
     "minimum": 0,
     "inception": 2011,
     "best_for": "Investors who want an actively managed emerging-markets fund from Fidelity and accept a near-1% fee",
     "editorial": [
       "Fidelity Emerging Markets Discovery Fund normally puts at least 80% of assets in securities of issuers in emerging markets and other investments tied economically to them. Fidelity counts as emerging markets countries MSCI classifies that way, countries the World Bank rates low- to middle-income, and others it judges similar. Fidelity's fund page gives an inception date of November 1, 2011.",
-      "It costs 0.97% a year, about $97 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum.",
+      "It costs 0.92% a year, about $92 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum.",
       "Emerging markets are volatile, and this fee is steep next to index options: Fidelity Emerging Markets Index (FPADX) costs 0.075% and Vanguard's VEMAX 0.13%. Dodge & Cox Emerging Markets Stock (DODEX) is an active alternative at 0.70%. Keep any emerging-markets stake small."
     ],
     "alternatives": [
@@ -2634,8 +2634,8 @@
       "DODEX"
     ],
     "added": "2026-12-26",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000245/filing10368.htm"
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000198/filing13643.htm"
   },
   {
     "ticker": "FIGFX",
@@ -2644,14 +2644,14 @@
     "category": "International",
     "type": "active",
     "strategy": "Actively managed: at least 80% of assets in growth companies, mainly outside the US, including emerging markets.",
-    "expense_ratio": 0.84,
+    "expense_ratio": 0.81,
     "minimum": 0,
     "inception": 2007,
     "best_for": "Investors who want an actively managed international growth fund with no minimum",
     "editorial": [
       "Fidelity International Growth Fund normally puts at least 80% of assets in growth companies, which Fidelity identifies by measures such as above-median earnings, sales or free-cash-flow growth or inclusion in a growth benchmark. It invests mainly in non-US securities, including some emerging markets. Fidelity's fund page gives an inception date of November 1, 2007.",
-      "It costs 0.84% a year, about $84 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum. The management fee can move up or down by as much as 0.20% based on performance against the MSCI EAFE Growth Index.",
-      "Broad international index funds cost next to nothing: FZILX at 0.00% and FSPSX at 0.035%. Vanguard's actively managed International Growth Admiral Shares (VWILX) cost 0.24% but require $50,000. At 0.84% this fund needs its stock picks to beat the index by a wide margin every year."
+      "It costs 0.81% a year, about $81 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum. The management fee can move up or down by as much as 0.20% based on performance against the MSCI EAFE Growth Index.",
+      "Broad international index funds cost next to nothing: FZILX at 0.00% and FSPSX at 0.035%. Vanguard's actively managed International Growth Admiral Shares (VWILX) cost 0.24% but require $50,000. At 0.81% this fund needs its stock picks to beat the index by a wide margin every year."
     ],
     "alternatives": [
       "FZILX",
@@ -2659,8 +2659,8 @@
       "VWILX"
     ],
     "added": "2026-12-26",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000252/filing10368.htm"
+    "verified": "2026-12-31",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000205/filing13643.htm"
   },
   {
     "ticker": "FBIIX",
@@ -2683,7 +2683,7 @@
       "VTABX"
     ],
     "added": "2026-12-26",
-    "verified": "2026-12-26",
+    "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000095/filing10985.htm"
   },
   {
