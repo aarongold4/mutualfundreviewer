@@ -44,7 +44,7 @@
       "FZROX",
       "SWTSX"
     ],
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000078/filing11574.htm"
   },
   {
@@ -115,8 +115,8 @@
       "VFIAX",
       "FZROX"
     ],
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911825000477/filing10367.htm"
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000227/filing13672.htm"
   },
   {
     "ticker": "FZIPX",
@@ -184,7 +184,7 @@
       "FTIHX",
       "SWISX"
     ],
-    "verified": "2026-12-27",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000077/filing11574.htm"
   },
   {
@@ -207,8 +207,8 @@
       "FTIHX",
       "VTIAX"
     ],
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531525001300/filing10370.htm"
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000939/filing13646.htm"
   },
   {
     "ticker": "FXNAX",
@@ -253,7 +253,7 @@
       "FZIPX",
       "FSMDX"
     ],
-    "verified": "2026-12-27",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000074/filing11574.htm"
   },
   {
@@ -299,7 +299,7 @@
       "FSMAX",
       "FSSNX"
     ],
-    "verified": "2026-12-27",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000394/filing12077.htm"
   },
   {
@@ -322,7 +322,7 @@
       "FBGRX",
       "TRBCX"
     ],
-    "verified": "2026-12-27",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000392/filing12077.htm"
   },
   {
@@ -394,7 +394,7 @@
       "FXAIX",
       "FCNTX"
     ],
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/61397/000006139726000082/filing11836.htm"
   },
   {
@@ -441,7 +441,7 @@
       "VBIAX",
       "VWELX"
     ],
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/81205/000008120526000143/filing13337.htm"
   },
   {
@@ -682,7 +682,7 @@
       "PRHSX"
     ],
     "added": "2026-12-10",
-    "verified": "2026-12-27",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000247/filing11573.htm"
   },
   {
@@ -802,7 +802,7 @@
       "VTSAX"
     ],
     "added": "2026-12-10",
-    "verified": "2026-12-27",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000253/filing11573.htm"
   },
   {
@@ -994,7 +994,7 @@
       "VTSAX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000273/filing11573.htm"
   },
   {
@@ -1115,7 +1115,7 @@
       "VSIGX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000232/filing11575.htm"
   },
   {
@@ -1212,7 +1212,7 @@
       "VGSLX"
     ],
     "added": "2026-12-11",
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000596/filing13118.htm"
   },
   {
@@ -1630,7 +1630,7 @@
       "FLPSX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000149/filing12076.htm"
   },
   {
@@ -1655,7 +1655,7 @@
       "VSMAX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-27",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000152/filing12076.htm"
   },
   {
@@ -1740,14 +1740,14 @@
     "category": "International",
     "type": "active",
     "strategy": "Actively managed: at least 80% in non-U.S. securities, primarily common stocks, allocated across countries and regions.",
-    "expense_ratio": 0.67,
+    "expense_ratio": 0.54,
     "minimum": 0,
     "inception": 1984,
     "best_for": "Investors who want a long-established active foreign stock fund with no minimum",
     "editorial": [
       "FOSFX normally invests at least 80% of assets in non-U.S. securities, primarily common stocks, spread across different countries and regions. That 80% floor is a firmer commitment than the \"primarily\" wording in the prospectuses of its siblings FDIVX and FIGRX. The fund dates to 1984.",
-      "The fee is 0.67% a year, about $67 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the MSCI EAFE Index. FOSFX is the no-load retail class. The Fidelity Advisor version's Class A shares carry a sales charge of up to 5.75%.",
-      "The caveat is the usual one for active foreign funds. Fidelity International Index (FSPSX) costs 0.035%, so FOSFX has to beat it by more than 0.6 percentage points a year just to break even on fees. Currency and country risk come with both."
+      "The fee is 0.54% a year, about $54 per $10,000, with no purchase minimum. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the MSCI EAFE Index. FOSFX is the no-load retail class. The Fidelity Advisor version's Class A shares carry a sales charge of up to 5.75%.",
+      "The caveat is the usual one for active foreign funds. Fidelity International Index (FSPSX) costs 0.035%, so FOSFX has to beat it by about half a percentage point a year just to break even on fees. Currency and country risk come with both."
     ],
     "alternatives": [
       "FSPSX",
@@ -1755,8 +1755,8 @@
       "VWILX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000259/filing10368.htm"
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000212/filing13643.htm"
   },
   {
     "ticker": "FEMKX",
@@ -1879,7 +1879,7 @@
       "VFSUX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000786/filing13335.htm"
   },
   {
@@ -2004,7 +2004,7 @@
       "PIMIX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000046/filing10987.htm"
   },
   {
@@ -2055,7 +2055,7 @@
       "VGIAX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/707823/000070782326000029/filing10689.htm"
   },
   {
@@ -2065,14 +2065,14 @@
     "category": "S&P 500 / Large Blend",
     "type": "active",
     "strategy": "Actively managed: primarily common stocks, growth and/or value, U.S. or foreign, picked through company-by-company research.",
-    "expense_ratio": 0.66,
+    "expense_ratio": 0.83,
     "minimum": 0,
     "inception": 1986,
     "best_for": "Investors who want a flexible, go-anywhere active stock fund alongside an index core",
     "editorial": [
       "FDCAX invests mainly in common stocks and gives its manager a lot of room. It can own growth stocks, value stocks or both, from U.S. or foreign companies. The summary prospectus lists no company-size limit and no required tilt, so what you own depends on the manager's research.",
-      "The fee is 0.66% a year, about $66 per $10,000, with no purchase minimum. That total includes 0.03% for other funds it owns. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the S&P 500 Index. Because that is its yardstick, we file it under large blend.",
-      "The caveat is cost and turnover. Fidelity 500 Index (FXAIX) covers the same yardstick for 0.015%. FDCAX also reported 84% portfolio turnover in its most recent fiscal year, and the prospectus notes that higher turnover can mean higher taxes in a taxable account. If you want it, an IRA is the tidier home."
+      "The fee is 0.83% a year, about $83 per $10,000, with no purchase minimum. That total includes 0.09% for other funds it owns. The management fee is performance-adjusted: it can move up or down by as much as 0.20 percentage points depending on how the fund does against the S&P 500 Index. Because that is its yardstick, we file it under large blend.",
+      "The caveat is cost and turnover. Fidelity 500 Index (FXAIX) covers the same yardstick for 0.015%. FDCAX also reported 98% portfolio turnover in its most recent fiscal year, and the prospectus notes that higher turnover can mean higher taxes in a taxable account. If you want it, an IRA is the tidier home."
     ],
     "alternatives": [
       "FXAIX",
@@ -2080,8 +2080,8 @@
       "VFIAX"
     ],
     "added": "2026-12-16",
-    "verified": "2026-12-27",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530925000320/filing10369.htm"
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530926000100/filing13645.htm"
   },
   {
     "ticker": "FFIDX",
@@ -2584,7 +2584,7 @@
       "FGOVX"
     ],
     "added": "2026-12-26",
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/751199/000075119926000137/filing13336.htm"
   },
   {
@@ -2594,13 +2594,13 @@
     "category": "International",
     "type": "active",
     "strategy": "Actively managed single-country fund: at least 80% of assets in Japanese issuers, mainly common stocks, picked by fundamental analysis.",
-    "expense_ratio": 0.74,
+    "expense_ratio": 0.92,
     "minimum": 0,
     "inception": 1992,
     "best_for": "Investors who want a dedicated, actively managed Japan stock allocation with no minimum",
     "editorial": [
       "Fidelity Japan Fund normally puts at least 80% of assets in securities of Japanese issuers and other investments tied economically to Japan, mainly common stocks. Fidelity picks stocks through fundamental analysis of each company's financial condition and industry position. Fidelity's fund page gives an inception date of September 15, 1992.",
-      "The fund costs 0.74% a year, about $74 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum. The management fee can move up or down by as much as 0.20% depending on performance against the TOPIX (Tokyo Stock Price Index).",
+      "The fund costs 0.92% a year, about $92 per $10,000. There is no sales load, no 12b-1 fee and no purchase minimum. The management fee can move up or down by as much as 0.20% depending on performance against the TOPIX (Tokyo Stock Price Index).",
       "Putting money in a single country is a concentrated bet; most investors get Japan through a broad international fund. Japan is a big piece of FSPSX (0.035%) and of Vanguard's Pacific Stock Index (VPADX, 0.09%). Use this only if you deliberately want extra Japan exposure and an active manager to choose the stocks."
     ],
     "alternatives": [
@@ -2609,8 +2609,8 @@
       "FZILX"
     ],
     "added": "2026-12-26",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482225000256/filing10368.htm"
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000209/filing13643.htm"
   },
   {
     "ticker": "FEDDX",

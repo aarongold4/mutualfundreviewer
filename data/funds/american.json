@@ -239,22 +239,22 @@
     "category": "Emerging Markets",
     "type": "active",
     "strategy": "Multi-manager active stock fund focused on companies with significant exposure to developing countries, wherever they are based.",
-    "expense_ratio": 0.96,
+    "expense_ratio": 0.94,
     "minimum": 250,
     "inception": 1999,
     "best_for": "Advisor clients who want emerging-markets growth without owning only emerging-market-listed stocks",
     "editorial": [
       "New World invests mainly in stocks of companies with significant exposure to developing countries. That can include companies based in developed countries if the adviser judges that a significant share of their assets or revenues, generally 20% or more, comes from developing countries. So it is a broader, blended emerging-markets bet than a pure index fund.",
-      "Class A shares cost 0.96% a year, about $96 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 5.75% on purchases, as much as $575 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
-      "At 0.96% plus a possible load, it is one of the pricier funds on this list. Fidelity Emerging Markets Index (FPADX) charges 0.075% and Vanguard Emerging Markets Stock Index Admiral (VEMAX) charges 0.13%, though both hold only emerging-market companies and will behave differently from New World."
+      "Class A shares cost 0.94% a year, about $94 per $10,000, and the minimum to open an account is $250. They also carry a sales charge of up to 5.75% on purchases, as much as $575 on a $10,000 investment, which is reduced on larger purchases and can be waived in some cases. Check which share class you actually own before judging the fee.",
+      "At 0.94% plus a possible load, it is one of the pricier funds on this list. Fidelity Emerging Markets Index (FPADX) charges 0.075% and Vanguard Emerging Markets Stock Index Admiral (VEMAX) charges 0.13%, though both hold only emerging-market companies and will behave differently from New World."
     ],
     "alternatives": [
       "FPADX",
       "VEMAX"
     ],
     "added": "2026-12-22",
-    "verified": "2026-12-26",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1073330/000005193125001495/nwf497k.htm"
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1073330/000005193126001360/nwf497k.htm"
   },
   {
     "ticker": "ANEFX",
@@ -302,7 +302,7 @@
       "CWGIX"
     ],
     "added": "2026-12-22",
-    "verified": "2026-12-26",
+    "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/858744/000005193126001192/scwf497k.htm"
   },
   {
