@@ -3253,5 +3253,78 @@
     "added": "2026-12-31",
     "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000245/filing11573.htm"
+  },
+  {
+    "ticker": "FHKCX",
+    "name": "Fidelity China Region Fund",
+    "family": "Fidelity",
+    "category": "Emerging Markets",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in securities of Hong Kong, Taiwanese and Chinese issuers and other investments tied economically to the China region.",
+    "expense_ratio": 0.88,
+    "minimum": 0,
+    "inception": 1995,
+    "best_for": "Investors who want a deliberate, single-region bet on Greater China",
+    "editorial": [
+      "Fidelity China Region Fund normally invests at least 80% of assets in securities of Hong Kong, Taiwanese and Chinese companies and other investments tied economically to the region. Turnover was 51% in the latest fiscal year. Fidelity dates the fund to November 1, 1995.",
+      "Total annual operating expenses are 0.88%, about $88 per $10,000. There is no purchase minimum, load or 12b-1 fee.",
+      "A one-region fund is a concentrated bet on one economy and its politics. Most investors get enough China through a broad emerging-markets index: Fidelity Emerging Markets Index (FPADX) costs 0.075% and Vanguard Emerging Markets Stock Index Admiral (VEMAX) 0.13%."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX",
+      "PRASX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000194/filing13643.htm"
+  },
+  {
+    "ticker": "FICDX",
+    "name": "Fidelity Canada Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in securities of Canadian issuers and other investments tied economically to Canada.",
+    "expense_ratio": 0.64,
+    "minimum": 0,
+    "inception": 1987,
+    "best_for": "Investors who want a deliberate, single-country position in Canadian stocks",
+    "editorial": [
+      "Fidelity Canada Fund normally invests at least 80% of assets in securities of Canadian companies and other investments tied economically to Canada. Turnover was 15% in the latest fiscal year. Fidelity dates the fund to November 17, 1987.",
+      "Total annual operating expenses are 0.64%, about $64 per $10,000. That includes a management fee that moves up or down by as much as 0.20% depending on performance versus the S&P/TSX Composite Index, so the cost can change from year to year. There is no purchase minimum, load or 12b-1 fee.",
+      "A single-country fund adds concentration most portfolios don't need. Canada is already part of a broad international index fund such as Fidelity Total International Index (FTIHX, 0.06%) or Vanguard Total International Stock Index Admiral (VTIAX, 0.09%)."
+    ],
+    "alternatives": [
+      "FTIHX",
+      "VTIAX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000193/filing13643.htm"
+  },
+  {
+    "ticker": "FVDFX",
+    "name": "Fidelity Value Discovery Fund",
+    "family": "Fidelity",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed: mainly common stocks, at least 80% in companies the adviser considers undervalued on measures such as free-cash-flow yield and enterprise value to earnings.",
+    "expense_ratio": 0.45,
+    "minimum": 0,
+    "inception": 2002,
+    "best_for": "Investors who want a low-cost active value fund with no minimum",
+    "editorial": [
+      "Fidelity Value Discovery Fund normally invests at least 80% of assets in value companies, meaning stocks the adviser believes the market is undervaluing. It looks at measures such as free-cash-flow yield and enterprise value relative to earnings, and whether a stock sits in a third-party value benchmark. Turnover was 92% in the latest fiscal year. Fidelity dates the fund to December 10, 2002.",
+      "Total annual operating expenses are 0.45%, about $45 per $10,000. The management fee can move up or down by as much as 0.20% based on performance, so the cost can change. There is no purchase minimum, load or 12b-1 fee.",
+      "For an active fund that is a reasonable price, but a value index is cheaper still: Schwab U.S. Large-Cap Value Index (SWLVX) costs 0.035% and Vanguard Value Index Admiral (VVIAX) 0.05%."
+    ],
+    "alternatives": [
+      "SWLVX",
+      "VVIAX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/81205/000008120526000082/filing13116.htm"
   }
 ]

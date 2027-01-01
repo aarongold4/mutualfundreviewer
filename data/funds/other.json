@@ -2415,5 +2415,299 @@
     "added": "2026-12-31",
     "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1548609/000089418926029962/ck0001548609-20261029.htm"
+  },
+  {
+    "ticker": "TWGIX",
+    "name": "American Century Growth Fund (I Class)",
+    "family": "American Century",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed large-company growth stocks chosen for signs of business improvement such as accelerating earnings or revenue growth; mostly U.S., some foreign.",
+    "expense_ratio": 0.63,
+    "minimum": 5000000,
+    "inception": 1997,
+    "best_for": "Institutional investors who want American Century's large-cap growth fund at its lower I Class price",
+    "editorial": [
+      "American Century Growth Fund looks for larger companies showing business improvement, such as faster earnings or revenue growth or rising cash flow, based on company-by-company analysis rather than economic forecasts. It invests mainly in U.S. stocks but can buy foreign ones, and it may write covered calls on part of its holdings. The I Class dates to June 16, 1997.",
+      "The I Class costs 0.63% a year, about $63 per $10,000, compared with 0.83% for the Investor Class (TWCGX). The I Class minimum is generally $5 million ($3 million for endowments and foundations), although American Century says it can be waived, so most people reach this class only through a retirement plan or an adviser.",
+      "Large-cap growth stocks are cheap to index. Schwab U.S. Large-Cap Growth Index (SWLGX) costs 0.035% and Vanguard Growth Index Admiral (VIGAX) 0.05%, so the active manager has to beat the index by more than half a percent a year just to break even."
+    ],
+    "alternatives": [
+      "SWLGX",
+      "VIGAX",
+      "TWCGX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/100334/000010033426000065/acmf08012615cgrowth497k.htm"
+  },
+  {
+    "ticker": "BRUFX",
+    "name": "Bruce Fund",
+    "family": "Bruce",
+    "category": "Balanced / Allocation",
+    "type": "active",
+    "strategy": "Actively managed mix of U.S. stocks and bonds, including convertible bonds and zero-coupon government bonds; stock picks lean toward small and micro-cap companies.",
+    "expense_ratio": 0.57,
+    "minimum": 1000,
+    "inception": 1967,
+    "best_for": "Patient investors who want an idiosyncratic, low-turnover stock-and-bond fund run by a small family firm",
+    "editorial": [
+      "Bruce Fund seeks long-term capital appreciation by owning domestic common stocks and bonds, including convertible bonds and zero-coupon government bonds. It can buy stocks of any size but focuses on smaller and micro-cap companies, using both growth and value criteria. Turnover was just 5% in the latest fiscal year. The fund was incorporated in 1967 and took the Bruce Fund name in 1983; it has a single share class.",
+      "Total annual operating expenses are 0.57%, about $57 per $10,000, including 0.01% of acquired-fund fees. The minimum is $1,000 for all account types, and additional purchases must be at least $500.",
+      "This is an unusual blend, not a classic 60/40 fund, and a tilt toward tiny companies and zero-coupon bonds can swing hard. If you want a plain stock-and-bond mix, Vanguard Balanced Index Admiral (VBIAX) costs 0.07%."
+    ],
+    "alternatives": [
+      "VBIAX",
+      "MAPOX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/47071/000158064226007089/bruce-fund_485b.htm"
+  },
+  {
+    "ticker": "WMICX",
+    "name": "Wasatch Micro Cap Fund (Investor Class)",
+    "family": "Wasatch",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in micro-cap stocks (below the larger of $1.5 billion or the largest company in the Russell Microcap Index at purchase), mainly growing companies.",
+    "expense_ratio": 1.64,
+    "minimum": 2000,
+    "inception": 1995,
+    "best_for": "Aggressive investors who want a dedicated micro-cap growth manager and accept a high fee",
+    "editorial": [
+      "Wasatch Micro Cap Fund invests primarily in growing micro-cap companies. It normally keeps at least 80% of net assets in stocks whose market value at purchase is below the larger of $1.5 billion or the biggest company in the Russell Microcap Index. Turnover was 87% in the latest fiscal year. Wasatch dates the Investor Class to June 19, 1995, and the fund is open to new investors.",
+      "Total annual operating expenses are 1.64%, about $164 per $10,000, mostly a 1.50% management fee. The Investor Class minimum is $2,000, or $1,000 with an automatic investment plan.",
+      "Micro caps are the most volatile corner of the stock market, and this fee is more than 30 times what a broad small-cap index fund charges. Fidelity Small Cap Index (FSSNX) costs 0.025% and Vanguard Small-Cap Growth Index Admiral (VSGAX) 0.07%, though neither goes as small as this fund."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "VSGAX",
+      "WAMVX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/806633/000119312526031275/d44248d497k.htm"
+  },
+  {
+    "ticker": "WAMVX",
+    "name": "Wasatch Micro Cap Value Fund (Investor Class)",
+    "family": "Wasatch",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in micro-cap stocks (below the larger of $1.5 billion or the largest company in the Russell Microcap Index at purchase), with a value approach.",
+    "expense_ratio": 1.68,
+    "minimum": 2000,
+    "inception": 2003,
+    "best_for": "Investors who want a value-leaning micro-cap manager and accept a high fee",
+    "editorial": [
+      "Wasatch Micro Cap Value Fund invests primarily in micro-cap companies, keeping at least 80% of net assets in stocks whose market value at purchase is below the larger of $1.5 billion or the biggest company in the Russell Microcap Index. Turnover was 69% in the latest fiscal year. Wasatch dates the Investor Class to July 28, 2003, and the fund is open to new investors.",
+      "Investor Class expenses are 1.68% a year, about $168 per $10,000, mostly a 1.50% management fee. The minimum is $2,000, or $1,000 with an automatic investment plan.",
+      "That is a steep price in a volatile part of the market. Fidelity Small Cap Index (FSSNX, 0.025%) and Vanguard Small-Cap Value Index Admiral (VSIAX, 0.07%) cost a small fraction of it, though they hold larger companies than this fund."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "VSIAX",
+      "WMICX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/806633/000119312526031291/d810873d497k.htm"
+  },
+  {
+    "ticker": "VALAX",
+    "name": "Al Frank Fund (Advisor Class)",
+    "family": "Al Frank",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed value stocks: screens 6,000+ stocks for low price-to-earnings, price-to-book and price-to-sales ratios and holds them until they reach the adviser's target price.",
+    "expense_ratio": 1.25,
+    "minimum": 1000,
+    "inception": 2006,
+    "best_for": "Contrarian value investors who want a low-turnover, buy-and-hold stock picker",
+    "editorial": [
+      "Al Frank Fund buys stocks the adviser believes are out of favor and undervalued, then tries to hold them until they reach fair value. It screens more than 6,000 stocks for low price-to-earnings, price-to-book and price-to-sales ratios relative to their history, industry or the market, and sets a target price for each. It can own U.S.-traded foreign stocks and ADRs. Turnover was 4.80% in the latest fiscal year. The Advisor Class commenced operations on April 30, 2006, and is now the fund's only share class.",
+      "Advisor Class expenses are 1.25% a year after a fee waiver (1.49% before it), about $125 per $10,000; the cap runs through April 30, 2028. The minimum is $1,000. The adviser named a second co-manager in December 2026.",
+      "Value investing is available far more cheaply: Schwab U.S. Large-Cap Value Index (SWLVX) costs 0.035% and Vanguard Value Index Admiral (VVIAX) 0.05%."
+    ],
+    "alternatives": [
+      "SWLVX",
+      "VVIAX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1518042/000158064226003070/nlftii-alfrank_497k.htm"
+  },
+  {
+    "ticker": "LLSCX",
+    "name": "Longleaf Partners Small-Cap Fund",
+    "family": "Longleaf",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed, non-diversified: 15 to 25 small-cap U.S. companies the adviser judges to be strong businesses with good management, bought at about 60% or less of its appraisal of their value.",
+    "expense_ratio": 0.95,
+    "minimum": 10000,
+    "inception": 1989,
+    "best_for": "Patient investors who want a very concentrated deep-value small-cap fund",
+    "editorial": [
+      "Longleaf Partners Small-Cap Fund buys a limited number of small U.S. companies that Southeastern Asset Management considers strong, understandable businesses with capable, shareholder-oriented management, at a price typically 60% or less of its estimate of their value. The fund is non-diversified and generally holds 15 to 25 companies. Turnover was 59% in the latest fiscal year. Its initial public offering was February 21, 1989.",
+      "Total annual operating expenses are 0.95% after an expense reimbursement (1.02% before it), about $95 per $10,000; the cap runs through at least April 30, 2027. The minimum initial purchase is $10,000.",
+      "With so few holdings, results can differ sharply from the small-cap market in either direction. For broad small-cap exposure, Fidelity Small Cap Index (FSSNX) costs 0.025% and Vanguard Small-Cap Value Index Admiral (VSIAX) 0.07%. Longleaf's large-cap sibling is Longleaf Partners Fund (LLPFX)."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "VSIAX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/806636/000158064226002841/longleafpartners-smcap497k.htm"
+  },
+  {
+    "ticker": "FPNIX",
+    "name": "FPA New Income Fund (Institutional Class)",
+    "family": "FPA",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed bond fund: at least 75% of total assets in debt rated A- or better and cash equivalents, across corporates, munis, loans, asset-backed and other debt.",
+    "expense_ratio": 0.45,
+    "minimum": 1500,
+    "inception": 1966,
+    "best_for": "Conservative bond investors who put capital preservation ahead of yield",
+    "editorial": [
+      "FPA New Income Fund invests mainly in a diversified portfolio of debt instruments, cash and cash equivalents. At least 75% of total assets must be in debt rated A- or better, or in cash equivalents, and it may hold corporate bonds, municipal bonds, bank loans and other debt. The current fund took over FPA New Income, Inc. on July 28, 2023; that predecessor commenced operations in 1966.",
+      "Institutional Class expenses are 0.45% a year after an expense reimbursement (0.59% before it), about $45 per $10,000. The reimbursement is contractual through January 31, 2027, so check the next prospectus. Despite the class name, the minimum is $1,500.",
+      "This is a cautious, high-quality bond manager. For core bond exposure at index cost, Fidelity U.S. Bond Index (FXNAX) costs 0.025% and Vanguard Total Bond Market Index Admiral (VBTLX) 0.04%."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/924727/000110465926009064/tm261903d4_497k.htm"
+  },
+  {
+    "ticker": "POLIX",
+    "name": "Polen Growth Fund (Institutional)",
+    "family": "Polen",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed, non-diversified: focused portfolio of large-cap growth companies (market caps above $10 billion at purchase) that the adviser believes have a sustainable competitive advantage.",
+    "expense_ratio": 0.99,
+    "minimum": 100000,
+    "inception": 2010,
+    "best_for": "Investors with $100,000 who want Polen's concentrated quality-growth approach at the lower share-class price",
+    "editorial": [
+      "Polen Growth Fund owns a focused portfolio of large companies, with market caps above $10 billion when bought, that the adviser believes have a sustainable competitive advantage. A company must pass Polen's growth screen, based on growth indexes or its own scoring, to qualify. The fund is non-diversified, and the Institutional Class dates to September 15, 2010.",
+      "Institutional shares cost 0.99% a year, about $99 per $10,000, with no 12b-1 fee. The minimum is $100,000 for regular accounts and IRAs. The Investor Class (POLRX) needs only $3,000 but costs 1.24%.",
+      "Even at 0.99%, large-cap growth is cheap to index: Schwab U.S. Large-Cap Growth Index (SWLGX) charges 0.035% and Vanguard Growth Index Admiral (VIGAX) 0.05%. A focused portfolio will depart sharply from the index, in both directions."
+    ],
+    "alternatives": [
+      "SWLGX",
+      "VIGAX",
+      "POLRX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1388485/000182912626009601/fundvantage_497k.htm"
+  },
+  {
+    "ticker": "HIINX",
+    "name": "Harbor International Fund (Investor Class)",
+    "family": "Harbor",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed developed-market foreign stock fund (at least 65% in foreign stocks, mainly Europe and Asia Pacific), subadvised with a 'capital cycle' approach.",
+    "expense_ratio": 1.14,
+    "minimum": 2500,
+    "inception": 2002,
+    "best_for": "Small investors who want Harbor International's active process and can't meet the $50,000 institutional minimum",
+    "editorial": [
+      "Harbor International Fund invests at least 65% of total assets in common and preferred stocks of foreign companies, mainly in developed markets across Europe and Asia Pacific. The subadvisor uses a 'capital cycle' approach, looking at how new capital and competition flow into and out of industries and how management allocates capital. Turnover was 17% in the latest fiscal year. Harbor dates the Investor Class to November 1, 2002.",
+      "Investor Class expenses are 1.14% a year after an expense reimbursement (1.23% before it), about $114 per $10,000; the cap runs through February 28, 2027. The minimum is $2,500, or $1,000 for an IRA. The same fund's Institutional Class (HAINX) costs 0.80% but needs $50,000.",
+      "That is a high price for developed foreign stocks: Fidelity International Index (FSPSX, 0.035%) and Vanguard Developed Markets Index Admiral (VTMGX, 0.05%) cover similar markets for a tiny fraction of the cost."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "VTMGX",
+      "HAINX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/793769/000119312526078671/d32398d497k.htm"
+  },
+  {
+    "ticker": "MSCFX",
+    "name": "Mairs & Power Small Cap Fund",
+    "family": "Mairs & Power",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in U.S. common stocks of small companies within the market-cap range of the Russell 2000 Index.",
+    "expense_ratio": 0.97,
+    "minimum": 2500,
+    "inception": 2011,
+    "best_for": "Investors who want a low-turnover, Midwest-based small-cap stock picker",
+    "editorial": [
+      "Mairs & Power Small Cap Fund normally invests at least 80% of net assets in U.S. common stocks of small companies, defined as those within the market-cap range of the Russell 2000 Index. Turnover was 19% in the latest fiscal year. The current fund took over its predecessor in an April 29, 2022 reorganization; the predecessor fund's inception was in 2011.",
+      "Total annual operating expenses are 0.97%, about $97 per $10,000. The minimum is $2,500, or $1,000 for an IRA, with $100 for later purchases.",
+      "Small-cap index funds cost a sliver of that: Fidelity Small Cap Index (FSSNX) charges 0.025% and Vanguard Small-Cap Index Admiral (VSMAX) 0.05%."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "VSMAX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141819/000089418926013959/mairspowersmallcapfundsumm.htm"
+  },
+  {
+    "ticker": "OSTIX",
+    "name": "Osterweis Strategic Income Fund",
+    "family": "Osterweis",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed, flexible income fund: bonds of any credit quality or maturity (including high yield, convertibles, floating-rate and foreign debt), with no duration or credit-quality target.",
+    "expense_ratio": 0.86,
+    "minimum": 5000,
+    "inception": 2002,
+    "best_for": "Income investors who want a flexible, credit-focused manager rather than a core bond fund",
+    "editorial": [
+      "Osterweis Strategic Income Fund invests primarily in income-producing securities and is not tied to any duration or credit-quality target. It can hold Treasuries and agencies, investment-grade and high-yield corporate bonds, floating-rate and convertible debt, foreign debt and preferred stock, and the prospectus also allows it to invest heavily in dividend-paying stocks. Turnover was 37% in the latest fiscal year. The fund commenced operations on August 30, 2002.",
+      "Total annual operating expenses are 0.86%, about $86 per $10,000, including 0.01% of acquired-fund fees. The minimum is $5,000 for regular accounts and $1,500 for retirement and custodial accounts.",
+      "With the freedom to own junk bonds and stocks, this fund can behave very differently from a core bond holding. For steady ballast, Fidelity U.S. Bond Index (FXNAX, 0.025%) and Vanguard Total Bond Market Index Admiral (VBTLX, 0.04%) cost far less."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "FADMX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/811030/000089418926020812/osterweisstrategicincomefu.htm"
+  },
+  {
+    "ticker": "LSGRX",
+    "name": "Loomis Sayles Growth Fund (Class Y)",
+    "family": "Loomis Sayles",
+    "category": "Large Growth",
+    "type": "active",
+    "strategy": "Actively managed, low-turnover large-cap growth stocks with sustainable competitive advantages, bought when they trade well below the manager's estimate of intrinsic value.",
+    "expense_ratio": 0.65,
+    "minimum": 100000,
+    "inception": 1991,
+    "best_for": "Investors who can reach Class Y and want a patient, valuation-aware growth manager",
+    "editorial": [
+      "Loomis Sayles Growth Fund invests mainly in stocks, focusing on large companies, though it can buy any size. The manager looks for durable competitive advantages, long-term growth drivers and high cash-flow returns, and aims to buy when a stock trades at a significant discount to its estimated intrinsic value. Turnover was just 7% in the latest fiscal year. The fund commenced operations on May 16, 1991, and Loomis Sayles dates Class Y to that date.",
+      "Class Y costs 0.65% a year after a small waiver (0.66% before it), about $65 per $10,000. The minimum is generally $100,000, though it is waived for fee-based advisory programs and certain retirement plans.",
+      "Large-cap growth indexes are much cheaper: Schwab U.S. Large-Cap Growth Index (SWLGX) costs 0.035% and Vanguard Growth Index Admiral (VIGAX) 0.05%."
+    ],
+    "alternatives": [
+      "SWLGX",
+      "VIGAX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/872649/000119312526032042/d20601d497k.htm"
   }
 ]

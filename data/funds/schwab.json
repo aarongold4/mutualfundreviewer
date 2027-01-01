@@ -790,5 +790,78 @@
     "added": "2026-12-31",
     "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/904333/000110465926018693/tm262483-31_497k.htm"
+  },
+  {
+    "ticker": "SFENX",
+    "name": "Schwab Fundamental Emerging Markets Equity Index Fund",
+    "family": "Schwab",
+    "category": "Emerging Markets",
+    "type": "index",
+    "strategy": "Index fund: holds stocks in the RAFI Fundamental High Liquidity Emerging Markets Index, which weights companies by sales, cash flow and dividends plus buybacks rather than market value.",
+    "expense_ratio": 0.39,
+    "minimum": 0,
+    "inception": 2008,
+    "best_for": "Emerging-markets investors who want a value-leaning, fundamentally weighted index with no minimum",
+    "editorial": [
+      "Schwab Fundamental Emerging Markets Equity Index Fund generally invests in the stocks of the RAFI Fundamental High Liquidity Emerging Markets Index. Instead of weighting companies by market value, the index ranks and weights them by adjusted sales, retained operating cash flow, and dividends plus buybacks, and covers the larger companies in emerging markets. Schwab dates the fund to January 31, 2008.",
+      "Total annual operating expenses are 0.39%, about $39 per $10,000. There is no minimum initial investment.",
+      "Fundamental weighting tilts toward cheaper stocks, which helps in some years and hurts in others. A plain market-cap index is far cheaper: Fidelity Emerging Markets Index (FPADX) costs 0.075% and Vanguard Emerging Markets Stock Index Admiral (VEMAX) 0.13%."
+    ],
+    "alternatives": [
+      "FPADX",
+      "VEMAX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/904333/000088454626000044/c497k.htm"
+  },
+  {
+    "ticker": "SFILX",
+    "name": "Schwab Fundamental International Small Equity Index Fund",
+    "family": "Schwab",
+    "category": "International",
+    "type": "index",
+    "strategy": "Index fund: holds stocks in the RAFI Fundamental High Liquidity Developed ex US Small Index, weighting small foreign companies by sales, cash flow and dividends plus buybacks.",
+    "expense_ratio": 0.39,
+    "minimum": 0,
+    "inception": 2008,
+    "best_for": "Investors who want foreign small caps through a fundamentally weighted index with no minimum",
+    "editorial": [
+      "Schwab Fundamental International Small Equity Index Fund generally invests in the stocks of the RAFI Fundamental High Liquidity Developed ex US Small Index. The index covers smaller companies in developed markets outside the U.S. and weights them by adjusted sales, retained operating cash flow, and dividends plus buybacks rather than market value. Schwab dates the fund to January 31, 2008.",
+      "Total annual operating expenses are 0.39%, about $39 per $10,000. There is no minimum initial investment.",
+      "Foreign small caps can add diversification, but this approach costs more than a cap-weighted alternative: Vanguard FTSE All-World ex-US Small-Cap Index Admiral (VFSAX) costs 0.16%. For Schwab's large-company version, see Schwab Fundamental International Equity Index (SFNNX, 0.25%)."
+    ],
+    "alternatives": [
+      "VFSAX",
+      "SFNNX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/904333/000088454626000045/c497k.htm"
+  },
+  {
+    "ticker": "SFREX",
+    "name": "Schwab Fundamental Global Real Estate Index Fund",
+    "family": "Schwab",
+    "category": "Sector",
+    "type": "index",
+    "strategy": "Index fund: holds real estate companies and REITs in U.S. and foreign markets from the RAFI Fundamental High Liquidity Global Real Estate Index, weighted by fundamentals rather than market value.",
+    "expense_ratio": 0.39,
+    "minimum": 0,
+    "inception": 2014,
+    "best_for": "Investors who want global real estate stocks in one index fund with no minimum",
+    "editorial": [
+      "Schwab Fundamental Global Real Estate Index Fund generally invests in the stocks of the RAFI Fundamental High Liquidity Global Real Estate Index. The index holds real estate companies and REITs in U.S. and foreign markets, including emerging markets, and excludes timber REITs. Before June 22, 2024 the fund followed a different RAFI real estate index. Schwab dates the fund to October 22, 2014.",
+      "Total annual operating expenses are 0.39%, about $39 per $10,000. There is no minimum initial investment.",
+      "Real estate is a single sector, so this belongs in the side pocket of a portfolio, not the core. Cheaper pieces are available: Fidelity Real Estate Index (FSRNX, 0.07%) for U.S. REITs and Vanguard Global ex-U.S. Real Estate Index Admiral (VGRLX, 0.12%) for the rest of the world."
+    ],
+    "alternatives": [
+      "FSRNX",
+      "VGRLX",
+      "VGSLX"
+    ],
+    "added": "2027-01-01",
+    "verified": "2027-01-01",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/904333/000088454626000288/c497k.htm"
   }
 ]
