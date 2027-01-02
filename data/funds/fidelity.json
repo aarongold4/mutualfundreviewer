@@ -21,7 +21,7 @@
       "FNILX",
       "FZROX"
     ],
-    "verified": "2026-12-27",
+    "verified": "2027-01-02",
     "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000073/filing11574.htm"
   },
   {
@@ -69,8 +69,8 @@
       "SWTSX",
       "FNILX"
     ],
-    "verified": "2026-12-27",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911825000478/filing10367.htm"
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000228/filing13672.htm"
   },
   {
     "ticker": "FZILX",
@@ -92,8 +92,8 @@
       "VTIAX",
       "FSPSX"
     ],
-    "verified": "2026-12-27",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911825000476/filing10367.htm"
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000226/filing13672.htm"
   },
   {
     "ticker": "FNILX",
@@ -138,8 +138,8 @@
       "VEXAX",
       "FZROX"
     ],
-    "verified": "2026-12-27",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911825000475/filing10367.htm"
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/819118/000081911826000225/filing13672.htm"
   },
   {
     "ticker": "FTIHX",
@@ -161,8 +161,8 @@
       "FZILX",
       "SWISX"
     ],
-    "verified": "2026-12-27",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531525001314/filing10370.htm"
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000954/filing13646.htm"
   },
   {
     "ticker": "FSPSX",
@@ -230,7 +230,7 @@
       "SWAGX",
       "MWTRX"
     ],
-    "verified": "2026-12-27",
+    "verified": "2027-01-02",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000792/filing13335.htm"
   },
   {
@@ -276,7 +276,7 @@
       "SWSSX",
       "FSMDX"
     ],
-    "verified": "2026-12-27",
+    "verified": "2027-01-02",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000395/filing12077.htm"
   },
   {
@@ -464,7 +464,7 @@
       "FBIFX",
       "SWYGX"
     ],
-    "verified": "2026-12-27",
+    "verified": "2027-01-02",
     "source_url": "https://www.sec.gov/Archives/edgar/data/880195/000088019526000439/filing12325.htm"
   },
   {
@@ -1804,7 +1804,7 @@
       "VCOBX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-27",
+    "verified": "2027-01-02",
     "source_url": "https://www.sec.gov/Archives/edgar/data/751199/000075119926000138/filing13336.htm"
   },
   {
@@ -1931,7 +1931,7 @@
       "FHIGX"
     ],
     "added": "2026-12-15",
-    "verified": "2026-12-27",
+    "verified": "2027-01-02",
     "source_url": "https://www.sec.gov/Archives/edgar/data/35315/000003531526000177/filing11217.htm"
   },
   {
@@ -2708,7 +2708,7 @@
       "FHIFX"
     ],
     "added": "2026-12-27",
-    "verified": "2026-12-27",
+    "verified": "2027-01-02",
     "source_url": "https://www.sec.gov/Archives/edgar/data/225322/000022532226000121/filing12074.htm"
   },
   {
