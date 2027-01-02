@@ -3513,5 +3513,105 @@
     "added": "2026-12-31",
     "verified": "2026-12-31",
     "source_url": "https://www.sec.gov/Archives/edgar/data/752177/000119312526025001/f43838d1.htm"
+  },
+  {
+    "ticker": "VINIX",
+    "name": "Vanguard Institutional Index Fund Institutional Shares",
+    "family": "Vanguard",
+    "category": "S&P 500 / Large Blend",
+    "type": "index",
+    "strategy": "Indexed to the S&P 500: attempts to replicate the index by holding all, or substantially all, of its stocks in index weights.",
+    "expense_ratio": 0.035,
+    "minimum": 5000000,
+    "inception": 1990,
+    "best_for": "Retirement plans and large accounts that qualify for the $5 million institutional share class",
+    "editorial": [
+      "Vanguard Institutional Index Fund tracks the S&P 500 Index, the benchmark dominated by large U.S. companies. It tries to replicate the index by holding all, or substantially all, of its stocks in about the same proportions as the index. Turnover was 4% in the latest fiscal year. Vanguard lists the Institutional Shares' inception as July 31, 1990.",
+      "Total annual operating expenses are 0.035%, about $3.50 per $10,000. The catch is the entry ticket: the minimum to open an account is generally $5 million, so most people own this share class through a 401(k) or other workplace plan rather than buying it directly.",
+      "If you are investing on your own, you get the same index for about the same price elsewhere. Fidelity 500 Index (FXAIX) costs 0.015% with no minimum, Schwab S&P 500 Index (SWPPX) 0.02%, and Vanguard's own 500 Index Admiral Shares (VFIAX) 0.04%."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/862084/000086208426000060/f44820d1.htm"
+  },
+  {
+    "ticker": "VIIIX",
+    "name": "Vanguard Institutional Index Fund Institutional Plus Shares",
+    "family": "Vanguard",
+    "category": "S&P 500 / Large Blend",
+    "type": "index",
+    "strategy": "Indexed to the S&P 500: attempts to replicate the index by holding all, or substantially all, of its stocks in index weights.",
+    "expense_ratio": 0.02,
+    "minimum": 100000000,
+    "inception": 1997,
+    "best_for": "Very large retirement plans and institutions with $100 million or more for one S&P 500 fund",
+    "editorial": [
+      "This is the largest-account share class of Vanguard Institutional Index Fund, which tracks the S&P 500 Index by holding all, or substantially all, of the index's stocks in about the same proportions. It is the same portfolio as the Institutional Shares (VINIX); only the price and the minimum differ. Vanguard lists the Institutional Plus Shares' inception as July 7, 1997.",
+      "Total annual operating expenses are 0.02%, about $2 per $10,000. The minimum to open an account is generally $100 million, so this class is effectively for big employer plans and institutions. If it shows up in your 401(k) lineup, it is about as cheap as S&P 500 exposure gets.",
+      "Individual investors can match the price without the nine-figure minimum: Fidelity 500 Index (FXAIX) costs 0.015% and Schwab S&P 500 Index (SWPPX) 0.02%, both with no minimum."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VINIX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/862084/000086208426000060/f44820d1.htm"
+  },
+  {
+    "ticker": "VSCIX",
+    "name": "Vanguard Morningstar Small-Cap Index Fund Institutional Shares",
+    "family": "Vanguard",
+    "category": "Small Cap",
+    "type": "index",
+    "strategy": "Indexed to the Morningstar US Small Cap Index (formerly the CRSP US Small Cap Index) by holding all, or substantially all, of its stocks in index weights.",
+    "expense_ratio": 0.03,
+    "minimum": 5000000,
+    "inception": 1997,
+    "best_for": "Workplace plans and large accounts that qualify for Vanguard's $5 million small-cap index class",
+    "editorial": [
+      "Vanguard Morningstar Small-Cap Index Fund tracks a broadly diversified index of small U.S. companies and tries to replicate it by holding all, or substantially all, of the index's stocks. The fund was called Vanguard Small-Cap Index Fund until July 29, 2026, when Morningstar's acquisition of CRSP led Vanguard to rename both the fund and its target index, now the Morningstar US Small Cap Index. Vanguard says the objective and strategy did not change. Turnover was 17% in the latest fiscal year, and Vanguard lists the Institutional Shares' inception as July 7, 1997.",
+      "Total annual operating expenses are 0.03%, about $3 per $10,000, with a minimum to open an account of generally $5 million. Most people reach this class through an employer retirement plan.",
+      "Outside a plan, the same index costs 0.05% in the Admiral Shares (VSMAX), and Fidelity Small Cap Index (FSSNX) costs 0.025% with no minimum. Small-cap stocks swing harder than large ones, so this works best as a slice of a portfolio rather than the core."
+    ],
+    "alternatives": [
+      "FSSNX",
+      "SWSSX",
+      "VSMAX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000194/f44803d1.htm"
+  },
+  {
+    "ticker": "VWETX",
+    "name": "Vanguard Long-Term Investment-Grade Fund Admiral Shares",
+    "family": "Vanguard",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in investment-grade bonds, with an average maturity kept within five years of its long-term benchmark's.",
+    "expense_ratio": 0.1,
+    "minimum": 50000,
+    "inception": 2001,
+    "best_for": "Investors who want long-maturity corporate-heavy bond exposure and can live with big rate swings",
+    "editorial": [
+      "Vanguard Long-Term Investment-Grade Fund invests at least 80% of net assets in investment-grade bonds and keeps its dollar-weighted average maturity within five years of its benchmark's, which was 21.9 years as of January 31, 2026. It may use derivatives such as futures and swaps. In a September 29, 2026 supplement Vanguard removed Wellington Management as an advisor; Vanguard now runs all of the assets, and the objective and principal strategies were unchanged. Vanguard lists the Admiral Shares' inception as February 12, 2001.",
+      "Admiral Shares cost 0.10% a year, about $10 per $10,000, versus 0.21% for the Investor Shares (VWESX). The Admiral minimum is $50,000, against $3,000 for Investor Shares.",
+      "With an average maturity that long, this fund can lose a lot of value when interest rates rise. If you want long bonds, Vanguard Long-Term Bond Index Admiral (VBLAX) costs 0.06%; most people are better served by a core fund such as Fidelity U.S. Bond Index (FXNAX, 0.025%)."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBLAX",
+      "VWESX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/106444/000010644426000222/f45299d1.htm"
   }
 ]

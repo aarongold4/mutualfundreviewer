@@ -3326,5 +3326,203 @@
     "added": "2027-01-01",
     "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/81205/000008120526000082/filing13116.htm"
+  },
+  {
+    "ticker": "FSMVX",
+    "name": "Fidelity Mid Cap Value Fund",
+    "family": "Fidelity",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in mid-cap value stocks, picked by fundamental analysis; can hold some smaller, larger and foreign companies.",
+    "expense_ratio": 0.84,
+    "minimum": 0,
+    "inception": 2001,
+    "best_for": "Fidelity investors who want an actively managed mid-cap value fund with no minimum",
+    "editorial": [
+      "Fidelity Mid Cap Value Fund normally invests at least 80% of assets in mid-size companies it considers undervalued, judged by measures such as free-cash-flow yield, price-to-book and projected price-to-earnings. It can also hold smaller, larger and foreign companies. Turnover was 84% in the latest fiscal year. Fidelity dates the fund to November 15, 2001.",
+      "Total annual operating expenses are 0.84%, about $84 per $10,000. The management fee moves up or down by as much as 0.20% depending on performance versus the Russell Midcap Value Index, so the cost can change from year to year. There is no purchase minimum, load or 12b-1 fee.",
+      "That is a lot to pay in a style an index covers for almost nothing. Fidelity Mid Cap Value Index (FIMVX) costs 0.05% and Vanguard Morningstar Mid-Cap Value Index Admiral (VMVAX) 0.07%."
+    ],
+    "alternatives": [
+      "FIMVX",
+      "VMVAX",
+      "FSMDX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/35341/000003534126000090/filing11218.htm"
+  },
+  {
+    "ticker": "FIVLX",
+    "name": "Fidelity International Value Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: mainly non-U.S. stocks, at least 80% in value companies; can include emerging markets.",
+    "expense_ratio": 0.71,
+    "minimum": 0,
+    "inception": 2006,
+    "best_for": "Investors who want an active foreign value fund inside a Fidelity account",
+    "editorial": [
+      "Fidelity International Value Fund invests mainly in non-U.S. securities, including some in emerging markets, and normally puts at least 80% of assets in value companies, judged by measures such as free-cash-flow yield and whether a stock sits in a third-party value benchmark. Turnover was 45% in the latest fiscal year. Fidelity dates the fund to May 18, 2006.",
+      "Total annual operating expenses are 0.71%, about $71 per $10,000 (figure from the December 30, 2026 summary prospectus). The management fee can move up or down by as much as 0.20% depending on performance versus the MSCI EAFE Value Index. There is no purchase minimum, load or 12b-1 fee.",
+      "Broad foreign stock exposure is cheap to buy passively: Fidelity International Index (FSPSX) costs 0.035% and Vanguard Developed Markets Index Admiral (VTMGX) 0.05%. If you specifically want a value tilt, Vanguard International Value (VTRIX) is another active option at 0.36%."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "VTMGX",
+      "VTRIX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000208/filing13643.htm"
+  },
+  {
+    "ticker": "FWWFX",
+    "name": "Fidelity Worldwide Fund",
+    "family": "Fidelity",
+    "category": "World Stock",
+    "type": "active",
+    "strategy": "Actively managed global stock fund investing in securities issued throughout the world and allocating across countries and regions.",
+    "expense_ratio": 0.9,
+    "minimum": 0,
+    "inception": 1990,
+    "best_for": "Fidelity investors who want one actively managed fund covering U.S. and foreign stocks",
+    "editorial": [
+      "Fidelity Worldwide Fund invests in stocks issued throughout the world and allocates across countries and regions using company-by-company fundamental analysis. It trades actively: turnover was 150% in the latest fiscal year. Fidelity dates the fund to May 30, 1990.",
+      "Total annual operating expenses are 0.90%, about $90 per $10,000 (December 30, 2026 summary prospectus). The management fee can move up or down by as much as 0.20% depending on performance versus the MSCI World Index. There is no purchase minimum, load or 12b-1 fee.",
+      "A one-fund global portfolio costs far less passively: Vanguard Total World Stock Index Admiral (VTWAX) charges 0.09%. Paying ten times that means betting the managers will add enough to cover the difference year after year."
+    ],
+    "alternatives": [
+      "VTWAX",
+      "VMNVX",
+      "VHGEX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000216/filing13643.htm"
+  },
+  {
+    "ticker": "FDSSX",
+    "name": "Fidelity Stock Selector Fund",
+    "family": "Fidelity",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in stocks, held through Fidelity Central funds that each cover one sector of the U.S. market.",
+    "expense_ratio": 0.59,
+    "minimum": 0,
+    "inception": 1990,
+    "best_for": "Investors who want a sector-by-sector active U.S. stock fund from Fidelity at a moderate fee",
+    "editorial": [
+      "Fidelity Stock Selector Fund normally invests at least 80% of assets in stocks, and it does so through Fidelity Central funds, internal vehicles that each cover one sector of the U.S. market, from communication services to utilities. It can hold domestic and foreign companies and growth or value stocks. Turnover was 6% in the latest fiscal year. Fidelity dates the fund to September 28, 1990.",
+      "Total annual operating expenses are 0.59%, about $59 per $10,000 (November 28, 2026 summary prospectus). The management fee can move up or down depending on performance. There is no purchase minimum, load or 12b-1 fee.",
+      "Because it spans every sector, this fund competes directly with a total-market or S&P 500 index fund. Fidelity 500 Index (FXAIX) costs 0.015% and Fidelity Total Market Index (FSKAX) 0.015%, so the active picks need to earn their keep."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "FSKAX",
+      "SWPPX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/275309/000027530926000059/filing13576.htm"
+  },
+  {
+    "ticker": "FBMPX",
+    "name": "Fidelity Select Communication Services Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies that develop, produce or distribute communication services such as interactive media, entertainment and telecom.",
+    "expense_ratio": 0.64,
+    "minimum": 0,
+    "inception": 1986,
+    "best_for": "Investors who want a deliberate overweight to media, internet platforms and telecom stocks",
+    "editorial": [
+      "Fidelity Select Communication Services Portfolio normally invests at least 80% of assets in companies engaged in communication services: interactive media such as search engines and social platforms, entertainment and media companies, gaming and telecom. It trades heavily; turnover was 147% in the latest fiscal year. Fidelity dates the fund to June 30, 1986.",
+      "Total annual operating expenses are 0.64%, about $64 per $10,000. There is no purchase minimum, load or 12b-1 fee.",
+      "A single-sector fund is a concentrated bet, and a handful of giant internet companies tend to drive this sector. Any S&P 500 index fund such as Fidelity 500 Index (FXAIX, 0.015%) already owns them. If you want a related tilt, T. Rowe Price Communications & Technology (PRMTX) costs 0.77%."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "PRMTX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000250/filing11573.htm"
+  },
+  {
+    "ticker": "FPHAX",
+    "name": "Fidelity Select Pharmaceuticals Portfolio",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed sector fund: at least 80% in companies that research, develop, make or sell pharmaceuticals and drugs.",
+    "expense_ratio": 0.67,
+    "minimum": 0,
+    "inception": 2001,
+    "best_for": "Investors who want a targeted drug-industry position and accept single-sector risk",
+    "editorial": [
+      "Fidelity Select Pharmaceuticals Portfolio normally invests at least 80% of assets in companies engaged in the research, development, manufacture, sale or distribution of pharmaceuticals and drugs of all types, including companies that help test drugs or win regulatory approval. Turnover was 77% in the latest fiscal year. Fidelity dates the fund to June 18, 2001.",
+      "Total annual operating expenses are 0.67%, about $67 per $10,000. There is no purchase minimum, load or 12b-1 fee.",
+      "This is a narrow slice of health care, so patent cliffs and drug-pricing rules can hit it hard. For broader health-care exposure, Vanguard Health Care Admiral (VGHAX) costs 0.27% and Fidelity Select Health Care (FSPHX) 0.62%."
+    ],
+    "alternatives": [
+      "VGHAX",
+      "VGHCX",
+      "FSPHX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320351/000032035126000266/filing11573.htm"
+  },
+  {
+    "ticker": "FNSTX",
+    "name": "Fidelity Infrastructure Fund",
+    "family": "Fidelity",
+    "category": "Sector",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in companies that own, operate or service infrastructure, from utilities and pipelines to railroads, cell towers and data centers; U.S. and foreign.",
+    "expense_ratio": 0.88,
+    "minimum": 0,
+    "inception": 2019,
+    "best_for": "Investors who want a dedicated infrastructure sleeve and accept sector concentration",
+    "editorial": [
+      "Fidelity Infrastructure Fund normally invests at least 80% of assets in companies that own, operate or service infrastructure assets: transportation (airports, railroads, ports), utilities, energy storage and pipelines, and communications infrastructure such as cell towers and data centers. It invests in domestic and foreign issuers. Turnover was 88% in the latest fiscal year. Fidelity dates the fund to November 5, 2019.",
+      "Total annual operating expenses are 0.88%, about $88 per $10,000 (December 30, 2026 summary prospectus). There is no purchase minimum, load or 12b-1 fee.",
+      "Infrastructure overlaps heavily with utilities and real estate, which broad index funds already hold. Fidelity Select Utilities (FSUTX) costs 0.64%, and Lazard Global Listed Infrastructure (GLFOX) 1.21%."
+    ],
+    "alternatives": [
+      "FSUTX",
+      "GLFOX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000218/filing14125.htm"
+  },
+  {
+    "ticker": "FISMX",
+    "name": "Fidelity International Small Cap Fund",
+    "family": "Fidelity",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: mainly non-U.S. stocks, at least 80% in small companies; can include emerging markets.",
+    "expense_ratio": 0.68,
+    "minimum": 0,
+    "inception": 2002,
+    "best_for": "Investors who want active exposure to smaller foreign companies without a minimum",
+    "editorial": [
+      "Fidelity International Small Cap Fund invests mainly in non-U.S. securities, including some in emerging markets, and normally puts at least 80% of assets in small companies, defined by the size range of the MSCI EAFE Small Cap or MSCI ACWI ex USA Small Cap indexes. Turnover was 27% in the latest fiscal year. Fidelity dates the fund to September 18, 2002.",
+      "Total annual operating expenses are 0.68%, about $68 per $10,000 (December 30, 2026 summary prospectus). The management fee can move up or down by as much as 0.20% depending on performance versus the MSCI ACWI ex USA Small Cap Index. There is no purchase minimum, load or 12b-1 fee.",
+      "Foreign small caps are one area where active managers at least have a case, but the index route is still cheaper: Vanguard FTSE All-World ex-US Small-Cap Index Admiral (VFSAX) costs 0.16% and Schwab Fundamental International Small Equity Index (SFILX) 0.39%."
+    ],
+    "alternatives": [
+      "VFSAX",
+      "SFILX",
+      "OAKEX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/744822/000074482226000206/filing13643.htm"
   }
 ]

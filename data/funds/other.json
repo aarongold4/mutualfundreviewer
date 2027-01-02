@@ -2709,5 +2709,255 @@
     "added": "2027-01-01",
     "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/872649/000119312526032042/d20601d497k.htm"
+  },
+  {
+    "ticker": "BAGSX",
+    "name": "Baird Aggregate Bond Fund (Investor Class)",
+    "family": "Baird",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed core bond fund: at least 80% in U.S.-dollar investment-grade government, mortgage- and asset-backed and corporate debt.",
+    "expense_ratio": 0.55,
+    "minimum": 2500,
+    "inception": 2000,
+    "best_for": "Investors buying through a broker that only offers Baird's Investor shares; otherwise the Institutional class is cheaper",
+    "editorial": [
+      "Baird Aggregate Bond Fund normally invests at least 80% of net assets in U.S.-dollar debt: government and other public-sector bonds, mortgage- and asset-backed securities, and U.S. and foreign corporate bonds. It buys only investment-grade debt. Turnover was 34% in the latest fiscal year. Baird's average-return table runs both share classes from the fund's September 29, 2000 inception.",
+      "Investor Class shares cost 0.55% a year, about $55 per $10,000, because they carry a 0.25% 12b-1 fee that the Institutional Class (BAGIX, 0.30%) does not. The Investor minimum is $2,500 ($1,000 for IRAs); the Institutional minimum is $10,000.",
+      "If you can buy BAGIX, there is no reason to pay the extra 0.25% here. And for a core bond holding, Fidelity U.S. Bond Index (FXNAX) costs 0.025% and Vanguard Total Bond Market Index Admiral (VBTLX) 0.04%."
+    ],
+    "alternatives": [
+      "FXNAX",
+      "VBTLX",
+      "BAGIX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1282693/000089418926014227/bairdaggregatebondfund497k.htm"
+  },
+  {
+    "ticker": "BSBSX",
+    "name": "Baird Short-Term Bond Fund (Investor Class)",
+    "family": "Baird",
+    "category": "Bond",
+    "type": "active",
+    "strategy": "Actively managed short-term investment-grade bond fund; duration kept close to the Bloomberg 1-3 Year U.S. Government/Credit Index.",
+    "expense_ratio": 0.55,
+    "minimum": 2500,
+    "inception": 2012,
+    "best_for": "Investors who want a short-term bond fund and can only buy Baird's Investor shares",
+    "editorial": [
+      "Baird Short-Term Bond Fund invests at least 80% of net assets in U.S.-dollar investment-grade debt, including government, mortgage- and asset-backed and corporate bonds. It keeps duration close to its benchmark, the Bloomberg 1-3 Year U.S. Government/Credit Index (1.87 years as of March 31, 2026), and an average effective maturity between one and three years. Turnover was 119% in the latest fiscal year. Baird dates the Investor Class to September 19, 2012.",
+      "Investor Class shares cost 0.55% a year, about $55 per $10,000, including a 0.25% 12b-1 fee; the Institutional Class (BSBIX) costs 0.30%. The Investor minimum is $2,500 ($1,000 for IRAs).",
+      "On short-term bonds, where yields are modest, a 0.55% fee takes a big share of the income. Fidelity Short-Term Bond Index (FNSOX) costs 0.03% and Vanguard Short-Term Treasury Index Admiral (VSBSX) 0.06%."
+    ],
+    "alternatives": [
+      "FNSOX",
+      "VSBSX",
+      "BSBIX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1282693/000089418926014224/bairdshort-termbondfund497k.htm"
+  },
+  {
+    "ticker": "SSHFX",
+    "name": "Sound Shore Fund (Investor Class)",
+    "family": "Sound Shore",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed value fund: mainly large- and mid-cap U.S. stocks selling at low absolute and relative P/E valuations.",
+    "expense_ratio": 0.91,
+    "minimum": 10000,
+    "inception": 1985,
+    "best_for": "Patient value investors who want a concentrated, low-P/E large- and mid-cap fund from a small boutique",
+    "editorial": [
+      "Sound Shore Fund buys mainly large- and mid-cap common stocks using a value approach built on strict valuation screening, company-by-company research and a focus on stocks with low absolute and relative P/E ratios. The adviser says it has applied the same process since the fund's inception in 1985. As of June 30, 2026 the fund had 22.7% in health care and 19.2% in industrials. Turnover was 77% in the latest fiscal year. In 2026 the fund moved into a new trust (Forum Funds II) with the same adviser, objective and strategy; the old company has since filed to deregister.",
+      "Investor Class expenses are 0.91% a year, about $91 per $10,000, with no sales charge or 12b-1 fee. The minimum is $10,000, or $2,000 for IRAs. The Institutional Class (SSHVX) costs 0.75% after a fee cap but needs $1 million.",
+      "You are paying for a specific manager's judgment. A large-value index fund costs a fraction: Schwab U.S. Large-Cap Value Index (SWLVX) charges 0.035% and Vanguard Morningstar Value Index Admiral (VVIAX) 0.05%."
+    ],
+    "alternatives": [
+      "SWLVX",
+      "VVIAX",
+      "DODGX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1576367/000139834426012862/fp0100110-2_497k.htm"
+  },
+  {
+    "ticker": "WVALX",
+    "name": "Weitz Large Cap Equity Fund (Investor Class)",
+    "family": "Weitz",
+    "category": "S&P 500 / Large Blend",
+    "type": "active",
+    "strategy": "Actively managed 'Quality at a Discount' fund: at least 80% in large-cap companies (Bloomberg 1000 range); may be concentrated in relatively few holdings.",
+    "expense_ratio": 1.03,
+    "minimum": 2500,
+    "inception": 1986,
+    "best_for": "Fans of Weitz's quality-at-a-discount style who accept a concentrated large-cap portfolio at an active fee",
+    "editorial": [
+      "Weitz Large Cap Equity Fund, formerly the Weitz Value Fund, follows what Weitz calls 'Quality at a Discount': buying above-average businesses at prices it believes are below their worth. It invests at least 80% of net assets in large-cap companies, defined as those in the Bloomberg 1000 Index, can buy non-U.S. stocks and may concentrate in relatively few issuers. Turnover was 10% in the latest fiscal year. Weitz lists the Investor Class inception as May 9, 1986.",
+      "Investor Class expenses are 1.03% a year, about $103 per $10,000. The minimum is $2,500 with no minimum for later purchases. The Institutional Class (WVAIX) costs 0.86% but requires $1 million.",
+      "Over 1% is a steep price for large U.S. stocks, which index funds cover for almost nothing: Fidelity 500 Index (FXAIX) costs 0.015% and Schwab S&P 500 Index (SWPPX) 0.02%."
+    ],
+    "alternatives": [
+      "FXAIX",
+      "SWPPX",
+      "VFIAX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1257927/000182126826000107/wz90013_largecapequity.htm"
+  },
+  {
+    "ticker": "WPOPX",
+    "name": "Weitz Partners III Opportunity Fund (Institutional Class)",
+    "family": "Weitz",
+    "category": "Total US Market",
+    "type": "active",
+    "strategy": "Actively managed, non-diversified multi-cap 'Quality at a Discount' fund that also takes short positions in stocks and ETFs.",
+    "expense_ratio": 1.12,
+    "minimum": 1000000,
+    "inception": 1983,
+    "best_for": "Investors with $1 million, or adviser access, who want a concentrated go-anywhere Weitz fund that can short",
+    "editorial": [
+      "Weitz Partners III Opportunity Fund applies Weitz's 'Quality at a Discount' approach across companies of any size, can buy non-U.S. stocks and is non-diversified, so a few holdings can matter a lot. Unlike a typical stock fund, it also sells stocks and ETFs short when it expects them to fall. Turnover was 18% in the latest fiscal year. Weitz lists the inception of this share class, WPOPX, as June 1, 1983.",
+      "WPOPX is the Institutional Class: 1.12% a year, about $112 per $10,000, with a $1 million minimum. The Investor Class (WPOIX) costs 1.84% with a $2,500 minimum.",
+      "Shorting makes this fund behave differently from the market, for better or worse, and the fee is high. For plain U.S. stock exposure, Fidelity Total Market Index (FSKAX) costs 0.015% and Vanguard Morningstar Total Stock Market Index Admiral (VTSAX) 0.04%."
+    ],
+    "alternatives": [
+      "FSKAX",
+      "SWTSX",
+      "VTSAX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1257927/000182126826000109/wz90013_partnersiiiopp.htm"
+  },
+  {
+    "ticker": "HFCSX",
+    "name": "Hennessy Focus Fund (Investor Class)",
+    "family": "Hennessy",
+    "category": "Mid Cap",
+    "type": "active",
+    "strategy": "Actively managed, concentrated portfolio of about 25 companies of any size, with the top ten making up roughly 60-80% of assets.",
+    "expense_ratio": 1.48,
+    "minimum": 2500,
+    "inception": 1997,
+    "best_for": "Investors who want a very concentrated, very low-turnover stock picker and accept the high fee",
+    "editorial": [
+      "Hennessy Focus Fund holds a concentrated portfolio of about 25 companies the managers consider high-quality businesses with large growth opportunities, good management, low tail risk and discount valuations. It invests regardless of market cap, mostly in U.S.-listed stocks, and its top ten positions make up roughly 60-80% of assets. Turnover was 1% in the latest fiscal year. Hennessy lists the fund's inception as January 3, 1997.",
+      "Investor Class expenses are 1.48% a year, about $148 per $10,000, including a 0.15% 12b-1 fee and a 0.10% shareholder servicing fee. The minimum is $2,500 ($250 for IRAs). The Institutional Class (HFCIX) costs 1.10% with a $250,000 minimum.",
+      "Very few holdings and a fee near 1.5% is a big combined bet on the managers. Hennessy uses the Russell Midcap Growth Index as a comparison; a mid-cap index fund such as Fidelity Mid Cap Index (FSMDX, 0.025%) costs a sliver of this."
+    ],
+    "alternatives": [
+      "FSMDX",
+      "SWMCX",
+      "VIMAX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/891944/000199937126004862/hfcsx-497k_030226.htm"
+  },
+  {
+    "ticker": "SMVLX",
+    "name": "Smead Value Fund (Investor Class)",
+    "family": "Smead",
+    "category": "Large Value",
+    "type": "active",
+    "strategy": "Actively managed, concentrated: about 25-30 companies, mostly large-cap U.S. stocks, held with an expected minimum of three to five years.",
+    "expense_ratio": 1.23,
+    "minimum": 3000,
+    "inception": 2008,
+    "best_for": "Buy-and-hold value investors comfortable with a 25-30 stock portfolio and a fee above 1%",
+    "editorial": [
+      "Smead Value Fund aims to hold about 25 to 30 companies, mainly large U.S. companies (market caps above $5 billion), though it can own mid- and small-caps. It is non-diversified and built to trade little: the expected holding period for a new purchase is at least three to five years, and turnover was 16% in the latest fiscal year. Smead says the Investor Class commenced operations on January 2, 2008.",
+      "Investor Class expenses are 1.23% a year, about $123 per $10,000, including a 0.25% 12b-1 fee and a 0.17% shareholder servicing fee. The minimum is $3,000. Class I1 costs 0.96% with a $1 million minimum.",
+      "A concentrated large-value portfolio at over 1% has to beat cheap indexes by a wide margin: Schwab U.S. Large-Cap Value Index (SWLVX) costs 0.035% and Vanguard Morningstar Value Index Admiral (VVIAX) 0.05%."
+    ],
+    "alternatives": [
+      "SWLVX",
+      "VVIAX",
+      "DODGX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1614370/000119312526129720/d26121d497k.htm"
+  },
+  {
+    "ticker": "CIVVX",
+    "name": "Causeway International Value Fund (Investor Class)",
+    "family": "Causeway",
+    "category": "International",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in stocks of companies in developed markets outside the U.S., mostly dividend payers or buyers of their own shares; up to 15% emerging markets.",
+    "expense_ratio": 1.1,
+    "minimum": 5000,
+    "inception": 2001,
+    "best_for": "Investors who want a dividend-minded foreign value manager and can't reach the cheaper Institutional Class",
+    "editorial": [
+      "Causeway International Value Fund invests primarily in stocks of companies in developed countries outside the U.S., with at least 80% of total assets in foreign stocks and a majority in companies that pay dividends or buy back shares. Up to 15% can go to emerging markets, and the fund may use index futures. Turnover was 46% in the latest fiscal year. The fund's return table runs both classes from its October 26, 2001 inception.",
+      "Investor Class expenses are 1.10% a year after a small reimbursement, about $110 per $10,000; that includes a 0.25% shareholder service fee the Institutional Class (0.85%) doesn't pay. The Investor minimum is $5,000; the Institutional minimum is $1 million.",
+      "For a foreign value tilt at lower cost, Vanguard International Value (VTRIX) charges 0.36%, and broad foreign index funds such as Fidelity International Index (FSPSX, 0.035%) cost almost nothing."
+    ],
+    "alternatives": [
+      "FSPSX",
+      "VTRIX",
+      "TRIGX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1156906/000119312526024830/d80440d497k.htm"
+  },
+  {
+    "ticker": "WMCVX",
+    "name": "Wasatch Small Cap Value Fund (Investor Class)",
+    "family": "Wasatch",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in small-cap stocks the managers consider temporarily undervalued; up to 20% foreign.",
+    "expense_ratio": 1.17,
+    "minimum": 2000,
+    "inception": 1997,
+    "best_for": "Investors who want a bottom-up small-cap value manager and accept a fee above 1%",
+    "editorial": [
+      "Wasatch Small Cap Value Fund invests at least 80% of net assets in small companies, those below the larger of $3 billion or the biggest company in the Russell 2000 at its last reconstitution. The managers look bottom-up for companies they consider temporarily undervalued, sometimes including growth companies trading at a discount to their expected earnings growth. Up to 20% can be in foreign companies. Turnover was 65% in the latest fiscal year. Wasatch dates the Investor Class to December 17, 1997.",
+      "Investor Class expenses are 1.17% a year, about $117 per $10,000 (summary prospectus dated January 31, 2026). The minimum is $2,000, or $1,000 with an automatic investment plan. The Institutional Class costs 1.05% after reimbursement with a $100,000 minimum.",
+      "Small-cap value indexes are cheap: Fidelity Small Cap Value Index (FISVX) costs 0.05% and Vanguard Morningstar Small-Cap Value Index Admiral (VSIAX) 0.07%."
+    ],
+    "alternatives": [
+      "FISVX",
+      "VSIAX",
+      "PRSVX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/806633/000119312526031273/d873949d497k.htm"
+  },
+  {
+    "ticker": "GTCSX",
+    "name": "Glenmede Small Cap Equity Portfolio (Advisor Shares)",
+    "family": "Glenmede",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed: at least 80% in undervalued U.S. small-cap stocks, picked with a quantitative multi-factor model plus fundamental research.",
+    "expense_ratio": 0.92,
+    "minimum": 0,
+    "inception": 1991,
+    "best_for": "Glenmede clients and others with broker access who want a quant-plus-fundamental small-cap value fund",
+    "editorial": [
+      "Glenmede Small Cap Equity Portfolio invests at least 80% of net assets in U.S. small-cap companies, those within the Russell 2000's market-cap range, that the adviser believes are undervalued. A proprietary multi-factor computer model screens for revenue and earnings growth potential at reasonable valuations, and fundamental research decides what to buy and sell. Turnover was 27% in the latest fiscal year. Glenmede says the portfolio commenced operations on March 1, 1991; its original class is now the Advisor Shares.",
+      "Advisor Shares cost 0.92% a year, about $92 per $10,000, including a 0.25% shareholder servicing fee paid to Glenmede Trust. The fund itself has no minimum initial investment, though Glenmede Trust and its affiliates set a $1,000 minimum for their clients and brokers may set their own.",
+      "Small-cap value exposure costs much less through an index: Fidelity Small Cap Value Index (FISVX) charges 0.05% and Vanguard Morningstar Small-Cap Value Index Admiral (VSIAX) 0.07%."
+    ],
+    "alternatives": [
+      "FISVX",
+      "VSIAX",
+      "FSSNX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/835663/000113322826002196/gscep-efp22967_497k.htm"
   }
 ]

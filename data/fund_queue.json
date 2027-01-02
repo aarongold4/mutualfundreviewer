@@ -2789,170 +2789,344 @@
   {
    "ticker": "VINIX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "VIIIX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "FSMVX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "FIVLX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "FWWFX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "FDSSX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "FHIIX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "skipped",
+   "note": "Skipped 2027-01-02: FHIIX is Federated Hermes Sustainable High Yield Bond Fund Class A (4.50% load); ER 0.90% net and $1,500 min confirmed, but A-class inception date not stated in issuer filings (only the fund's 1977 organization date)."
   },
   {
    "ticker": "FBMPX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "FPHAX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "PRTIX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "PRVIX",
    "family_hint": "T. Rowe Price",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "BAGSX",
    "family_hint": "Baird",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "BSBSX",
    "family_hint": "Baird",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "SSHFX",
    "family_hint": "Sound Shore",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "WVALX",
    "family_hint": "Weitz",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "WPOPX",
    "family_hint": "Weitz",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "MERDX",
    "family_hint": "Meridian",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "skipped",
+   "note": "Skipped 2027-01-02: Meridian Growth Legacy Class is not offered to the public except in limited circumstances (Oct 31, 2026 summary prospectus)."
   },
   {
    "ticker": "HFCSX",
    "family_hint": "Hennessy",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "SMVLX",
    "family_hint": "Smead",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "CIVVX",
    "family_hint": "Causeway",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "AULNX",
    "family_hint": "unknown",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "skipped",
+   "note": "Skipped 2027-01-02: AULNX is American Century Ultra Fund G Class, available only to American Century funds-of-funds and certain institutions, not individual investors."
   },
   {
    "ticker": "WMCVX",
    "family_hint": "Wasatch",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "BRWIX",
    "family_hint": "Brown Advisory",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "skipped",
+   "note": "Skipped 2027-01-02: AMG Boston Common Global Equity Fund Class I; ER 0.93% and $2,000 min confirmed, but inception of the predecessor Brandywine Fund not stated in any AMG filing found."
   },
   {
    "ticker": "GTCSX",
    "family_hint": "Glenmede",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "VWETX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "VSCIX",
    "family_hint": "Vanguard",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "FNSTX",
    "family_hint": "Fidelity",
-   "status": "pending",
-   "note": "lead added 2027-01-01"
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
   },
   {
    "ticker": "FISMX",
    "family_hint": "Fidelity",
+   "status": "added",
+   "note": "Added 2027-01-02, verified against issuer filing"
+  },
+  {
+   "ticker": "VTSNX",
+   "family_hint": "Vanguard",
    "status": "pending",
-   "note": "lead added 2027-01-01"
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VIEIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VMCIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VBTIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VTPSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VEMIX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VFFSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VSTSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VTIPX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VGTSX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "VTIBX",
+   "family_hint": "Vanguard",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "FLCNX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "FOCSX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "FBCGX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "FSTCX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "FDCPX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "FCYIX",
+   "family_hint": "Fidelity",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "RPTIX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "PRGMX",
+   "family_hint": "T. Rowe Price",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "TILIX",
+   "family_hint": "Nuveen",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "TISCX",
+   "family_hint": "Nuveen",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "HLMIX",
+   "family_hint": "Harding Loevner",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "HLMEX",
+   "family_hint": "Harding Loevner",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "DLTNX",
+   "family_hint": "DoubleLine",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "TGLMX",
+   "family_hint": "TCW",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "MGOAX",
+   "family_hint": "Victory Munder",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "RYVPX",
+   "family_hint": "Royce",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "ARTLX",
+   "family_hint": "Artisan",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
+  },
+  {
+   "ticker": "SWHYX",
+   "family_hint": "Schwab",
+   "status": "pending",
+   "note": "lead added 2027-01-02"
   }
  ]
 }

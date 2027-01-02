@@ -1673,5 +1673,55 @@
     "added": "2027-01-01",
     "verified": "2027-01-01",
     "source_url": "https://www.sec.gov/Archives/edgar/data/313212/000199937126028379/isf-497k_122326.htm"
+  },
+  {
+    "ticker": "PRTIX",
+    "name": "T. Rowe Price U.S. Treasury Intermediate Index Fund (Investor Class)",
+    "family": "T. Rowe Price",
+    "category": "Bond",
+    "type": "index",
+    "strategy": "Indexed to the Bloomberg U.S. 4-10 Year Treasury Bond Index: at least 80% in U.S. Treasury securities held in the index.",
+    "expense_ratio": 0.35,
+    "minimum": 2500,
+    "inception": 1989,
+    "best_for": "T. Rowe Price account holders who want an intermediate Treasury fund in the same place as their other funds",
+    "editorial": [
+      "T. Rowe Price U.S. Treasury Intermediate Index Fund invests at least 80% of net assets in U.S. Treasury securities and at least 80% in securities held in its benchmark, the Bloomberg U.S. 4-10 Year Treasury Bond Index. It can hold Treasury bills, notes, bonds, STRIPS and TIPS. T. Rowe Price dates the Investor Class to September 29, 1989.",
+      "Investor Class expenses are 0.35% a year, about $35 per $10,000, with no fee waiver. The minimum is $2,500, or $1,000 for an IRA or custodial account, and T. Rowe charges a $20 annual account fee on some small accounts. The I Class costs 0.11% after a waiver but needs $500,000.",
+      "For an index fund that holds nothing but Treasurys, 0.35% is expensive. Fidelity Intermediate Treasury Bond Index (FUAMX) costs 0.03% and Vanguard Intermediate-Term Treasury Index Admiral (VSIGX) 0.06%."
+    ],
+    "alternatives": [
+      "FUAMX",
+      "VSIGX",
+      "VFIUX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/853437/000199937126016123/usi-497k_080126.htm"
+  },
+  {
+    "ticker": "PRVIX",
+    "name": "T. Rowe Price Small-Cap Value Fund (I Class)",
+    "family": "T. Rowe Price",
+    "category": "Small Cap",
+    "type": "active",
+    "strategy": "Actively managed small-cap value: at least 80% in companies at or below the Russell 2000's market-cap range (from March 1, 2027: small-cap companies with value characteristics).",
+    "expense_ratio": 0.67,
+    "minimum": 500000,
+    "inception": 2015,
+    "best_for": "Investors with $500,000, or access through an adviser or plan, who want T. Rowe's small-cap value fund at its lower I Class price",
+    "editorial": [
+      "T. Rowe Price Small-Cap Value Fund currently invests at least 80% of net assets in companies with market capitalizations within or below the range of the Russell 2000 Index. A December 16, 2026 supplement says that policy changes on March 1, 2027 to at least 80% in equity securities of small-cap companies with value characteristics. T. Rowe Price dates the I Class to August 28, 2015.",
+      "The I Class costs 0.67% a year, about $67 per $10,000, against 0.79% for the Investor Class (PRSVX). The I Class minimum is $500,000 per fund per account, although T. Rowe says it is generally waived or reduced for financial intermediaries and eligible retirement plans.",
+      "Small-cap value is cheap to index: Fidelity Small Cap Value Index (FISVX) costs 0.05% and Vanguard Morningstar Small-Cap Value Index Admiral (VSIAX) 0.07%."
+    ],
+    "alternatives": [
+      "FISVX",
+      "VSIAX",
+      "PRSVX"
+    ],
+    "added": "2027-01-02",
+    "verified": "2027-01-02",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/834798/000199937126004328/scv_497k-030126.htm"
   }
 ]
